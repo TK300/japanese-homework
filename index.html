@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f3ecdf">
+  <title>Japanisch-Hausaufgaben</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <script>
+    try {
+      var saved = JSON.parse(localStorage.getItem("jp-hw-v2") || "null");
+      var choice = saved && saved.theme;
+      var dark = choice === "dark" || (choice !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", dark ? "#141210" : "#f3ecdf");
+    } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <strong>Japanisch · N5</strong>
+      <span>Automatisch gespeichert</span>
+    </div>
+    <button type="button" class="btn" id="home">Fortschritt</button>
+    <button type="button" class="btn" id="theme">Dunkel</button>
+  </header>
+  <div id="app"><p class="wrap">Lade Hausaufgaben …</p></div>
+  <noscript><p class="wrap">JavaScript wird gebraucht, damit die Aufgaben geprüft und gespeichert werden.</p></noscript>
+  <script src="data/lessons.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/content-rules.js"></script>
+  <script src="js/review.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

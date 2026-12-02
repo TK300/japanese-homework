@@ -1,3 +1,119 @@
-# New repo
+# Japanisch-Hausaufgaben
 
-This repo was created by a Cursor cloud agent.
+Statische Übungsseite für JLPT N5 und die Selbstvorstellung im Sprachschul-Interview. Oberflächensprache ist Deutsch. Japanisch steht als Kana, Romaji und Deutsch.
+
+Alles läuft im Browser: kein Server, kein Build. Antworten, Prüfungen und die Auswertung landen sofort in `localStorage` (`jp-hw-v2`) und überstehen Neuladen und Schließen. Eine JSON-Datei unter **Fortschritt → Sicherung** ist die zusätzliche Kopie.
+
+## Lokal öffnen
+
+```bash
+python3 -m http.server 41773
+```
+
+Dann [http://127.0.0.1:41773](http://127.0.0.1:41773) im Browser öffnen. Ein direktes `index.html` per Doppelklick geht in Edge und Chrome meistens auch; ein kleiner lokaler Server ist verlässlicher, und der Offline-Cache (Service Worker) braucht `http`.
+
+Prüfung der Inhalte:
+
+```bash
+node scripts/audit.js
+node scripts/srs-test.js
+```
+
+## GitHub Pages
+
+1. Das Repository auf GitHub legen (oder es dort anlegen).
+2. **Settings → Pages → Build and deployment → Deploy from a branch**.
+3. Branch: der Branch mit dieser Seite. Ordner: **`/ (root)`**.
+4. Speichern. Die Seite liegt danach unter `https://<user>.github.io/<repo>/`.
+
+Es gibt keinen Build-Schritt. `.nojekyll` liegt im Root, damit GitHub die Dateien nicht durch Jekyll filtert. Alle Pfade sind relativ, die Seite funktioniert also auch als Projektseite in einem Unterordner.
+
+Nach dem ersten Laden hält der Service Worker die Seite offline vor. Ein neues Deployment kommt beim nächsten Online-Besuch an.
+
+## Fortschritt
+
+- **Offen**: noch nichts eingetragen.
+- **Angefangen**: mindestens eine Antwort, ein Häkchen oder ein Stiftstrich.
+- **Fertig**: jede Aufgabe der Lektion hat einen Stand (richtig, fast richtig oder falsch). «Lektion auswerten» setzt den Stand für alle noch offenen Aufgaben.
+- **Nächste Lektion** öffnet die erste nummerierte Lektion, die noch nicht fertig ist. Danach kommen Drill und Interview.
+- Stehen weniger als zwei nummerierte Lektionen offen, zeigt die Übersicht **Bald neue Lektionen**.
+
+«Lektion zurücksetzen» löscht nach Rückfrage nur diese Lektion. Der Fehlerpool bleibt.
+
+## Fehlerpool (Wiederholung)
+
+Jede falsch oder nur fast richtig beantwortete Aufgabe kommt in den Pool, mit Lektion, Aufgaben-Id, Kategorie (`cat`), `tag`, Fehlerzahl und Fälligkeit. Leere Aufgaben, die erst die Auswertung auf 0 setzt, kommen nicht hinein.
+
+- Fällig ist sie am nächsten Kalendertag, nicht am Tag des Fehlers.
+- Jede Lektion zeigt oben **Wiederholung deiner Fehler**: bis zu fünf fällige Aufgaben aus früheren Lektionen. Der Drill nimmt bis zu zehn und sortiert seine eigenen Übungen zusätzlich nach den schwachen Kategorien.
+- Wenn es ohne Verrat geht, dreht die Wiederholung die Richtung um (Bedeutung → Kana oder Kana → Bedeutung) und mischt die Optionen neu. Sonst kommt dieselbe Aufgabe neu gemischt. Eine Karte, deren Antwort in derselben Ansicht schon sichtbar wäre, wird ausgelassen.
+- Zwei richtige Antworten an verschiedenen Tagen, und nicht am Tag des letzten Fehlers, nehmen die Aufgabe aus dem Pool. Ein erneuter Fehler setzt diesen Zähler auf null. Zweimal am selben Tag zählt nur einmal.
+- Die Wiederholung zählt nicht in den Punktestand der Lektion.
+
+Die Übersicht zeigt die Poolgröße, wie viele Aufgaben heute fällig sind, die Fehlerauswertung nach Kategorie und die falsch beantworteten Aufgaben mit «Nochmal üben».
+
+## Lektion anhängen
+
+Nur `data/lessons.js` anfassen. `js/` nicht ändern. Neue Lektion als Objekt ins Array setzen, bei den nummerierten Lektionen vor `"drill"`. Danach `node scripts/audit.js` ausführen. Ids, die schon benutzt werden, nie ändern und nie wiederverwenden: der gespeicherte Fortschritt hängt daran.
+
+```js
+{
+  id: "l17",
+  label: "Lektion 17",
+  title: "Lektion 17 – kurzer Titel",
+  reviewTags: ["grammar", "vocab"],
+  intro: "Ein Satz, was die Lektion übt und was sie wiederholt.",
+  exercises: [
+    {
+      id: "l17-a1",
+      num: "A1",
+      type: "mc",
+      tag: "vocab",
+      prompt: "Was bedeutet あたらしい (atarashii)?",
+      choices: [
+        { id: "alt", label: "alt" },
+        { id: "neu", label: "neu" }
+      ],
+      correct: "neu",
+      cat: "vocab",
+      explanation: "あたらしい (atarashii) = neu. Ein い-Adjektiv."
+    }
+  ]
+}
+```
+
+`reviewTags` sagt, welche Fehler die Lektion bevorzugt wiederholt: `vocab`, `grammar`, `kana`, `kanji`, `interview`. Dieselben Werte sind als `tag` an jeder Aufgabe erlaubt. `tag` ist die Zuordnung, `cat` die feinere Fehlerkategorie (siehe unten). Fehlt `tag`, fällt die Aufgabe durch das Audit.
+
+### Aufgabentypen
+
+| `type` | Pflichtfelder | Prüfung |
+| --- | --- | --- |
+| `mc` | `choices[].id`, `choices[].label`, `correct` | Antippen prüft sofort. `detail` nur Romaji. |
+| `builder` | `tiles`, `targetKana` | Kana antippen, dann «Prüfen». |
+| `builder_hand` | wie `builder`, plus Schreibfeld | Kana-Teil plus Selbstkontrolle der Schrift. |
+| `handwriting` | `targetKana` | Stiftfeld, «Lösung zeigen», dann ok / nicht ok. |
+| `freetext` | `accepted` (Liste) | Freitext. `solution`, `solutionRomaji`, `solutionDe` nach dem Prüfen. |
+| `freeform` | `required[]` mit `label`, `any`, `hint`, `cat` | Freie Antwort. Bausteine in `any` müssen vorkommen. `near` für halbe Punkte. |
+
+Weitere Felder: `promptExtra`, `placeholder`, `targetRomaji`, `targetDe`, `solutionRomaji`, `solutionDe`, `cat`.
+
+`cat` ist eine dieser Kategorien: `yoon`, `sokuon`, `long`, `chishi`, `wo`, `wa`, `iadj`, `desu`, `narau`, `script`, `particle`, `vocab`, `hand`, `interview`, `masu`, `other`.
+
+Optionen und Kacheln mischt die Seite fest verdrahtet aus Lektions-Id und Aufgaben-Id. Die richtige Position wandert, dieselbe Position kommt nicht dreimal hintereinander, und die Kacheln beginnen nicht mit den ersten zwei Zeichen der Antwort. Gespeichert wird die Choice-Id oder der gebaute Text, nie die Position.
+
+## Inhaltsregeln
+
+Gilt in jeder Lektion, das Audit prüft sie:
+
+- Die Antwort steht nicht in `placeholder`, `promptExtra` oder `choice.detail`. `detail` ist nur die Lesung in Romaji.
+- Ein Inhaltswort (Kana, mindestens drei Zeichen, keine reine Grammatikendung wie ます oder です) ist in der Lektion nur an einer Aufgabe die Antwort und taucht in keiner anderen Aufgabe in Prompt, Zusatz, Platzhalter oder Option auf.
+- Die vollständige Lösung steht in keiner anderen Aufgabe im sichtbaren Text.
+- `required.hint` erscheint erst nach «Prüfen» und darf die ganze Musterlösung nicht enthalten.
+- Keine doppelten Lektions- oder Aufgaben-Ids, keine doppelte Aufgabennummer in einer Lektion.
+- Nach dem Mischen kein festes Positionsmuster.
+
+Grammatikendungen (ます, です, たいです, …) dürfen in Beispielsätzen wiederkehren. Ein Wort, nach dessen Bedeutung gefragt wird, darf in derselben Lektion nicht noch einmal als Schreibaufgabe auftauchen.
+
+## Was aus der alten Canvas-Seite nicht 1:1 übernommen ist
+
+Die alte Seite lief in `grok/canvas` (Page, Button, Segmented, …). Die Bausteine gibt es hier nicht; Verhalten und Inhalt sind nachgebaut. Der Speichercode ist durch die JSON-Sicherung ersetzt. Stiftstriche lagen im Speichercode absichtlich nicht, in `localStorage` und in der JSON-Datei schon.

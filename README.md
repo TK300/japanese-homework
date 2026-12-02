@@ -42,15 +42,15 @@ Nach dem ersten Laden hält der Service Worker die Seite offline vor. Ein neues 
 
 ## Fehlerpool (Wiederholung)
 
-Jede falsch oder nur fast richtig beantwortete Aufgabe kommt in den Pool, mit Lektion, Aufgaben-Id, Kategorie (`cat`), `tag`, Fehlerzahl und Fälligkeit. Leere Aufgaben, die erst die Auswertung auf 0 setzt, kommen nicht hinein.
+Jede falsch oder nur fast richtig beantwortete Aufgabe kommt in den Pool, mit Lektion, Aufgaben-Id, Kategorie (`cat`), `tag`, Fehlertyp (`errorType`), Grammatikpunkt (`grammar`), Wortgruppe (`wordGroup`), Fehlerzahl und Fälligkeit. Leere Aufgaben, die erst die Auswertung auf 0 setzt, kommen nicht hinein. Alte Speicherstände ohne diese Felder bleiben erhalten; die Seite ergänzt die Felder aus den Aufgaben und zählt schon bewertete Versuche einmal nach.
 
 - Fällig ist sie am nächsten Kalendertag, nicht am Tag des Fehlers.
-- Jede Lektion zeigt oben **Wiederholung deiner Fehler**: bis zu fünf fällige Aufgaben aus früheren Lektionen. Der Drill nimmt bis zu zehn und sortiert seine eigenen Übungen zusätzlich nach den schwachen Kategorien.
+- Jede Lektion zeigt oben **Wiederholung deiner Fehler**: bis zu fünf fällige Aufgaben aus früheren Lektionen, aufgefüllt mit weiteren Aufgaben aus den schwächsten Grammatikpunkten, Wortgruppen und Fehlertypen. Der Drill nimmt bis zu zehn und sortiert seine eigenen Übungen nach denselben Schwachstellen.
 - Wenn es ohne Verrat geht, dreht die Wiederholung die Richtung um (Bedeutung → Kana oder Kana → Bedeutung) und mischt die Optionen neu. Sonst kommt dieselbe Aufgabe neu gemischt. Eine Karte, deren Antwort in derselben Ansicht schon sichtbar wäre, wird ausgelassen.
 - Zwei richtige Antworten an verschiedenen Tagen, und nicht am Tag des letzten Fehlers, nehmen die Aufgabe aus dem Pool. Ein erneuter Fehler setzt diesen Zähler auf null. Zweimal am selben Tag zählt nur einmal.
 - Die Wiederholung zählt nicht in den Punktestand der Lektion.
 
-Die Übersicht zeigt die Poolgröße, wie viele Aufgaben heute fällig sind, die Fehlerauswertung nach Kategorie und die falsch beantworteten Aufgaben mit «Nochmal üben».
+Die Übersicht zeigt die Poolgröße, wie viele Aufgaben heute fällig sind, die Fehlerauswertung nach Fehlertyp, Grammatikpunkt und Wortgruppe (Anzahl, Fehlerquote, sortierbar, die drei schwächsten Bereiche markiert) und die falsch beantworteten Aufgaben mit «Nochmal üben».
 
 ## Lektion anhängen
 
@@ -69,9 +69,12 @@ Nur `data/lessons.js` anfassen. `js/` nicht ändern. Neue Lektion als Objekt ins
       num: "A1",
       type: "mc",
       tag: "vocab",
+      errorType: "Bedeutung/Vokabel",
+      grammar: "Wortschatz",
+      wordGroup: "Alltag",
       prompt: "Was bedeutet あたらしい (atarashii)?",
       choices: [
-        { id: "alt", label: "alt" },
+        { id: "alt", label: "alt", errorType: "Bedeutung/Vokabel" },
         { id: "neu", label: "neu" }
       ],
       correct: "neu",
@@ -83,6 +86,14 @@ Nur `data/lessons.js` anfassen. `js/` nicht ändern. Neue Lektion als Objekt ins
 ```
 
 `reviewTags` sagt, welche Fehler die Lektion bevorzugt wiederholt: `vocab`, `grammar`, `kana`, `kanji`, `interview`. Dieselben Werte sind als `tag` an jeder Aufgabe erlaubt. `tag` ist die Zuordnung, `cat` die feinere Fehlerkategorie (siehe unten). Fehlt `tag`, fällt die Aufgabe durch das Audit.
+
+Jede Aufgabe braucht zusätzlich:
+
+- `errorType`: `Partikel`, `Kana-Schreibung/Verwechslung`, `Kanji-Lesung`, `Verbform/Konjugation`, `Satzstellung`, `Bedeutung/Vokabel` oder `Hör-/Leseverständnis`.
+- `grammar`: ein Grammatikpunkt, zum Beispiel `は vs が`, `に/で`, `ます-Form`, `〜たい`, `Adjektiv-Flexion`, `こ/そ/あ/ど`, `Kleines っ`, `Lange Vokale`, `あります/います`, `すき/きらい`, `から/まで`, `Wortschatz`, `Interview`, `Kanji`. Die vollständige Liste steht in `js/content-rules.js` (`GRAMMARS`).
+- `wordGroup`: eine Wortgruppe, zum Beispiel `Zahlen`, `Zeit/Tage`, `Familie`, `Essen`, `Orte`, `Verben`, `Adjektive`, `Interview-Phrasen`. Die vollständige Liste steht in `WORD_GROUPS`.
+
+Bei Multiple Choice bekommt jede falsche Option `errorType`: welcher Irrtum dieser Klick ist. Die richtige Option trägt kein `errorType`.
 
 ### Aufgabentypen
 

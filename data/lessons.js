@@ -30,21 +30,27 @@
           },
           {
             "id": "lehre",
-            "label": "Lehre (Ausbildung)"
+            "label": "Lehre (Ausbildung)",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "fahrkarte",
-            "label": "Fahrkarte"
+            "label": "Fahrkarte",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "lehrer",
-            "label": "Lehrer"
+            "label": "Lehrer",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "schule",
         "cat": "vocab",
         "explanation": "がっこう (gakkou) = Schule. Die Lehre (Ausbildung) ist ein anderes Wort.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l5-a2",
@@ -58,21 +64,27 @@
           },
           {
             "id": "briefmarke",
-            "label": "Briefmarke"
+            "label": "Briefmarke",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "zeitschrift",
-            "label": "Zeitschrift"
+            "label": "Zeitschrift",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "ausgang",
-            "label": "Ausgang"
+            "label": "Ausgang",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "fahrkarte",
         "cat": "vocab",
         "explanation": "きっぷ (kippu) = Fahrkarte. Das kleine っ macht eine kurze Pause vor ぷ.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l5-a3",
@@ -86,21 +98,27 @@
           },
           {
             "id": "schule",
-            "label": "Schule"
+            "label": "Schule",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "unterricht",
-            "label": "Unterricht"
+            "label": "Unterricht",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "fabrik",
-            "label": "Fabrik"
+            "label": "Fabrik",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "lehrer",
         "cat": "vocab",
         "explanation": "せんせい (sensei) = Lehrer, Lehrerin.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l5-a4",
@@ -114,21 +132,27 @@
           },
           {
             "id": "tokio",
-            "label": "Tokio"
+            "label": "Tokio",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "letztesjahr",
-            "label": "letztes Jahr"
+            "label": "letztes Jahr",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "gross",
-            "label": "groß"
+            "label": "groß",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "heute",
         "cat": "vocab",
         "explanation": "きょう (kyou) = heute. Tokio ist とうきょう (toukyou).",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Orte"
       },
       {
         "id": "l5-b1-v2",
@@ -142,17 +166,22 @@
           },
           {
             "id": "kite",
-            "label": "きて"
+            "label": "きて",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "kitsute",
-            "label": "きつて"
+            "label": "きつて",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "kitte",
         "cat": "sokuon",
         "explanation": "きって (kitte) = Briefmarke: kleines っ vor て. Mit großem つ (きつて) wäre es falsch.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l5-b2-v2",
@@ -166,17 +195,22 @@
           },
           {
             "id": "masugu",
-            "label": "ますぐ"
+            "label": "ますぐ",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "matsusugu",
-            "label": "まつすぐ"
+            "label": "まつすぐ",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "massugu",
         "cat": "sokuon",
         "explanation": "まっすぐ (massugu): kleines っ vor す – kurze Pause.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l5-c1",
@@ -186,19 +220,23 @@
         "choices": [
           {
             "id": "a",
-            "label": "langes a"
+            "label": "langes a",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "i",
-            "label": "langes i"
+            "label": "langes i",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "u",
-            "label": "langes u"
+            "label": "langes u",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "e",
-            "label": "langes e"
+            "label": "langes e",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "o",
@@ -208,7 +246,10 @@
         "correct": "o",
         "cat": "long",
         "explanation": "とうきょう (toukyou): zweimal langes o, beide Male als う geschrieben (とう + きょう).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Orte"
       },
       {
         "id": "l5-c2",
@@ -218,19 +259,23 @@
         "choices": [
           {
             "id": "a",
-            "label": "langes a"
+            "label": "langes a",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "i",
-            "label": "langes i"
+            "label": "langes i",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "u",
-            "label": "langes u"
+            "label": "langes u",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "e",
-            "label": "langes e"
+            "label": "langes e",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "o",
@@ -240,7 +285,10 @@
         "correct": "o",
         "cat": "long",
         "explanation": "おおさか (oosaka): das erste o ist lang, hier ausnahmsweise als おお geschrieben.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Orte"
       },
       {
         "id": "l5-c3-v2",
@@ -250,7 +298,8 @@
         "choices": [
           {
             "id": "a",
-            "label": "langes a"
+            "label": "langes a",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "i",
@@ -258,21 +307,27 @@
           },
           {
             "id": "u",
-            "label": "langes u"
+            "label": "langes u",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "e",
-            "label": "langes e"
+            "label": "langes e",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "o",
-            "label": "langes o"
+            "label": "langes o",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "i",
         "cat": "long",
         "explanation": "ちいさい (chiisai): langes i, geschrieben als ちい.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l5-c4",
@@ -282,19 +337,23 @@
         "choices": [
           {
             "id": "a",
-            "label": "langes a"
+            "label": "langes a",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "i",
-            "label": "langes i"
+            "label": "langes i",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "u",
-            "label": "langes u"
+            "label": "langes u",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "e",
-            "label": "langes e"
+            "label": "langes e",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "o",
@@ -304,7 +363,10 @@
         "correct": "o",
         "cat": "long",
         "explanation": "こうじょう (koujou): zwei lange o, beide als う geschrieben (こう + じょう).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l5-d1-v2",
@@ -323,7 +385,10 @@
         "solutionDe": "groß",
         "cat": "iadj",
         "explanation": "おおきい (ookii) = groß: langes o (おお), und das い am Ende gehört immer dazu.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l5-d2-v2",
@@ -342,7 +407,10 @@
         "solutionDe": "Zeitschrift",
         "cat": "sokuon",
         "explanation": "ざっし (zasshi) = Zeitschrift: kleines っ vor し.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l5-d3-v2",
@@ -361,7 +429,10 @@
         "solutionDe": "(ich) lerne",
         "cat": "narau",
         "explanation": "べんきょうする = selbst lernen. ならう = bei jemandem lernen.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ならう / べんきょうする",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l5-e1-v2",
@@ -379,7 +450,10 @@
         "solutionDe": "Tokio ist groß.",
         "cat": "other",
         "explanation": "とうきょう (kleines ょ, zwei lange o) + は (wa) + おおきい (das い bleibt) + です.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l5-e2-v2",
@@ -397,7 +471,10 @@
         "solutionDe": "Die Zeitschrift ist klein.",
         "cat": "other",
         "explanation": "ざっし (kleines っ) + は (wa) + ちいさい (langes i, das い bleibt) + です.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l5-e3-v2",
@@ -418,7 +495,10 @@
         "solutionDe": "Ich gehe nach Osaka.",
         "cat": "other",
         "explanation": "おおさか: das erste o ist lang (おお). Ziel + に (oder へ) + いきます.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Orte"
       },
       {
         "id": "l5-f1-v2",
@@ -439,7 +519,10 @@
         "solutionDe": "Ich lerne zu Hause Japanisch.",
         "cat": "narau",
         "explanation": "Selbst lernen = べんきょうする. ならう heißt «bei jemandem lernen» (〜に ならいます).",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ならう / べんきょうする",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l5-g1-v2",
@@ -461,7 +544,10 @@
         "targetDe": "Café",
         "cat": "sokuon",
         "explanation": "き + っ (klein) + さ + て + ん.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l5-g2-v2",
@@ -483,7 +569,10 @@
         "targetDe": "drei (Stück)",
         "cat": "sokuon",
         "explanation": "み + っ (klein) + つ (groß): kurze Pause vor つ.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Zahlen"
       },
       {
         "id": "l5-g3-v2",
@@ -505,7 +594,10 @@
         "targetDe": "Uhr",
         "cat": "long",
         "explanation": "と + け + い: das lange e schreibt man meist als え-Laut + い (けい).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Alltag"
       }
     ]
   },
@@ -530,21 +622,27 @@
           },
           {
             "id": "schule",
-            "label": "Schule"
+            "label": "Schule",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "lehrer",
-            "label": "Lehrer"
+            "label": "Lehrer",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "foto",
-            "label": "Foto"
+            "label": "Foto",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "hausaufgabe",
         "cat": "vocab",
         "explanation": "しゅくだい (shukudai) = Hausaufgabe.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l6-a2",
@@ -558,21 +656,27 @@
           },
           {
             "id": "klassenzimmer",
-            "label": "Klassenzimmer"
+            "label": "Klassenzimmer",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "reise",
-            "label": "Reise"
+            "label": "Reise",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "kochen",
-            "label": "Kochen / Gericht"
+            "label": "Kochen / Gericht",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "krankenhaus",
         "cat": "vocab",
         "explanation": "びょういん (byouin) = Krankenhaus.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l6-a3",
@@ -586,21 +690,27 @@
           },
           {
             "id": "hundert",
-            "label": "hundert"
+            "label": "hundert",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "unterricht",
-            "label": "Unterricht"
+            "label": "Unterricht",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "gast",
-            "label": "Gast / Kunde"
+            "label": "Gast / Kunde",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "reise",
         "cat": "vocab",
         "explanation": "りょこう (ryokou) = Reise.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l6-a4",
@@ -614,21 +724,27 @@
           },
           {
             "id": "heute",
-            "label": "heute"
+            "label": "heute",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "foto",
-            "label": "Foto"
+            "label": "Foto",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "schule",
-            "label": "Schule"
+            "label": "Schule",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "hundert",
         "cat": "vocab",
         "explanation": "ひゃく (hyaku) = hundert.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Zahlen"
       },
       {
         "id": "l6-b1",
@@ -650,7 +766,10 @@
         "targetDe": "Gast, Kunde",
         "cat": "yoon",
         "explanation": "きゃく (kyaku) – das ゃ muss klein sein, sonst liest man ki-ya-ku.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l6-b2-v2",
@@ -672,7 +791,10 @@
         "targetDe": "Tee",
         "cat": "yoon",
         "explanation": "お + ちゃ (ち + kleines ゃ).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Essen"
       },
       {
         "id": "l6-b3",
@@ -694,7 +816,10 @@
         "targetDe": "letztes Jahr",
         "cat": "yoon",
         "explanation": "きょねん (kyonen) – kleines ょ, nicht きよねん.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l6-b4",
@@ -716,7 +841,10 @@
         "targetDe": "Kochen, Gericht",
         "cat": "yoon",
         "explanation": "りょうり (ryouri) – りょ + langes o als う.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Essen"
       },
       {
         "id": "l6-c1",
@@ -732,18 +860,23 @@
           {
             "id": "sho",
             "label": "しょきん",
-            "detail": "shokin"
+            "detail": "shokin",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "chiyo",
             "label": "ちよきん",
-            "detail": "chiyokin"
+            "detail": "chiyokin",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "cho",
         "cat": "chishi",
         "explanation": "ちょきん (chokin) – kleines ょ und ち, nicht し.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "ち/し",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l6-c2",
@@ -759,18 +892,23 @@
           {
             "id": "cho",
             "label": "ちょくどう",
-            "detail": "chokudou"
+            "detail": "chokudou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "shiyo",
             "label": "しよくどう",
-            "detail": "shiyokudou"
+            "detail": "shiyokudou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "sho",
         "cat": "yoon",
         "explanation": "しょくどう (shokudou) = Kantine – しょ mit kleinem ょ.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Essen"
       },
       {
         "id": "l6-d1",
@@ -787,23 +925,29 @@
           {
             "id": "gakkou",
             "label": "がっこう",
-            "detail": "gakkou"
+            "detail": "gakkou",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "sensei",
             "label": "せんせい",
-            "detail": "sensei"
+            "detail": "sensei",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "densha",
             "label": "でんしゃ",
-            "detail": "densha"
+            "detail": "densha",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "jugyou",
         "cat": "vocab",
         "explanation": "じゅぎょう (jugyou) = Unterricht: kleines ゅ, kleines ょ und langes o.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l6-e1-v2",
@@ -823,7 +967,10 @@
         "solutionDe": "Der Gast kommt aus Osaka.",
         "cat": "yoon",
         "explanation": "きゃく (kleines ゃ) + は (wa) + おおさか + から きました.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Orte"
       },
       {
         "id": "l6-e2",
@@ -842,7 +989,10 @@
         "solutionDe": "Letztes Jahr war ich in Osaka.",
         "cat": "other",
         "explanation": "きょねん (kleines ょ) + おおさか (langes o) + に いました.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Orte"
       },
       {
         "id": "l6-e3-v2",
@@ -861,7 +1011,10 @@
         "solutionDe": "Der Unterricht ist schwierig.",
         "cat": "yoon",
         "explanation": "じゅぎょう (kleines ゅ und ょ, langes o) + は (wa) + むずかしい (das い bleibt) + です.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l6-f1",
@@ -877,23 +1030,29 @@
           {
             "id": "wa",
             "label": "は",
-            "detail": "wa"
+            "detail": "wa",
+            "errorType": "Partikel"
           },
           {
             "id": "no",
             "label": "の",
-            "detail": "no"
+            "detail": "no",
+            "errorType": "Partikel"
           },
           {
             "id": "ni",
             "label": "に",
-            "detail": "ni"
+            "detail": "ni",
+            "errorType": "Partikel"
           }
         ],
         "correct": "o",
         "cat": "wo",
         "explanation": "を (gesprochen «o») markiert das Objekt: しゃしんを とります.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "を",
+        "wordGroup": "Verben"
       },
       {
         "id": "l6-f2-v2",
@@ -909,23 +1068,29 @@
           {
             "id": "wa",
             "label": "は",
-            "detail": "wa"
+            "detail": "wa",
+            "errorType": "Partikel"
           },
           {
             "id": "no",
             "label": "の",
-            "detail": "no"
+            "detail": "no",
+            "errorType": "Partikel"
           },
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           }
         ],
         "correct": "wo",
         "cat": "wo",
         "explanation": "Das Objekt bekommt を: にほんごを べんきょうします.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "を",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l6-g1",
@@ -1023,7 +1188,10 @@
         "solutionDe": "Im Klassenzimmer gibt es Unterricht. / Im Klassenzimmer lerne ich Japanisch.",
         "cat": "other",
         "explanation": "Jeder sinnvolle Satz mit きょうしつで … ます zählt. Die Seite prüft die Bausteine, nicht jedes Wort.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Wortschatz",
+        "wordGroup": "Schule/Lernen"
       }
     ]
   },
@@ -1049,21 +1217,27 @@
           },
           {
             "id": "aufstehen",
-            "label": "aufstehen"
+            "label": "aufstehen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "essen",
-            "label": "essen"
+            "label": "essen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "trinken",
-            "label": "trinken"
+            "label": "trinken",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "schlafen",
         "cat": "vocab",
         "explanation": "ねます (nemasu) = schlafen, ins Bett gehen.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verben"
       },
       {
         "id": "l7-a2",
@@ -1077,21 +1251,27 @@
           },
           {
             "id": "schlafen",
-            "label": "schlafen"
+            "label": "schlafen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "trinken",
-            "label": "trinken"
+            "label": "trinken",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "arbeiten",
-            "label": "arbeiten"
+            "label": "arbeiten",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "ausruhen",
         "cat": "vocab",
         "explanation": "やすみます (yasumimasu) = sich ausruhen, Pause machen, frei haben.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Wohnen"
       },
       {
         "id": "l7-a3-v2",
@@ -1105,21 +1285,27 @@
           },
           {
             "id": "aufstehen",
-            "label": "aufstehen"
+            "label": "aufstehen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "arbeiten",
-            "label": "arbeiten"
+            "label": "arbeiten",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "lernen",
-            "label": "lernen"
+            "label": "lernen",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "heim",
         "cat": "vocab",
         "explanation": "かえります (kaerimasu) = nach Hause gehen, zurückkehren.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verben"
       },
       {
         "id": "l7-a4",
@@ -1129,11 +1315,13 @@
         "choices": [
           {
             "id": "lehre",
-            "label": "Lehre (Ausbildung)"
+            "label": "Lehre (Ausbildung)",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "fabrik",
-            "label": "Fabrik"
+            "label": "Fabrik",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "schule",
@@ -1141,13 +1329,17 @@
           },
           {
             "id": "kantine",
-            "label": "Kantine"
+            "label": "Kantine",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "schule",
         "cat": "vocab",
         "explanation": "がっこう (gakkou) = Schule. Nicht Lehre! Die Sprachschule heißt にほんごがっこう.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l7-b1",
@@ -1159,12 +1351,14 @@
           {
             "id": "masu",
             "label": "ます",
-            "detail": "masu"
+            "detail": "masu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "masen",
             "label": "ません",
-            "detail": "masen"
+            "detail": "masen",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "mashita",
@@ -1174,13 +1368,17 @@
           {
             "id": "masendeshita",
             "label": "ませんでした",
-            "detail": "masen deshita"
+            "detail": "masen deshita",
+            "errorType": "Verbform/Konjugation"
           }
         ],
         "correct": "mashita",
         "cat": "masu",
         "explanation": "Vergangenheit, bejaht: 〜ました. きのう はたらきました.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l7-b2",
@@ -1192,7 +1390,8 @@
           {
             "id": "masu",
             "label": "ます",
-            "detail": "masu"
+            "detail": "masu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "masen",
@@ -1202,18 +1401,23 @@
           {
             "id": "mashita",
             "label": "ました",
-            "detail": "mashita"
+            "detail": "mashita",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "masendeshita",
             "label": "ませんでした",
-            "detail": "masen deshita"
+            "detail": "masen deshita",
+            "errorType": "Verbform/Konjugation"
           }
         ],
         "correct": "masen",
         "cat": "masu",
         "explanation": "Zukunft und Gegenwart sind dieselbe Form. Verneint: 〜ません. あした はたらきません.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l7-b3",
@@ -1225,17 +1429,20 @@
           {
             "id": "masu",
             "label": "ます",
-            "detail": "masu"
+            "detail": "masu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "masen",
             "label": "ません",
-            "detail": "masen"
+            "detail": "masen",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "mashita",
             "label": "ました",
-            "detail": "mashita"
+            "detail": "mashita",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "masendeshita",
@@ -1246,7 +1453,10 @@
         "correct": "masendeshita",
         "cat": "masu",
         "explanation": "Vergangenheit, verneint: 〜ませんでした. きのう コーヒーを のみませんでした.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verben"
       },
       {
         "id": "l7-b4",
@@ -1263,23 +1473,29 @@
           {
             "id": "masen",
             "label": "ません",
-            "detail": "masen"
+            "detail": "masen",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "mashita",
             "label": "ました",
-            "detail": "mashita"
+            "detail": "mashita",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "masendeshita",
             "label": "ませんでした",
-            "detail": "masen deshita"
+            "detail": "masen deshita",
+            "errorType": "Verbform/Konjugation"
           }
         ],
         "correct": "masu",
         "cat": "masu",
         "explanation": "Gewohnheit (jeden Tag) steht in der Gegenwartsform: 〜ます. まいにち ろくじに おきます.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verben"
       },
       {
         "id": "l7-c1-v2",
@@ -1301,7 +1517,10 @@
         "targetDe": "Kantine",
         "cat": "yoon",
         "explanation": "しょ (し + kleines ょ) + く + ど + う (langes o).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Essen"
       },
       {
         "id": "l7-c2-v2",
@@ -1323,7 +1542,10 @@
         "targetDe": "Tokio",
         "cat": "long",
         "explanation": "と + う + きょ (kleines ょ) + う.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Orte"
       },
       {
         "id": "l7-d1-v2",
@@ -1342,7 +1564,10 @@
         "solutionDe": "(ich) habe gelernt",
         "cat": "masu",
         "explanation": "Vergangenheit bejaht: べんきょうします → べんきょうしました.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l7-d2-v2",
@@ -1361,7 +1586,10 @@
         "solutionDe": "(ich) esse nicht",
         "cat": "masu",
         "explanation": "Gegenwart verneint: たべます → たべません.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Essen"
       },
       {
         "id": "l7-e1-v2",
@@ -1382,7 +1610,10 @@
         "solutionDe": "Gestern habe ich nicht gearbeitet.",
         "cat": "masu",
         "explanation": "Vergangenheit verneint: 〜ませんでした. きのう braucht keine Partikel.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verben"
       },
       {
         "id": "l7-e2-v2",
@@ -1405,7 +1636,10 @@
         "solutionDe": "Morgen gehe ich nicht in die Fabrik.",
         "cat": "masu",
         "explanation": "Zukunft verneint = 〜ません. こうじょう hat zwei lange o.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l7-e3",
@@ -1424,7 +1658,10 @@
         "solutionDe": "Ich esse jeden Tag in der Kantine.",
         "cat": "masu",
         "explanation": "しょくどう (kleines ょ, langes o) + で (Ort der Handlung) + たべます.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Essen"
       },
       {
         "id": "l7-f1",
@@ -1443,7 +1680,10 @@
         "solutionDe": "Gestern habe ich in der Fabrik gearbeitet.",
         "cat": "masu",
         "explanation": "Mit きのう braucht das Verb die Vergangenheit: 〜ました.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l7-g1",
@@ -1501,7 +1741,10 @@
         "solutionDe": "Gestern habe ich in der Fabrik gearbeitet. Gestern habe ich kein Japanisch gelernt.",
         "cat": "masu",
         "explanation": "Jeder sinnvolle Satz mit きのう, einmal 〜ました und einmal 〜ませんでした, zählt.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l7-h1",
@@ -1564,7 +1807,10 @@
         "solutionDe": "Am Wochenende ruhe ich mich zu Hause aus. Danach lerne ich Japanisch. Manchmal baue ich Sachen mit dem 3D-Drucker.",
         "cat": "interview",
         "explanation": "Eine gute Interview-Antwort: kurz, höflich (ます), und mit einem persönlichen Detail.",
-        "tag": "interview"
+        "tag": "interview",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   },
@@ -1590,21 +1836,27 @@
           },
           {
             "id": "flughafen",
-            "label": "Flughafen"
+            "label": "Flughafen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "zug",
-            "label": "Zug"
+            "label": "Zug",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "fahrrad",
-            "label": "Fahrrad"
+            "label": "Fahrrad",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "flugzeug",
         "cat": "vocab",
         "explanation": "ひこうき (hikouki) = Flugzeug.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l8-a2",
@@ -1618,21 +1870,27 @@
           },
           {
             "id": "bus",
-            "label": "Bus"
+            "label": "Bus",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "firma",
-            "label": "Firma"
+            "label": "Firma",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "zuhause",
-            "label": "Zuhause"
+            "label": "Zuhause",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "bahnhof",
         "cat": "vocab",
         "explanation": "えき (eki) = Bahnhof. なごやえき = Bahnhof Nagoya.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l8-a3-v2",
@@ -1646,21 +1904,27 @@
           },
           {
             "id": "auto",
-            "label": "mit dem Auto"
+            "label": "mit dem Auto",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "zug",
-            "label": "mit dem Zug"
+            "label": "mit dem Zug",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "rad",
-            "label": "mit dem Fahrrad"
+            "label": "mit dem Fahrrad",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "fuss",
         "cat": "vocab",
         "explanation": "あるいて (aruite) = zu Fuß. Ohne で: あるいて いきます.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l8-a4",
@@ -1676,23 +1940,29 @@
           {
             "id": "sensei",
             "label": "にほんごせんせい",
-            "detail": "nihongo sensei"
+            "detail": "nihongo sensei",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "koujou",
             "label": "にほんごこうじょう",
-            "detail": "nihongo koujou"
+            "detail": "nihongo koujou",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "shukudai",
             "label": "にほんごしゅくだい",
-            "detail": "nihongo shukudai"
+            "detail": "nihongo shukudai",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "ok",
         "cat": "vocab",
         "explanation": "がっこう = Schule (nicht Lehre!), also にほんごがっこう = Japanisch-Sprachschule.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l8-b1",
@@ -1709,23 +1979,29 @@
           {
             "id": "o",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           },
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           },
           {
             "id": "ga",
             "label": "が",
-            "detail": "ga"
+            "detail": "ga",
+            "errorType": "Partikel"
           }
         ],
         "correct": "e",
         "cat": "particle",
         "explanation": "Ziel einer Bewegung: へ (gesprochen «e») oder に. なごやへ いきます.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "へ/に",
+        "wordGroup": "Orte"
       },
       {
         "id": "l8-b2-v2",
@@ -1742,23 +2018,29 @@
           {
             "id": "ni",
             "label": "に",
-            "detail": "ni"
+            "detail": "ni",
+            "errorType": "Partikel"
           },
           {
             "id": "wo",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           },
           {
             "id": "wa",
             "label": "は",
-            "detail": "wa"
+            "detail": "wa",
+            "errorType": "Partikel"
           }
         ],
         "correct": "de",
         "cat": "particle",
         "explanation": "Verkehrsmittel + で: でんしゃで (mit dem Zug). Nicht を!",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l8-b3-v2",
@@ -1775,23 +2057,29 @@
           {
             "id": "wo",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           },
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           },
           {
             "id": "no",
             "label": "の",
-            "detail": "no"
+            "detail": "no",
+            "errorType": "Partikel"
           }
         ],
         "correct": "ni",
         "cat": "particle",
         "explanation": "Ziel einer Bewegung → に (oder へ).",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "へ/に",
+        "wordGroup": "Orte"
       },
       {
         "id": "l8-b4",
@@ -1802,7 +2090,8 @@
           {
             "id": "short1",
             "label": "くこう",
-            "detail": "kukou"
+            "detail": "kukou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -1812,13 +2101,17 @@
           {
             "id": "short2",
             "label": "くうこ",
-            "detail": "kuuko"
+            "detail": "kuuko",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "ok",
         "cat": "long",
         "explanation": "くうこう – zwei lange Vokale: くう (langes u) und こう (langes o).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l8-c1-v2",
@@ -1840,7 +2133,10 @@
         "targetDe": "Fahrrad",
         "cat": "yoon",
         "explanation": "じ + て + ん + しゃ (し + kleines ゃ).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l8-c2-v2",
@@ -1862,7 +2158,10 @@
         "targetDe": "Firma",
         "cat": "yoon",
         "explanation": "か + い + しゃ (し + kleines ゃ).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l8-d1",
@@ -1880,7 +2179,10 @@
         "solutionDe": "(ich) gehe / fahre",
         "cat": "masu",
         "explanation": "Gewohnheit → Gegenwart: いきます.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l8-d2-v2",
@@ -1899,7 +2201,10 @@
         "solutionDe": "(ich) bin nach Hause gegangen",
         "cat": "masu",
         "explanation": "かえります → Vergangenheit かえりました.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verben"
       },
       {
         "id": "l8-e1",
@@ -1922,7 +2227,10 @@
         "solutionDe": "Nächstes Jahr gehe ich nach Japan.",
         "cat": "particle",
         "explanation": "Zeit + Ziel へ/に + いきます. らいねん braucht kein に.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "へ/に",
+        "wordGroup": "Verben"
       },
       {
         "id": "l8-e2-v2",
@@ -1945,7 +2253,10 @@
         "solutionDe": "Ich fahre mit dem Bus zur Firma.",
         "cat": "particle",
         "explanation": "バス (Katakana) + で (Verkehrsmittel) + かいしゃ (kleines ゃ) + に/へ + いきます.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "へ/に",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l8-e3",
@@ -1967,7 +2278,10 @@
         "solutionDe": "Gestern bin ich nicht in die Fabrik gegangen.",
         "cat": "masu",
         "explanation": "きのう + こうじょう (zwei lange o) + に + いきませんでした (verneinte Vergangenheit).",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l8-f1",
@@ -1989,7 +2303,10 @@
         "solutionDe": "Ich fahre mit dem Zug nach Nagoya.",
         "cat": "particle",
         "explanation": "Der Zug ist kein Objekt, sondern das Mittel: でんしゃで, nicht でんしゃを.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "へ/に",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l8-g1",
@@ -2058,7 +2375,10 @@
         "solutionDe": "Jeden Tag fahre ich mit dem Auto in die Fabrik. Um 5 Uhr fahre ich nach Hause.",
         "cat": "particle",
         "explanation": "Jeder sinnvolle Satz mit Verkehrsmittel + で, いきます und かえります zählt.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "へ/に",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l8-h1",
@@ -2108,7 +2428,10 @@
         "solutionDe": "Nächstes Jahr gehe ich nach Japan. Ich lerne an einer Japanisch-Sprachschule in Nagoya.",
         "cat": "interview",
         "explanation": "Kurz und konkret: Zeit, Ziel, Zweck. Wenn das Interview schon in Japan stattfindet, sagst du きます.",
-        "tag": "interview"
+        "tag": "interview",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   },
@@ -2134,21 +2457,27 @@
           },
           {
             "id": "film",
-            "label": "Film"
+            "label": "Film",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "tv",
-            "label": "Fernseher"
+            "label": "Fernseher",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "buch",
-            "label": "Buch"
+            "label": "Buch",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "zeitung",
         "cat": "vocab",
         "explanation": "しんぶん (shinbun) = Zeitung.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l9-a2-v2",
@@ -2162,21 +2491,27 @@
           },
           {
             "id": "lesen",
-            "label": "lesen"
+            "label": "lesen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "sehen",
-            "label": "sehen"
+            "label": "sehen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "gehen",
-            "label": "gehen"
+            "label": "gehen",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "kaufen",
         "cat": "vocab",
         "explanation": "かいます (kaimasu) = kaufen.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verben"
       },
       {
         "id": "l9-a3",
@@ -2187,12 +2522,14 @@
           {
             "id": "hira",
             "label": "すうぱあ",
-            "detail": "suupaa"
+            "detail": "suupaa",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "short",
             "label": "スパー",
-            "detail": "supaa"
+            "detail": "supaa",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -2203,7 +2540,10 @@
         "correct": "ok",
         "cat": "script",
         "explanation": "Lehnwort → Katakana. Lange Vokale schreibt man in Katakana mit ー: スーパー.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l9-a4",
@@ -2217,21 +2557,27 @@
           },
           {
             "id": "fabrik",
-            "label": "Fabrik"
+            "label": "Fabrik",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "flughafen",
-            "label": "Flughafen"
+            "label": "Flughafen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "schule",
-            "label": "Schule"
+            "label": "Schule",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "park",
         "cat": "vocab",
         "explanation": "こうえん (kouen) = Park, mit langem o.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Orte"
       },
       {
         "id": "l9-b1-v2",
@@ -2248,23 +2594,29 @@
           {
             "id": "ni",
             "label": "に",
-            "detail": "ni"
+            "detail": "ni",
+            "errorType": "Partikel"
           },
           {
             "id": "wo",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           },
           {
             "id": "no",
             "label": "の",
-            "detail": "no"
+            "detail": "no",
+            "errorType": "Partikel"
           }
         ],
         "correct": "de",
         "cat": "particle",
         "explanation": "Im Restaurant passiert etwas (essen) → Ort + で.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Essen"
       },
       {
         "id": "l9-b2-v2",
@@ -2281,23 +2633,29 @@
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           },
           {
             "id": "wo",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           },
           {
             "id": "wa",
             "label": "は",
-            "detail": "wa"
+            "detail": "wa",
+            "errorType": "Partikel"
           }
         ],
         "correct": "ni",
         "cat": "particle",
         "explanation": "Ziel einer Bewegung → に (oder へ).",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "へ/に",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l9-b3",
@@ -2314,23 +2672,29 @@
           {
             "id": "ni",
             "label": "に",
-            "detail": "ni"
+            "detail": "ni",
+            "errorType": "Partikel"
           },
           {
             "id": "e",
             "label": "へ",
-            "detail": "e"
+            "detail": "e",
+            "errorType": "Partikel"
           },
           {
             "id": "ga",
             "label": "が",
-            "detail": "ga"
+            "detail": "ga",
+            "errorType": "Partikel"
           }
         ],
         "correct": "de",
         "cat": "particle",
         "explanation": "Fernsehen ist eine Tätigkeit an einem Ort → うちで. (うちに nur mit Bewegung: うちに かえります.)",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Verben"
       },
       {
         "id": "l9-b4-v2",
@@ -2347,23 +2711,29 @@
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           },
           {
             "id": "wo",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           },
           {
             "id": "ga",
             "label": "が",
-            "detail": "ga"
+            "detail": "ga",
+            "errorType": "Partikel"
           }
         ],
         "correct": "ni",
         "cat": "particle",
         "explanation": "Nach Hause zurückkehren = Ziel → うちに かえります.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "へ/に",
+        "wordGroup": "Verben"
       },
       {
         "id": "l9-b5-v2",
@@ -2374,7 +2744,8 @@
           {
             "id": "kukou",
             "label": "くこう",
-            "detail": "kukou"
+            "detail": "kukou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "kuukou",
@@ -2384,13 +2755,17 @@
           {
             "id": "kuuko",
             "label": "くうこ",
-            "detail": "kuuko"
+            "detail": "kuuko",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "kuukou",
         "cat": "long",
         "explanation": "くうこう (kuukou): zwei lange Vokale – くう und こう.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l9-c1",
@@ -2412,7 +2787,10 @@
         "targetDe": "Bibliothek",
         "cat": "yoon",
         "explanation": "と + しょ (kleines ょ) + か + ん.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l9-c2-v2",
@@ -2434,7 +2812,10 @@
         "targetDe": "Film",
         "cat": "long",
         "explanation": "え + い + が: えい ist ein langes e.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l9-d1",
@@ -2451,7 +2832,10 @@
         "solutionDe": "in (Ort der Handlung)",
         "cat": "particle",
         "explanation": "Arbeiten ist eine Tätigkeit → Ort mit で: こうじょうで はたらきます.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l9-d2-v2",
@@ -2469,7 +2853,10 @@
         "solutionDe": "(ich) habe gelesen",
         "cat": "masu",
         "explanation": "よみます → Vergangenheit よみました.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l9-e1-v2",
@@ -2487,7 +2874,10 @@
         "solutionDe": "Ich lese in der Bibliothek ein Buch.",
         "cat": "particle",
         "explanation": "Ort der Handlung + で. としょかん: kleines ょ, kein langes o.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l9-e2",
@@ -2510,7 +2900,10 @@
         "solutionDe": "Am Wochenende sehe ich in Nagoya einen Film.",
         "cat": "particle",
         "explanation": "しゅうまつ (kleines ゅ + langes u) + なごやで (Ort der Handlung) + えいがを みます.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l9-e3",
@@ -2533,7 +2926,10 @@
         "solutionDe": "Gestern bin ich mit dem Zug zum Flughafen gefahren.",
         "cat": "particle",
         "explanation": "でんしゃ (kleines ゃ) + で (Mittel) + くうこう (zwei lange Vokale) + に (Ziel) + いきました.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l9-f1-v2",
@@ -2552,7 +2948,10 @@
         "solutionDe": "Ich lerne in der Schule Japanisch.",
         "cat": "particle",
         "explanation": "In der Schule wird gelernt (Handlung) → がっこうで, nicht に.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l9-g1",
@@ -2618,7 +3017,10 @@
         "solutionDe": "Am Wochenende gehe ich in den Supermarkt. Zu Hause sehe ich einen Film.",
         "cat": "particle",
         "explanation": "Jeder sinnvolle Satz mit Ziel + に/へ + いきます und Ort + で + を + Verb zählt.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l9-h1",
@@ -2670,7 +3072,10 @@
         "solutionDe": "Ich werde in Nagoya wohnen. Ich wohne in einer Wohnung in der Nähe der Schule.",
         "cat": "interview",
         "explanation": "Kurz und konkret: Stadt + に すみます, dann ein Detail (Wohnheim りょう oder Wohnung アパート).",
-        "tag": "interview"
+        "tag": "interview",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   },
@@ -2695,21 +3100,27 @@
           },
           {
             "id": "sprechen",
-            "label": "sprechen"
+            "label": "sprechen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "arbeiten",
-            "label": "arbeiten"
+            "label": "arbeiten",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "schlafen",
-            "label": "schlafen"
+            "label": "schlafen",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "zeit",
         "cat": "vocab",
         "explanation": "あそびます (asobimasu) = Zeit verbringen, spielen, sich vergnügen.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verben"
       },
       {
         "id": "l10-a2",
@@ -2719,7 +3130,8 @@
         "choices": [
           {
             "id": "allein",
-            "label": "allein"
+            "label": "allein",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "zusammen",
@@ -2727,17 +3139,22 @@
           },
           {
             "id": "jeden-tag",
-            "label": "jeden Tag"
+            "label": "jeden Tag",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "morgen",
-            "label": "morgen"
+            "label": "morgen",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "zusammen",
         "cat": "vocab",
         "explanation": "いっしょに (issho ni) = zusammen. Allein = ひとりで.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l10-a3-v2",
@@ -2753,18 +3170,23 @@
           {
             "id": "riyokou",
             "label": "りよこう",
-            "detail": "riyokou"
+            "detail": "riyokou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ryoko",
             "label": "りょこ",
-            "detail": "ryoko"
+            "detail": "ryoko",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "ryokou",
         "cat": "yoon",
         "explanation": "りょこう (ryokou): kleines ょ und langes o am Ende.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l10-a4-v2",
@@ -2778,21 +3200,27 @@
           },
           {
             "id": "frueh",
-            "label": "Frühstück"
+            "label": "Frühstück",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "abend",
-            "label": "Abendessen"
+            "label": "Abendessen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "kantine",
-            "label": "Kantine"
+            "label": "Kantine",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "mittag",
         "cat": "vocab",
         "explanation": "ひるごはん (hirugohan) = Mittagessen.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Essen"
       },
       {
         "id": "l10-b1",
@@ -2804,7 +3232,8 @@
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           },
           {
             "id": "to",
@@ -2814,18 +3243,23 @@
           {
             "id": "ni",
             "label": "に",
-            "detail": "ni"
+            "detail": "ni",
+            "errorType": "Partikel"
           },
           {
             "id": "o",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           }
         ],
         "correct": "to",
         "cat": "particle",
         "explanation": "Person, mit der du etwas tust → と: ともだちと えいがを みます.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "と (mit)",
+        "wordGroup": "Verben"
       },
       {
         "id": "l10-b2-v2",
@@ -2837,12 +3271,14 @@
           {
             "id": "ni",
             "label": "に",
-            "detail": "ni"
+            "detail": "ni",
+            "errorType": "Partikel"
           },
           {
             "id": "to",
             "label": "と",
-            "detail": "to"
+            "detail": "to",
+            "errorType": "Partikel"
           },
           {
             "id": "de",
@@ -2852,13 +3288,17 @@
           {
             "id": "e",
             "label": "へ",
-            "detail": "e"
+            "detail": "e",
+            "errorType": "Partikel"
           }
         ],
         "correct": "de",
         "cat": "particle",
         "explanation": "Zu Hause passiert etwas (fernsehen) → Ort + で.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Verben"
       },
       {
         "id": "l10-b3",
@@ -2870,7 +3310,8 @@
           {
             "id": "to",
             "label": "と",
-            "detail": "to"
+            "detail": "to",
+            "errorType": "Partikel"
           },
           {
             "id": "de",
@@ -2880,18 +3321,23 @@
           {
             "id": "ni",
             "label": "に",
-            "detail": "ni"
+            "detail": "ni",
+            "errorType": "Partikel"
           },
           {
             "id": "wa",
             "label": "は",
-            "detail": "wa"
+            "detail": "wa",
+            "errorType": "Partikel"
           }
         ],
         "correct": "de",
         "cat": "particle",
         "explanation": "«Allein» ist eine feste Verbindung: ひとりで. Mit と bräuchtest du eine zweite Person.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "と (mit)",
+        "wordGroup": "Verben"
       },
       {
         "id": "l10-b4",
@@ -2903,12 +3349,14 @@
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           },
           {
             "id": "to",
             "label": "と",
-            "detail": "to"
+            "detail": "to",
+            "errorType": "Partikel"
           },
           {
             "id": "ni",
@@ -2918,13 +3366,17 @@
           {
             "id": "o",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           }
         ],
         "correct": "ni",
         "cat": "particle",
         "explanation": "Bewegung zu einem Ziel → に (oder へ). で nur, wenn du dort etwas tust.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "へ/に",
+        "wordGroup": "Orte"
       },
       {
         "id": "l10-c1",
@@ -2946,7 +3398,10 @@
         "targetDe": "Kollege",
         "cat": "yoon",
         "explanation": "ど + う + りょ (kleines ょ) + う.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l10-c2",
@@ -2968,7 +3423,10 @@
         "targetDe": "Kantine",
         "cat": "long",
         "explanation": "しょ (kleines ょ) + く + どう (langes o).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Essen"
       },
       {
         "id": "l10-d1-v2",
@@ -2985,7 +3443,10 @@
         "solutionDe": "mit",
         "cat": "particle",
         "explanation": "Mit einer Person → Person + と.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "と (mit)",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l10-d2-v2",
@@ -3003,7 +3464,10 @@
         "solutionDe": "(ich) habe gesprochen",
         "cat": "masu",
         "explanation": "はなします → Vergangenheit はなしました. にほんごで = auf Japanisch.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verben"
       },
       {
         "id": "l10-e1-v2",
@@ -3026,7 +3490,10 @@
         "solutionDe": "Ich esse mit Kollegen in der Kantine.",
         "cat": "particle",
         "explanation": "Person + と, Ort der Handlung + で. どうりょう und しょくどう: kleines ょ und lange o.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "と (mit)",
+        "wordGroup": "Essen"
       },
       {
         "id": "l10-e2",
@@ -3049,7 +3516,10 @@
         "solutionDe": "Nächstes Jahr gehe ich allein nach Japan.",
         "cat": "particle",
         "explanation": "らいねん (Zeit) + ひとりで (allein) + にほんに (Ziel) + いきます.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "と (mit)",
+        "wordGroup": "Verben"
       },
       {
         "id": "l10-f1",
@@ -3071,7 +3541,10 @@
         "solutionDe": "Ich gehe mit einem Freund in den Park.",
         "cat": "particle",
         "explanation": "Mit einer Person → と, nicht で. で steht für Ort der Handlung oder Mittel.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "と (mit)",
+        "wordGroup": "Orte"
       },
       {
         "id": "l10-g1",
@@ -3146,7 +3619,10 @@
         "solutionDe": "Am Wochenende gehe ich mit einem Freund in den Park. Im Restaurant esse ich zu Mittag.",
         "cat": "particle",
         "explanation": "Jeder sinnvolle Satz mit Person + と (oder «allein») und Ort + で + を + Verb zählt.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "と (mit)",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l10-h1",
@@ -3194,7 +3670,10 @@
         "solutionDe": "Ich komme allein. In Nagoya lerne ich Japanisch.",
         "cat": "interview",
         "explanation": "Kurz und klar: ひとりで + Verb, dann ein Satz, was du dort machst (Ort + で).",
-        "tag": "interview"
+        "tag": "interview",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   },
@@ -3219,21 +3698,27 @@
           },
           {
             "id": "zukunft",
-            "label": "Zukunft"
+            "label": "Zukunft",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "firma",
-            "label": "Firma"
+            "label": "Firma",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "reise",
-            "label": "Reise"
+            "label": "Reise",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "traum",
         "cat": "vocab",
         "explanation": "ゆめ (yume) = Traum.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l11-a2",
@@ -3243,11 +3728,13 @@
         "choices": [
           {
             "id": "maschine",
-            "label": "Maschine"
+            "label": "Maschine",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "firma",
-            "label": "Firma"
+            "label": "Firma",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "bauteil",
@@ -3255,13 +3742,17 @@
           },
           {
             "id": "kantine",
-            "label": "Kantine"
+            "label": "Kantine",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "bauteil",
         "cat": "vocab",
         "explanation": "ぶひん (buhin) = Bauteil, Werkstück. ぶひんを つくります = Bauteile herstellen.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l11-a3",
@@ -3272,7 +3763,8 @@
           {
             "id": "big",
             "label": "かいしや",
-            "detail": "kaishiya"
+            "detail": "kaishiya",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -3282,13 +3774,17 @@
           {
             "id": "short",
             "label": "かしゃ",
-            "detail": "kasha"
+            "detail": "kasha",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "ok",
         "cat": "yoon",
         "explanation": "かいしゃ – das ゃ ist klein (しゃ = sha).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l11-a4",
@@ -3299,12 +3795,14 @@
           {
             "id": "short",
             "label": "しょらい",
-            "detail": "shorai"
+            "detail": "shorai",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "big",
             "label": "しようらい",
-            "detail": "shiyourai"
+            "detail": "shiyourai",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -3315,7 +3813,10 @@
         "correct": "ok",
         "cat": "long",
         "explanation": "しょうらい – kleines ょ und langes o (しょう).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l11-b1",
@@ -3327,7 +3828,8 @@
           {
             "id": "masu",
             "label": "ます",
-            "detail": "masu"
+            "detail": "masu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "tai",
@@ -3337,18 +3839,23 @@
           {
             "id": "mashita",
             "label": "ました",
-            "detail": "mashita"
+            "detail": "mashita",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "masen",
             "label": "ません",
-            "detail": "masen"
+            "detail": "masen",
+            "errorType": "Verbform/Konjugation"
           }
         ],
         "correct": "tai",
         "cat": "masu",
         "explanation": "Wunsch: Verbstamm + たいです. はたらきます → はたらき → はたらきたいです.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "〜たい",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l11-b2",
@@ -3359,12 +3866,14 @@
           {
             "id": "masutai",
             "label": "にほんごを べんきょうしますたいです",
-            "detail": "nihongo o benkyou shimasu tai desu"
+            "detail": "nihongo o benkyou shimasu tai desu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "taishimasu",
             "label": "にほんごを べんきょうたいします",
-            "detail": "nihongo o benkyou tai shimasu"
+            "detail": "nihongo o benkyou tai shimasu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "ok",
@@ -3375,7 +3884,10 @@
         "correct": "ok",
         "cat": "masu",
         "explanation": "べんきょうします → ます weg → べんきょうし → べんきょうしたいです.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "〜たい",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l11-b3",
@@ -3387,12 +3899,14 @@
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           },
           {
             "id": "to",
             "label": "と",
-            "detail": "to"
+            "detail": "to",
+            "errorType": "Partikel"
           },
           {
             "id": "ni",
@@ -3402,13 +3916,17 @@
           {
             "id": "kara",
             "label": "から",
-            "detail": "kara"
+            "detail": "kara",
+            "errorType": "Partikel"
           }
         ],
         "correct": "ni",
         "cat": "particle",
         "explanation": "Ziel der Bewegung (hinauf) → に: ふじさんに のぼります.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "〜たい",
+        "wordGroup": "Verben"
       },
       {
         "id": "l11-b4",
@@ -3420,17 +3938,20 @@
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           },
           {
             "id": "ni",
             "label": "に",
-            "detail": "ni"
+            "detail": "ni",
+            "errorType": "Partikel"
           },
           {
             "id": "o",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           },
           {
             "id": "to",
@@ -3441,7 +3962,10 @@
         "correct": "to",
         "cat": "particle",
         "explanation": "Person, mit der du etwas tust → と (Lektion 10).",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "と (mit)",
+        "wordGroup": "Essen"
       },
       {
         "id": "l11-c1",
@@ -3463,7 +3987,10 @@
         "targetDe": "Anstellung (Jobeinstieg)",
         "cat": "yoon",
         "explanation": "しゅ (kleines ゅ) + う (langes u) + しょ (kleines ょ) + く.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l11-c2",
@@ -3485,7 +4012,10 @@
         "targetDe": "geschickt, gut",
         "cat": "long",
         "explanation": "じょ (kleines ょ) + う (langes o) + ず.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l11-d1-v2",
@@ -3503,7 +4033,10 @@
         "solutionDe": "wohnen (Stamm von すみます)",
         "cat": "masu",
         "explanation": "すみます → Stamm すみ + たいです = すみたいです. Der Wohnort bekommt に.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "〜たい",
+        "wordGroup": "Wohnen"
       },
       {
         "id": "l11-d2-v2",
@@ -3522,7 +4055,10 @@
         "solutionDe": "(ich) stelle her",
         "cat": "masu",
         "explanation": "つくります = herstellen, machen.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "〜たい",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l11-e1",
@@ -3545,7 +4081,10 @@
         "solutionDe": "Ich möchte mit einem Freund einen Film sehen.",
         "cat": "masu",
         "explanation": "Person + と, Objekt + を, みます → み + たいです.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "〜たい",
+        "wordGroup": "Verben"
       },
       {
         "id": "l11-e2-v2",
@@ -3566,7 +4105,10 @@
         "solutionDe": "In Zukunft möchte ich in einer japanischen Firma arbeiten.",
         "cat": "masu",
         "explanation": "しょうらい (kleines ょ, langes o) + にほんの かいしゃ (kleines ゃ) + で + はたらき + たいです.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "〜たい",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l11-f1",
@@ -3586,7 +4128,10 @@
         "solutionDe": "Ich möchte in Japan arbeiten.",
         "cat": "masu",
         "explanation": "たい hängt am Stamm, nicht an der ます-Form: はたらき + たいです.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "〜たい",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l11-g1",
@@ -3664,7 +4209,10 @@
         "solutionDe": "Ich möchte in Nagoya Japanisch lernen. Ich möchte in einer Fabrik Bauteile herstellen.",
         "cat": "masu",
         "explanation": "Jeder sinnvolle Satz mit Ort + で, Objekt + を und Verbstamm + たいです zählt.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "〜たい",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l11-h1",
@@ -3704,7 +4252,10 @@
         "solutionDe": "Ich möchte an einer Sprachschule Japanisch lernen. In Zukunft möchte ich in einer japanischen Firma arbeiten.",
         "cat": "interview",
         "explanation": "Erst das Studium (Sprachschule = にほんごがっこう), dann das Ziel danach. Beides mit たいです.",
-        "tag": "interview"
+        "tag": "interview",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   },
@@ -3729,21 +4280,27 @@
           },
           {
             "id": "technik",
-            "label": "Technik, Technologie"
+            "label": "Technik, Technologie",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "maschine",
-            "label": "Maschine"
+            "label": "Maschine",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "firma",
-            "label": "Firma"
+            "label": "Firma",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "kultur",
         "cat": "vocab",
         "explanation": "ぶんか (bunka) = Kultur.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l12-a2-v2",
@@ -3753,7 +4310,8 @@
         "choices": [
           {
             "id": "wo",
-            "label": "wo"
+            "label": "wo",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "warum",
@@ -3761,17 +4319,22 @@
           },
           {
             "id": "wann",
-            "label": "wann"
+            "label": "wann",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "wer",
-            "label": "wer"
+            "label": "wer",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "warum",
         "cat": "vocab",
         "explanation": "なぜ (naze) = warum – etwas förmlicher als どうして, oft im Interview.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l12-a3-v2",
@@ -3785,21 +4348,27 @@
           },
           {
             "id": "kultur",
-            "label": "Kultur"
+            "label": "Kultur",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "technik",
-            "label": "Technik, Technologie"
+            "label": "Technik, Technologie",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "firma",
-            "label": "Firma"
+            "label": "Firma",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "maschine",
         "cat": "vocab",
         "explanation": "きかい (kikai) = Maschine.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l12-a4-v2",
@@ -3810,7 +4379,8 @@
           {
             "id": "muzukashi",
             "label": "しごとは むずかしです",
-            "detail": "Shigoto wa muzukashi desu"
+            "detail": "Shigoto wa muzukashi desu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "muzukashii",
@@ -3820,13 +4390,17 @@
           {
             "id": "muzukashiina",
             "label": "しごとは むずかしいなです",
-            "detail": "Shigoto wa muzukashii na desu"
+            "detail": "Shigoto wa muzukashii na desu",
+            "errorType": "Verbform/Konjugation"
           }
         ],
         "correct": "muzukashii",
         "cat": "iadj",
         "explanation": "むずかしい ist ein い-Adjektiv: Das い bleibt vor です, und es kommt kein な dazu.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l12-a5",
@@ -3837,12 +4411,14 @@
           {
             "id": "i",
             "label": "にほんは あんぜんいです",
-            "detail": "Nihon wa anzen-i desu"
+            "detail": "Nihon wa anzen-i desu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "na",
             "label": "にほんは あんぜんなです",
-            "detail": "Nihon wa anzen na desu"
+            "detail": "Nihon wa anzen na desu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "ok",
@@ -3853,7 +4429,10 @@
         "correct": "ok",
         "cat": "iadj",
         "explanation": "あんぜん ist ein な-Adjektiv: am Satzende direkt です, ohne い und ohne な.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l12-b1",
@@ -3864,7 +4443,8 @@
           {
             "id": "rev",
             "label": "にほんごを べんきょうしますから、にほんで はたらきたいです",
-            "detail": "Nihongo o benkyou shimasu kara, Nihon de hatarakitai desu"
+            "detail": "Nihongo o benkyou shimasu kara, Nihon de hatarakitai desu",
+            "errorType": "Satzstellung"
           },
           {
             "id": "ok",
@@ -3874,13 +4454,17 @@
           {
             "id": "front",
             "label": "から にほんで はたらきたいです、にほんごを べんきょうします",
-            "detail": "Kara Nihon de hatarakitai desu, nihongo o benkyou shimasu"
+            "detail": "Kara Nihon de hatarakitai desu, nihongo o benkyou shimasu",
+            "errorType": "Satzstellung"
           }
         ],
         "correct": "ok",
         "cat": "particle",
         "explanation": "Der Grund steht vorne und から kommt direkt dahinter: Grund + から、Folge.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Satzstellung",
+        "grammar": "から (weil)",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l12-b2-v2",
@@ -3892,7 +4476,8 @@
           {
             "id": "dekara",
             "label": "でから",
-            "detail": "de kara"
+            "detail": "de kara",
+            "errorType": "Partikel"
           },
           {
             "id": "karadesu",
@@ -3902,18 +4487,23 @@
           {
             "id": "todesu",
             "label": "とです",
-            "detail": "to desu"
+            "detail": "to desu",
+            "errorType": "Partikel"
           },
           {
             "id": "nidesu",
             "label": "にです",
-            "detail": "ni desu"
+            "detail": "ni desu",
+            "errorType": "Partikel"
           }
         ],
         "correct": "karadesu",
         "cat": "particle",
         "explanation": "Antwort auf どうして: Grund + からです. たいからです ist ein fester Block.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "から (weil)",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l12-b3-v2",
@@ -3925,12 +4515,14 @@
           {
             "id": "ni",
             "label": "に",
-            "detail": "ni"
+            "detail": "ni",
+            "errorType": "Partikel"
           },
           {
             "id": "to",
             "label": "と",
-            "detail": "to"
+            "detail": "to",
+            "errorType": "Partikel"
           },
           {
             "id": "de",
@@ -3940,13 +4532,17 @@
           {
             "id": "wo",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           }
         ],
         "correct": "de",
         "cat": "particle",
         "explanation": "In der Fabrik passiert etwas (herstellen) → Ort + で.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l12-c1",
@@ -3968,7 +4564,10 @@
         "targetDe": "Technik",
         "cat": "yoon",
         "explanation": "ぎ + じゅ (kleines ゅ) + つ.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l12-c2",
@@ -3990,7 +4589,10 @@
         "targetDe": "interessant",
         "cat": "iadj",
         "explanation": "おもしろい – das い am Ende gehört zum Wort.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l12-d1",
@@ -4007,7 +4609,10 @@
         "solutionDe": "ist, weil … (Grund)",
         "cat": "particle",
         "explanation": "な-Adjektiv + です + から: あんぜんですから.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "から (weil)",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l12-d2-v2",
@@ -4025,7 +4630,10 @@
         "solutionDe": "macht Spaß",
         "cat": "iadj",
         "explanation": "たのしい ist ein い-Adjektiv: Das い bleibt, dann です.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l12-e1",
@@ -4046,7 +4654,10 @@
         "solutionDe": "Warum lernst du Japanisch?",
         "cat": "wo",
         "explanation": "Fragewort どうして vorne, Objekt + を, Frage mit か am Ende.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "を",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l12-e2",
@@ -4070,7 +4681,10 @@
         "solutionDe": "Weil die Technik interessant ist, möchte ich in Japan arbeiten.",
         "cat": "particle",
         "explanation": "Grund (おもしろいです) + から、dann der Wunsch mit で + たいです.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "から (weil)",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l12-f1-v2",
@@ -4090,7 +4704,10 @@
         "solutionDe": "Weil die Menschen in Japan freundlich sind, möchte ich in Nagoya wohnen.",
         "cat": "desu",
         "explanation": "しんせつ ist ein な-Adjektiv: Vor です steht kein な. Also しんせつですから.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "から (weil)",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l12-g1",
@@ -4130,7 +4747,10 @@
         "solutionDe": "Weil die Menschen in Nagoya freundlich sind, möchte ich in Nagoya wohnen.",
         "cat": "particle",
         "explanation": "Jeder sinnvolle Grund + から mit einem Wunsch + たいです zählt. すみます nimmt に.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "から (weil)",
+        "wordGroup": "Wohnen"
       },
       {
         "id": "l12-h1",
@@ -4170,7 +4790,10 @@
         "solutionDe": "Weil die japanische Technik interessant ist, möchte ich in einer japanischen Fabrik arbeiten. Außerdem ist Japan sicher, deshalb möchte ich in Nagoya wohnen.",
         "cat": "interview",
         "explanation": "Erst der Grund mit から, dann der Wunsch mit たいです. Ein persönlicher Grund (Beruf, Technik) wirkt im Interview am stärksten.",
-        "tag": "interview"
+        "tag": "interview",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   },
@@ -4192,11 +4815,13 @@
         "choices": [
           {
             "id": "zusammen",
-            "label": "zusammen"
+            "label": "zusammen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "immer",
-            "label": "immer"
+            "label": "immer",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "viel",
@@ -4204,13 +4829,17 @@
           },
           {
             "id": "allein",
-            "label": "allein"
+            "label": "allein",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "viel",
         "cat": "vocab",
         "explanation": "たくさん (takusan) = viel, viele.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l13-a2",
@@ -4220,15 +4849,18 @@
         "choices": [
           {
             "id": "teuer",
-            "label": "teuer"
+            "label": "teuer",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "billig",
-            "label": "billig"
+            "label": "billig",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "schwierig",
-            "label": "schwierig"
+            "label": "schwierig",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "busy",
@@ -4238,7 +4870,10 @@
         "correct": "busy",
         "cat": "vocab",
         "explanation": "いそがしい (isogashii) = beschäftigt. Ein い-Adjektiv: いそがしいです.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l13-a3",
@@ -4248,7 +4883,8 @@
         "choices": [
           {
             "id": "morgen",
-            "label": "morgen"
+            "label": "morgen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "first",
@@ -4256,17 +4892,22 @@
           },
           {
             "id": "jedentag",
-            "label": "jeden Tag"
+            "label": "jeden Tag",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "wochenende",
-            "label": "am Wochenende"
+            "label": "am Wochenende",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "first",
         "cat": "vocab",
         "explanation": "はじめて (hajimete) = zum ersten Mal. Kennst du aus はじめまして.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l13-a4",
@@ -4276,15 +4917,18 @@
         "choices": [
           {
             "id": "montag",
-            "label": "Montag"
+            "label": "Montag",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "einmonat",
-            "label": "ein Monat"
+            "label": "ein Monat",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "juli",
-            "label": "Juli"
+            "label": "Juli",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "januar",
@@ -4294,7 +4938,10 @@
         "correct": "januar",
         "cat": "vocab",
         "explanation": "いち (1) + がつ (Monat) = Januar. Ein Monat lang heißt dagegen いっかげつ.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l13-b1",
@@ -4306,7 +4953,8 @@
           {
             "id": "to",
             "label": "と",
-            "detail": "to"
+            "detail": "to",
+            "errorType": "Partikel"
           },
           {
             "id": "demo",
@@ -4316,18 +4964,23 @@
           {
             "id": "e",
             "label": "へ",
-            "detail": "e"
+            "detail": "e",
+            "errorType": "Partikel"
           },
           {
             "id": "wo",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           }
         ],
         "correct": "demo",
         "cat": "particle",
         "explanation": "«Aber» am Anfang des zweiten Satzes: Satz。でも、Satz。",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "でも",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "l13-b2",
@@ -4339,12 +4992,14 @@
           {
             "id": "no",
             "label": "の",
-            "detail": "no"
+            "detail": "no",
+            "errorType": "Partikel"
           },
           {
             "id": "e",
             "label": "へ",
-            "detail": "e"
+            "detail": "e",
+            "errorType": "Partikel"
           },
           {
             "id": "kara",
@@ -4354,13 +5009,17 @@
           {
             "id": "wo",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           }
         ],
         "correct": "kara",
         "cat": "particle",
         "explanation": "Wiederholung Lektion 12: Grund + から、Folge.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "から (weil)",
+        "wordGroup": "Wohnen"
       },
       {
         "id": "l13-b3",
@@ -4372,17 +5031,20 @@
           {
             "id": "dare",
             "label": "だれ",
-            "detail": "dare"
+            "detail": "dare",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "mada",
             "label": "まだ",
-            "detail": "mada"
+            "detail": "mada",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "itsu",
             "label": "いつ",
-            "detail": "itsu"
+            "detail": "itsu",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "mou",
@@ -4393,7 +5055,10 @@
         "correct": "mou",
         "cat": "vocab",
         "explanation": "«schon» = もう, meist mit Vergangenheit (〜ました). «noch nicht» wäre まだ.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "もう/まだ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l13-c1",
@@ -4415,7 +5080,10 @@
         "targetDe": "ein bisschen",
         "cat": "yoon",
         "explanation": "ち + kleines ょ = ちょ, dann kleines っ (Pause) und と.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l13-c2",
@@ -4437,7 +5105,10 @@
         "targetDe": "teuer, hoch",
         "cat": "iadj",
         "explanation": "たかい – das い am Ende gehört zum い-Adjektiv und fällt nie weg.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l13-d1",
@@ -4455,7 +5126,10 @@
         "solutionDe": "sind billig",
         "cat": "iadj",
         "explanation": "やすい ist ein い-Adjektiv: Das い bleibt, dann です.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l13-d2",
@@ -4473,7 +5147,10 @@
         "solutionDe": "sind freundlich",
         "cat": "iadj",
         "explanation": "しんせつ ist ein な-Adjektiv: am Satzende direkt です, ohne な und ohne い.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l13-e1",
@@ -4494,7 +5171,10 @@
         "solutionDe": "Japanisch ist schwierig. Aber es macht Spaß.",
         "cat": "iadj",
         "explanation": "Zwei い-Adjektive mit です, verbunden durch でも am Anfang des zweiten Satzes. Das い bleibt jeweils stehen.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l13-e2",
@@ -4515,7 +5195,10 @@
         "solutionDe": "Weil ich in Japan arbeiten möchte, lerne ich jeden Tag Japanisch.",
         "cat": "particle",
         "explanation": "Grund (はたらきたいです) + から、dann die Folge. Ort der Handlung mit で, Objekt mit を.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "でも",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "l13-f1",
@@ -4534,7 +5217,10 @@
         "solutionDe": "Ich esse in der Kantine zu Mittag.",
         "cat": "yoon",
         "explanation": "Kantine = しょくどう: kleines ょ (sho), nicht よ in voller Größe (shi-yo).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Essen"
       },
       {
         "id": "l13-g1",
@@ -4568,7 +5254,10 @@
         "solutionDe": "Die Arbeit ist stressig. Aber ich lerne jeden Tag Japanisch.",
         "cat": "particle",
         "explanation": "Jeder sinnvolle Gegensatz mit でも oder ですが zählt. Achte bei い-Adjektiven auf das い vor です.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "でも",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "l13-h1",
@@ -4603,7 +5292,10 @@
         "solutionDe": "Nein, noch nicht. Aber im Januar fahre ich zum ersten Mal nach Nagoya.",
         "cat": "interview",
         "explanation": "Kurz antworten (いいえ、まだ ありません), dann mit でも positiv weiter: dein konkreter Plan zeigt Motivation.",
-        "tag": "interview"
+        "tag": "interview",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   },
@@ -4627,7 +5319,8 @@
         "choices": [
           {
             "id": "vogel",
-            "label": "Vogel"
+            "label": "Vogel",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "katze",
@@ -4635,16 +5328,21 @@
           },
           {
             "id": "fisch",
-            "label": "Fisch"
+            "label": "Fisch",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "pferd",
-            "label": "Pferd"
+            "label": "Pferd",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "katze",
         "cat": "vocab",
-        "explanation": "ねこ (neko) = Katze. Ein Tier, also später mit います."
+        "explanation": "ねこ (neko) = Katze. Ein Tier, also später mit います.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verben"
       },
       {
         "id": "l14-a2",
@@ -4655,11 +5353,13 @@
         "choices": [
           {
             "id": "tisch",
-            "label": "Tisch"
+            "label": "Tisch",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "fenster",
-            "label": "Fenster"
+            "label": "Fenster",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "tasche",
@@ -4667,12 +5367,16 @@
           },
           {
             "id": "stuhl",
-            "label": "Stuhl"
+            "label": "Stuhl",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "tasche",
         "cat": "vocab",
-        "explanation": "かばん (kaban) = Tasche. Ein Ding, also mit あります."
+        "explanation": "かばん (kaban) = Tasche. Ein Ding, also mit あります.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verben"
       },
       {
         "id": "l14-a3",
@@ -4687,20 +5391,26 @@
           },
           {
             "id": "hut",
-            "label": "Hut"
+            "label": "Hut",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "mantel",
-            "label": "Mantel"
+            "label": "Mantel",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "schuh",
-            "label": "Schuh"
+            "label": "Schuh",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "schirm",
         "cat": "vocab",
-        "explanation": "かさ (kasa) = Regenschirm."
+        "explanation": "かさ (kasa) = Regenschirm.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l14-a4",
@@ -4711,15 +5421,18 @@
         "choices": [
           {
             "id": "wasser",
-            "label": "Wasser"
+            "label": "Wasser",
+            "errorType": "Kanji-Lesung"
           },
           {
             "id": "feuer",
-            "label": "Feuer"
+            "label": "Feuer",
+            "errorType": "Kanji-Lesung"
           },
           {
             "id": "gold",
-            "label": "Gold"
+            "label": "Gold",
+            "errorType": "Kanji-Lesung"
           },
           {
             "id": "baum",
@@ -4728,7 +5441,10 @@
         ],
         "correct": "baum",
         "cat": "vocab",
-        "explanation": "木 (ki) = Baum. Du siehst es auch in もくようび, dem Donnerstag."
+        "explanation": "木 (ki) = Baum. Du siehst es auch in もくようび, dem Donnerstag.",
+        "errorType": "Kanji-Lesung",
+        "grammar": "Kanji",
+        "wordGroup": "Kanji"
       },
       {
         "id": "l14-b1",
@@ -4741,7 +5457,8 @@
           {
             "id": "kau",
             "label": "かいます",
-            "detail": "kaimasu"
+            "detail": "kaimasu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "aru",
@@ -4751,17 +5468,22 @@
           {
             "id": "nomu",
             "label": "のみます",
-            "detail": "nomimasu"
+            "detail": "nomimasu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "yomu",
             "label": "よみます",
-            "detail": "yomimasu"
+            "detail": "yomimasu",
+            "errorType": "Verbform/Konjugation"
           }
         ],
         "correct": "aru",
         "cat": "masu",
-        "explanation": "Tische und andere Dinge: が あります. います wäre für Menschen und Tiere."
+        "explanation": "Tische und andere Dinge: が あります. います wäre für Menschen und Tiere.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "あります/います",
+        "wordGroup": "Wohnen"
       },
       {
         "id": "l14-b2",
@@ -4774,17 +5496,20 @@
           {
             "id": "neru",
             "label": "ねます",
-            "detail": "nemasu"
+            "detail": "nemasu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "kuru",
             "label": "きます",
-            "detail": "kimasu"
+            "detail": "kimasu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "oku",
             "label": "おきます",
-            "detail": "okimasu"
+            "detail": "okimasu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "iru",
@@ -4794,7 +5519,10 @@
         ],
         "correct": "iru",
         "cat": "masu",
-        "explanation": "Kinder sind Lebewesen: が います. Dinge stehen mit あります."
+        "explanation": "Kinder sind Lebewesen: が います. Dinge stehen mit あります.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "あります/います",
+        "wordGroup": "Orte"
       },
       {
         "id": "l14-b3",
@@ -4807,12 +5535,14 @@
           {
             "id": "e",
             "label": "へ",
-            "detail": "e"
+            "detail": "e",
+            "errorType": "Partikel"
           },
           {
             "id": "o",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           },
           {
             "id": "de",
@@ -4822,12 +5552,16 @@
           {
             "id": "to",
             "label": "と",
-            "detail": "to"
+            "detail": "to",
+            "errorType": "Partikel"
           }
         ],
         "correct": "de",
         "cat": "particle",
-        "explanation": "Wo du etwas tust: で. へ/に wäre das Ziel einer Bewegung."
+        "explanation": "Wo du etwas tust: で. へ/に wäre das Ziel einer Bewegung.",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l14-c1",
@@ -4849,7 +5583,10 @@
         "targetRomaji": "zasshi",
         "targetDe": "Zeitschrift",
         "cat": "sokuon",
-        "explanation": "ざっし – kleines っ vor し, kurze Pause. Ein großes つ wäre «tsu»."
+        "explanation": "ざっし – kleines っ vor し, kurze Pause. Ein großes つ wäre «tsu».",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l14-c2",
@@ -4871,7 +5608,10 @@
         "targetRomaji": "kyoushitsu",
         "targetDe": "Klassenzimmer",
         "cat": "yoon",
-        "explanation": "き + kleines ょ + う (langes o) + しつ. Mit großem よ liest man es falsch."
+        "explanation": "き + kleines ょ + う (langes o) + しつ. Mit großem よ liest man es falsch.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l14-d1",
@@ -4889,7 +5629,10 @@
         "solutionRomaji": "shinbun",
         "solutionDe": "Zeitung",
         "cat": "vocab",
-        "explanation": "しんぶん (shinbun) = Zeitung. Das を markiert, was du liest."
+        "explanation": "しんぶん (shinbun) = Zeitung. Das を markiert, was du liest.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "l14-d2",
@@ -4907,7 +5650,10 @@
         "solutionRomaji": "jouzu desu",
         "solutionDe": "ist gut in",
         "cat": "desu",
-        "explanation": "じょうず ist ein な-Wort: direkt です, ohne な und ohne い. が markiert die Fähigkeit."
+        "explanation": "じょうず ist ein な-Wort: direkt です, ohne な und ohne い. が markiert die Fähigkeit.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "です",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l14-e1",
@@ -4925,7 +5671,10 @@
         "solutionRomaji": "Niwa ni ike ga arimasu.",
         "solutionDe": "Im Garten gibt es einen Teich.",
         "cat": "masu",
-        "explanation": "Ort + に, Ding + が, dann あります. Ein Teich ist kein Lebewesen."
+        "explanation": "Ort + に, Ding + が, dann あります. Ein Teich ist kein Lebewesen.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "あります/います",
+        "wordGroup": "Verben"
       },
       {
         "id": "l14-e2",
@@ -4943,7 +5692,10 @@
         "solutionRomaji": "Kuruma ni inu ga imasu.",
         "solutionDe": "Im Auto ist ein Hund.",
         "cat": "masu",
-        "explanation": "Ein Hund lebt: います, nicht あります. Ort weiter mit に."
+        "explanation": "Ein Hund lebt: います, nicht あります. Ort weiter mit に.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "あります/います",
+        "wordGroup": "Verben"
       },
       {
         "id": "l14-f1",
@@ -4961,7 +5713,10 @@
         "solutionRomaji": "Koko wa kissaten desu.",
         "solutionDe": "Hier ist ein Café.",
         "cat": "sokuon",
-        "explanation": "Café = きっさてん: das っ vor さ muss klein sein. Ein großes つ liest man «tsu»."
+        "explanation": "Café = きっさてん: das っ vor さ muss klein sein. Ein großes つ liest man «tsu».",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l14-g1",
@@ -4994,7 +5749,10 @@
         "solutionRomaji": "Heya ni tsukue ga arimasu. Inu ga imasu.",
         "solutionDe": "Im Zimmer gibt es einen Tisch. Es gibt einen Hund.",
         "cat": "masu",
-        "explanation": "Beide Verben zählen, solange Ding und Lebewesen auseinandergehalten sind."
+        "explanation": "Beide Verben zählen, solange Ding und Lebewesen auseinandergehalten sind.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "あります/います",
+        "wordGroup": "Wohnen"
       },
       {
         "id": "l14-h1",
@@ -5030,7 +5788,10 @@
         "solutionRomaji": "Yonin imasu. Ryoushin ga imasu.",
         "solutionDe": "Wir sind vier. Meine Eltern sind dabei.",
         "cat": "interview",
-        "explanation": "Kurz und konkret: Zahl + にん + います. Das reicht im Interview."
+        "explanation": "Kurz und konkret: Zahl + にん + います. Das reicht im Interview.",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Familie"
       }
     ]
   },
@@ -5054,7 +5815,8 @@
         "choices": [
           {
             "id": "reise",
-            "label": "Reise"
+            "label": "Reise",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "essen",
@@ -5062,16 +5824,21 @@
           },
           {
             "id": "zimmer",
-            "label": "Zimmer"
+            "label": "Zimmer",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "arbeit",
-            "label": "Arbeit"
+            "label": "Arbeit",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "essen",
         "cat": "vocab",
-        "explanation": "りょうり (ryouri) = Essen, Kochen. りょうりが すきです = ich mag Kochen / das Essen."
+        "explanation": "りょうり (ryouri) = Essen, Kochen. りょうりが すきです = ich mag Kochen / das Essen.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Essen"
       },
       {
         "id": "l15-a2",
@@ -5086,20 +5853,26 @@
           },
           {
             "id": "film",
-            "label": "Film"
+            "label": "Film",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "sport",
-            "label": "Sport"
+            "label": "Sport",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "bild",
-            "label": "Bild"
+            "label": "Bild",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "musik",
         "cat": "vocab",
-        "explanation": "おんがく (ongaku) = Musik."
+        "explanation": "おんがく (ongaku) = Musik.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l15-a3",
@@ -5110,15 +5883,18 @@
         "choices": [
           {
             "id": "theater",
-            "label": "Theater"
+            "label": "Theater",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "lied",
-            "label": "Lied"
+            "label": "Lied",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "foto",
-            "label": "Foto"
+            "label": "Foto",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "film",
@@ -5127,7 +5903,10 @@
         ],
         "correct": "film",
         "cat": "vocab",
-        "explanation": "えいが (eiga) = Film. えいがを みます = einen Film sehen."
+        "explanation": "えいが (eiga) = Film. えいがを みます = einen Film sehen.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verben"
       },
       {
         "id": "l15-a4",
@@ -5138,11 +5917,13 @@
         "choices": [
           {
             "id": "wer",
-            "label": "wer"
+            "label": "wer",
+            "errorType": "Kanji-Lesung"
           },
           {
             "id": "wann",
-            "label": "wann"
+            "label": "wann",
+            "errorType": "Kanji-Lesung"
           },
           {
             "id": "was",
@@ -5150,12 +5931,16 @@
           },
           {
             "id": "wo",
-            "label": "wo"
+            "label": "wo",
+            "errorType": "Kanji-Lesung"
           }
         ],
         "correct": "was",
         "cat": "vocab",
-        "explanation": "何 (nani / nan) = was. In Fragen oft なに, vor manchen Zählwörtern なん."
+        "explanation": "何 (nani / nan) = was. In Fragen oft なに, vor manchen Zählwörtern なん.",
+        "errorType": "Kanji-Lesung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Kanji"
       },
       {
         "id": "l15-b1",
@@ -5168,12 +5953,14 @@
           {
             "id": "kirei",
             "label": "きれい",
-            "detail": "kirei"
+            "detail": "kirei",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "genki",
             "label": "げんき",
-            "detail": "genki"
+            "detail": "genki",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "suki",
@@ -5183,12 +5970,16 @@
           {
             "id": "shizuka",
             "label": "しずか",
-            "detail": "shizuka"
+            "detail": "shizuka",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "suki",
         "cat": "desu",
-        "explanation": "mögen = すきです. Das, was du magst, markierst du mit が, nicht mit を."
+        "explanation": "mögen = すきです. Das, was du magst, markierst du mit が, nicht mit を.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "すき/きらい",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l15-b2",
@@ -5201,7 +5992,8 @@
           {
             "id": "yuumei",
             "label": "ゆうめい",
-            "detail": "yuumei"
+            "detail": "yuumei",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "kirai",
@@ -5211,17 +6003,22 @@
           {
             "id": "benri",
             "label": "べんり",
-            "detail": "benri"
+            "detail": "benri",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "suteki",
             "label": "すてき",
-            "detail": "suteki"
+            "detail": "suteki",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "kirai",
         "cat": "desu",
-        "explanation": "nicht mögen = きらいです. Auch hier steht が vor dem Wort."
+        "explanation": "nicht mögen = きらいです. Auch hier steht が vor dem Wort.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "すき/きらい",
+        "wordGroup": "Essen"
       },
       {
         "id": "l15-b3",
@@ -5234,17 +6031,20 @@
           {
             "id": "masu",
             "label": "のみます",
-            "detail": "nomimasu"
+            "detail": "nomimasu",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "mashita",
             "label": "のみました",
-            "detail": "nomimashita"
+            "detail": "nomimashita",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "tai",
             "label": "のみたい",
-            "detail": "nomitai"
+            "detail": "nomitai",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "masen",
@@ -5254,7 +6054,10 @@
         ],
         "correct": "masen",
         "cat": "masu",
-        "explanation": "あまり und ぜんぜん stehen mit der Verneinung: のみません, nicht のみます."
+        "explanation": "あまり und ぜんぜん stehen mit der Verneinung: のみません, nicht のみます.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Essen"
       },
       {
         "id": "l15-c1",
@@ -5276,7 +6079,10 @@
         "targetRomaji": "gyuunyuu",
         "targetDe": "Milch",
         "cat": "yoon",
-        "explanation": "ぎ + kleines ゅ + う (langes u), dann にゅう noch einmal. Großes ゆ wäre falsch."
+        "explanation": "ぎ + kleines ゅ + う (langes u), dann にゅう noch einmal. Großes ゆ wäre falsch.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Essen"
       },
       {
         "id": "l15-c2",
@@ -5298,7 +6104,10 @@
         "targetRomaji": "shourai",
         "targetDe": "Zukunft",
         "cat": "long",
-        "explanation": "し + kleines ょ + う (langes o) + らい. しょうらいに = in Zukunft."
+        "explanation": "し + kleines ょ + う (langes o) + らい. しょうらいに = in Zukunft.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l15-d1",
@@ -5315,7 +6124,10 @@
         "solutionRomaji": "yoku",
         "solutionDe": "oft",
         "cat": "vocab",
-        "explanation": "よく = oft. Es steht vor dem Objekt. ときどき wäre «manchmal»."
+        "explanation": "よく = oft. Es steht vor dem Objekt. ときどき wäre «manchmal».",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Verben"
       },
       {
         "id": "l15-d2",
@@ -5333,7 +6145,10 @@
         "solutionRomaji": "tokui desu",
         "solutionDe": "ist gut in",
         "cat": "desu",
-        "explanation": "とくいです = ist gut in etwas. Wie すき steht die Sache mit が."
+        "explanation": "とくいです = ist gut in etwas. Wie すき steht die Sache mit が.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "すき/きらい",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l15-e1",
@@ -5351,7 +6166,10 @@
         "solutionRomaji": "Watashi wa tokidoki kouen ni ikimasu.",
         "solutionDe": "Ich gehe manchmal in den Park.",
         "cat": "masu",
-        "explanation": "ときどき = manchmal, vor dem Ort. Ziel einer Bewegung mit に, Verb いきます."
+        "explanation": "ときどき = manchmal, vor dem Ort. Ziel einer Bewegung mit に, Verb いきます.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Orte"
       },
       {
         "id": "l15-e2",
@@ -5369,7 +6187,10 @@
         "solutionRomaji": "Nihon de hatarakitai desu kara, mainichi nihongo o benkyou shimasu.",
         "solutionDe": "Weil ich in Japan arbeiten möchte, lerne ich jeden Tag Japanisch.",
         "cat": "particle",
-        "explanation": "Wiederholung: Wunsch mit たいです, Grund mit から, Objekt mit を."
+        "explanation": "Wiederholung: Wunsch mit たいです, Grund mit から, Objekt mit を.",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Verben"
       },
       {
         "id": "l15-f1",
@@ -5387,7 +6208,10 @@
         "solutionRomaji": "Raishuu Toukyou ni ikimasu.",
         "solutionDe": "Nächste Woche fahre ich nach Tokio.",
         "cat": "yoon",
-        "explanation": "nächste Woche = らいしゅう: し + kleines ゅ + う. Großes ゆ liest man «shi-yu»."
+        "explanation": "nächste Woche = らいしゅう: し + kleines ゅ + う. Großes ゆ liest man «shi-yu».",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Orte"
       },
       {
         "id": "l15-g1",
@@ -5422,7 +6246,10 @@
         "solutionRomaji": "Tenisu ga suki desu. Yoku tenisu o shimasu.",
         "solutionDe": "Ich mag Tennis. Ich spiele oft Tennis.",
         "cat": "desu",
-        "explanation": "Jeder echte Satz mit すき/きらい und einem Häufigkeitswort zählt."
+        "explanation": "Jeder echte Satz mit すき/きらい und einem Häufigkeitswort zählt.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "すき/きらい",
+        "wordGroup": "Alltag"
       },
       {
         "id": "l15-h1",
@@ -5459,7 +6286,10 @@
         "solutionRomaji": "Tokidoki hon o yomimasu. Hon ga suki desu.",
         "solutionDe": "Ich lese manchmal. Ich mag Bücher.",
         "cat": "interview",
-        "explanation": "Im Interview reicht ein konkretes Hobby plus ます. が すきです macht die Antwort persönlich."
+        "explanation": "Im Interview reicht ein konkretes Hobby plus ます. が すきです macht die Antwort persönlich.",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   },
@@ -5484,11 +6314,13 @@
         "choices": [
           {
             "id": "abend",
-            "label": "Abend"
+            "label": "Abend",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "mittag",
-            "label": "Mittag"
+            "label": "Mittag",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "morgen",
@@ -5496,12 +6328,16 @@
           },
           {
             "id": "nacht",
-            "label": "Nacht"
+            "label": "Nacht",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "morgen",
         "cat": "vocab",
-        "explanation": "あさ (asa) = Morgen als Tageszeit. «Morgen» als nächster Tag ist あした."
+        "explanation": "あさ (asa) = Morgen als Tageszeit. «Morgen» als nächster Tag ist あした.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-a2",
@@ -5516,20 +6352,26 @@
           },
           {
             "id": "woche",
-            "label": "Woche"
+            "label": "Woche",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "stunde",
-            "label": "Stunde"
+            "label": "Stunde",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "jahr",
-            "label": "Jahr"
+            "label": "Jahr",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "nacht",
         "cat": "vocab",
-        "explanation": "よる (yoru) = Abend, Nacht. よるに = abends / nachts."
+        "explanation": "よる (yoru) = Abend, Nacht. よるに = abends / nachts.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-a3",
@@ -5540,7 +6382,8 @@
         "choices": [
           {
             "id": "morgen",
-            "label": "Morgen"
+            "label": "Morgen",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "mittag",
@@ -5548,16 +6391,21 @@
           },
           {
             "id": "pause",
-            "label": "Pause"
+            "label": "Pause",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "mittagessen",
-            "label": "Mittagessen"
+            "label": "Mittagessen",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "mittag",
         "cat": "vocab",
-        "explanation": "ひる (hiru) = Mittag, die Tageszeit. Das Mittagessen ist ひるごはん."
+        "explanation": "ひる (hiru) = Mittag, die Tageszeit. Das Mittagessen ist ひるごはん.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Essen"
       },
       {
         "id": "l16-a4",
@@ -5568,15 +6416,18 @@
         "choices": [
           {
             "id": "tag",
-            "label": "Tag"
+            "label": "Tag",
+            "errorType": "Kanji-Lesung"
           },
           {
             "id": "monat",
-            "label": "Monat"
+            "label": "Monat",
+            "errorType": "Kanji-Lesung"
           },
           {
             "id": "berg",
-            "label": "Berg"
+            "label": "Berg",
+            "errorType": "Kanji-Lesung"
           },
           {
             "id": "zeit",
@@ -5585,7 +6436,10 @@
         ],
         "correct": "zeit",
         "cat": "vocab",
-        "explanation": "時 (toki / ji) = Zeit, Uhr. In der Uhrzeit liest du es じ: さんじ = 3 Uhr."
+        "explanation": "時 (toki / ji) = Zeit, Uhr. In der Uhrzeit liest du es じ: さんじ = 3 Uhr.",
+        "errorType": "Kanji-Lesung",
+        "grammar": "Kanji",
+        "wordGroup": "Kanji"
       },
       {
         "id": "l16-b1",
@@ -5598,7 +6452,8 @@
           {
             "id": "de",
             "label": "で",
-            "detail": "de"
+            "detail": "de",
+            "errorType": "Partikel"
           },
           {
             "id": "ni",
@@ -5608,17 +6463,22 @@
           {
             "id": "wo",
             "label": "を",
-            "detail": "o"
+            "detail": "o",
+            "errorType": "Partikel"
           },
           {
             "id": "e",
             "label": "へ",
-            "detail": "e"
+            "detail": "e",
+            "errorType": "Partikel"
           }
         ],
         "correct": "ni",
         "cat": "particle",
-        "explanation": "Uhrzeit als Zeitpunkt: Zahl + じ + に. くじに = um 9 Uhr."
+        "explanation": "Uhrzeit als Zeitpunkt: Zahl + じ + に. くじに = um 9 Uhr.",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-b2",
@@ -5631,17 +6491,20 @@
           {
             "id": "shika",
             "label": "しか",
-            "detail": "shika"
+            "detail": "shika",
+            "errorType": "Partikel"
           },
           {
             "id": "goro",
             "label": "ごろ",
-            "detail": "goro"
+            "detail": "goro",
+            "errorType": "Partikel"
           },
           {
             "id": "demo",
             "label": "でも",
-            "detail": "demo"
+            "detail": "demo",
+            "errorType": "Partikel"
           },
           {
             "id": "kara",
@@ -5651,7 +6514,10 @@
         ],
         "correct": "kara",
         "cat": "particle",
-        "explanation": "von … bis … = から … まで. Hier: はちじから ごじまで."
+        "explanation": "von … bis … = から … まで. Hier: はちじから ごじまで.",
+        "errorType": "Partikel",
+        "grammar": "から/まで",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-b3",
@@ -5664,12 +6530,14 @@
           {
             "id": "juppun",
             "label": "じゅうふん",
-            "detail": "juufun"
+            "detail": "juufun",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "jippun",
             "label": "じっぷん",
-            "detail": "jippun"
+            "detail": "jippun",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "juppun2",
@@ -5679,12 +6547,16 @@
           {
             "id": "juupun",
             "label": "じゅうぷん",
-            "detail": "juupun"
+            "detail": "juupun",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "juppun2",
         "cat": "sokuon",
-        "explanation": "10 Minuten = じゅっぷん: じゅう wird zu じゅっ, und ふん wird zu ぷん."
+        "explanation": "10 Minuten = じゅっぷん: じゅう wird zu じゅっ, und ふん wird zu ぷん.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-c1",
@@ -5706,7 +6578,10 @@
         "targetRomaji": "suiyoubi",
         "targetDe": "Mittwoch",
         "cat": "long",
-        "explanation": "すい + よう (よ + う, langes o) + び. Das よ ist groß, das o hält das う lang."
+        "explanation": "すい + よう (よ + う, langes o) + び. Das よ ist groß, das o hält das う lang.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-c2",
@@ -5728,7 +6603,10 @@
         "targetRomaji": "shuumatsu",
         "targetDe": "Wochenende",
         "cat": "yoon",
-        "explanation": "し + kleines ゅ + う (langes u) + まつ. Nicht しゆう mit großem ゆ."
+        "explanation": "し + kleines ゅ + う (langes u) + まつ. Nicht しゆう mit großem ゆ.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-d1",
@@ -5746,7 +6624,10 @@
         "solutionRomaji": "rokuji",
         "solutionDe": "6 Uhr",
         "cat": "vocab",
-        "explanation": "6 Uhr = ろくじ. Der Zeitpunkt に steht schon im Satz."
+        "explanation": "6 Uhr = ろくじ. Der Zeitpunkt に steht schon im Satz.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-d2",
@@ -5764,7 +6645,10 @@
         "solutionRomaji": "nichiyoubi",
         "solutionDe": "Sonntag",
         "cat": "long",
-        "explanation": "Sonntag = にちようび. Wie die anderen Tage: よう (langes o) + び."
+        "explanation": "Sonntag = にちようび. Wie die anderen Tage: よう (langes o) + び.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-e1",
@@ -5782,7 +6666,10 @@
         "solutionRomaji": "Juuji kara juuichiji made nihongo o benkyou shimasu.",
         "solutionDe": "Ich lerne Japanisch von 10 bis 11 Uhr.",
         "cat": "particle",
-        "explanation": "から … まで rahmt die Zeit. Das Objekt にほんご steht mit を."
+        "explanation": "から … まで rahmt die Zeit. Das Objekt にほんご steht mit を.",
+        "errorType": "Partikel",
+        "grammar": "から/まで",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-e2",
@@ -5800,7 +6687,10 @@
         "solutionRomaji": "Mokuyoubi ni Nagoya ni ikitai desu.",
         "solutionDe": "Am Donnerstag möchte ich nach Nagoya fahren.",
         "cat": "masu",
-        "explanation": "Wochentag + に, Ziel + に, Wunsch: いきます → いきたいです."
+        "explanation": "Wochentag + に, Ziel + に, Wunsch: いきます → いきたいです.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-f1",
@@ -5818,7 +6708,10 @@
         "solutionRomaji": "Kayoubi wa yasumi desu.",
         "solutionDe": "Dienstag habe ich frei.",
         "cat": "long",
-        "explanation": "Dienstag = かようび. Das o in よう ist lang: よ + う, nicht nur よ."
+        "explanation": "Dienstag = かようび. Das o in よう ist lang: よ + う, nicht nur よ.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-g1",
@@ -5866,7 +6759,10 @@
         "solutionRomaji": "Shigoto wa kuji kara goji made desu. Nichiyoubi wa yasumi desu.",
         "solutionDe": "Ich arbeite von 9 bis 5. Sonntag habe ich frei.",
         "cat": "particle",
-        "explanation": "Ein Satz mit から…まで, ein Satz mit einem ようび. Uhrzeiten in じ."
+        "explanation": "Ein Satz mit から…まで, ein Satz mit einem ようび. Uhrzeiten in じ.",
+        "errorType": "Partikel",
+        "grammar": "から/まで",
+        "wordGroup": "Zeit/Tage"
       },
       {
         "id": "l16-h1",
@@ -5898,7 +6794,10 @@
         "solutionRomaji": "Shichiji han ni okimasu. Sorekara gakkou ni ikimasu.",
         "solutionDe": "Ich stehe um halb acht auf. Danach gehe ich zur Schule.",
         "cat": "interview",
-        "explanation": "Halb = はん direkt nach じ: しちじはんに = um 7:30. Zeitpunkt mit に."
+        "explanation": "Halb = はん direkt nach じ: しちじはんに = um 7:30. Zeitpunkt mit に.",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   },
@@ -5927,18 +6826,23 @@
           {
             "id": "big",
             "label": "とうきよ",
-            "detail": "toukiyo"
+            "detail": "toukiyo",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "short",
             "label": "とうきょ",
-            "detail": "toukyo"
+            "detail": "toukyo",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "ok",
         "cat": "yoon",
         "explanation": "とうきょう – kleines ょ und langes o als う am Ende.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Orte"
       },
       {
         "id": "d2",
@@ -5954,18 +6858,23 @@
           {
             "id": "big",
             "label": "ちよきん",
-            "detail": "chiyokin"
+            "detail": "chiyokin",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "shi",
             "label": "しょきん",
-            "detail": "shokin"
+            "detail": "shokin",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "ok",
         "cat": "chishi",
         "explanation": "ちょきん – ち + kleines ょ («tscho»).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "ち/し",
+        "wordGroup": "Alltag"
       },
       {
         "id": "d3",
@@ -5981,18 +6890,23 @@
           {
             "id": "short",
             "label": "おおき",
-            "detail": "ooki"
+            "detail": "ooki",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "na",
             "label": "おおきいな",
-            "detail": "ookii na"
+            "detail": "ookii na",
+            "errorType": "Verbform/Konjugation"
           }
         ],
         "correct": "ok",
         "cat": "iadj",
         "explanation": "おおきい – langes o + End-い. Nie な hinter い-Adjektiven.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "d4-v2",
@@ -6008,18 +6922,23 @@
           {
             "id": "kipu",
             "label": "きぷ",
-            "detail": "kipu"
+            "detail": "kipu",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "kitsupu",
             "label": "きつぷ",
-            "detail": "kitsupu"
+            "detail": "kitsupu",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "kippu",
         "cat": "sokuon",
         "explanation": "きっぷ (kippu): kleines っ vor ぷ – kurze Pause.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "d5",
@@ -6033,17 +6952,22 @@
           },
           {
             "id": "lehre",
-            "label": "Japanisch-Lehre (Ausbildung)"
+            "label": "Japanisch-Lehre (Ausbildung)",
+            "errorType": "Bedeutung/Vokabel"
           },
           {
             "id": "lehrer",
-            "label": "Japanischlehrer"
+            "label": "Japanischlehrer",
+            "errorType": "Bedeutung/Vokabel"
           }
         ],
         "correct": "ok",
         "cat": "vocab",
         "explanation": "がっこう = Schule, also にほんごがっこう = Japanisch-Sprachschule. Lehrer ist せんせい.",
-        "tag": "vocab"
+        "tag": "vocab",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "d6",
@@ -6059,23 +6983,29 @@
           {
             "id": "wa",
             "label": "は",
-            "detail": "wa"
+            "detail": "wa",
+            "errorType": "Partikel"
           },
           {
             "id": "no",
             "label": "の",
-            "detail": "no"
+            "detail": "no",
+            "errorType": "Partikel"
           },
           {
             "id": "ga",
             "label": "が",
-            "detail": "ga"
+            "detail": "ga",
+            "errorType": "Partikel"
           }
         ],
         "correct": "o",
         "cat": "wo",
         "explanation": "にほんごを べんきょうしています – を nicht weglassen.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Partikel",
+        "grammar": "を",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "d7",
@@ -6086,12 +7016,14 @@
           {
             "id": "big",
             "label": "でんしや",
-            "detail": "denshiya"
+            "detail": "denshiya",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "chi",
             "label": "でんちゃ",
-            "detail": "dencha"
+            "detail": "dencha",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -6102,7 +7034,10 @@
         "correct": "ok",
         "cat": "yoon",
         "explanation": "でんしゃ – し + kleines ゃ = «scha». Mit großem や wird es falsch gelesen.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Verkehr"
       },
       {
         "id": "d8",
@@ -6113,12 +7048,14 @@
           {
             "id": "short",
             "label": "こじょう",
-            "detail": "kojou"
+            "detail": "kojou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "big",
             "label": "こうじよう",
-            "detail": "koujiyou"
+            "detail": "koujiyou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -6129,7 +7066,10 @@
         "correct": "ok",
         "cat": "long",
         "explanation": "こうじょう – zwei lange o (こう, じょう) und ein kleines ょ.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "d9-v2",
@@ -6151,7 +7091,10 @@
         "targetDe": "Reise",
         "cat": "yoon",
         "explanation": "りょ (り + kleines ょ) + こ + う (langes o).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "d10-v2",
@@ -6173,7 +7116,10 @@
         "targetDe": "Hausaufgabe",
         "cat": "yoon",
         "explanation": "しゅ (し + kleines ゅ) + く + だ + い.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Schule/Lernen"
       },
       {
         "id": "d11",
@@ -6195,7 +7141,10 @@
         "targetDe": "schwierig",
         "cat": "iadj",
         "explanation": "むずかしい – das End-い des い-Adjektivs nie weglassen.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "d12",
@@ -6206,7 +7155,8 @@
           {
             "id": "big",
             "label": "びよういん",
-            "detail": "biyouin"
+            "detail": "biyouin",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -6216,13 +7166,17 @@
           {
             "id": "short",
             "label": "びょいん",
-            "detail": "byoin"
+            "detail": "byoin",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "ok",
         "cat": "yoon",
         "explanation": "びょういん – kleines ょ und langes o. Achtung: びよういん (großes よ) heißt Friseursalon!",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
       },
       {
         "id": "d13",
@@ -6233,12 +7187,14 @@
           {
             "id": "big",
             "label": "しよくどう",
-            "detail": "shiyokudou"
+            "detail": "shiyokudou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "short",
             "label": "しょくど",
-            "detail": "shokudo"
+            "detail": "shokudo",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -6249,7 +7205,10 @@
         "correct": "ok",
         "cat": "yoon",
         "explanation": "しょくどう – kleines ょ und langes o am Ende (どう).",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Essen"
       },
       {
         "id": "d14",
@@ -6260,7 +7219,8 @@
           {
             "id": "big",
             "label": "どうりよう",
-            "detail": "douriyou"
+            "detail": "douriyou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -6270,13 +7230,17 @@
           {
             "id": "short",
             "label": "どりょう",
-            "detail": "doryou"
+            "detail": "doryou",
+            "errorType": "Kana-Schreibung/Verwechslung"
           }
         ],
         "correct": "ok",
         "cat": "yoon",
         "explanation": "どうりょう – zwei lange o (どう, りょう) und ein kleines ょ.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Beruf/Arbeit"
       },
       {
         "id": "d15",
@@ -6287,7 +7251,8 @@
           {
             "id": "drop",
             "label": "おもしろ",
-            "detail": "omoshiro"
+            "detail": "omoshiro",
+            "errorType": "Verbform/Konjugation"
           },
           {
             "id": "ok",
@@ -6297,13 +7262,17 @@
           {
             "id": "long",
             "label": "おもしろうい",
-            "detail": "omoshiroui"
+            "detail": "omoshiroui",
+            "errorType": "Verbform/Konjugation"
           }
         ],
         "correct": "ok",
         "cat": "iadj",
         "explanation": "おもしろい – das い am Ende gehört zum い-Adjektiv und fällt nie weg.",
-        "tag": "grammar"
+        "tag": "grammar",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
       },
       {
         "id": "d16",
@@ -6314,12 +7283,14 @@
           {
             "id": "big",
             "label": "しゆうまつ",
-            "detail": "shiyuumatsu"
+            "detail": "shiyuumatsu",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "short",
             "label": "しゅまつ",
-            "detail": "shumatsu"
+            "detail": "shumatsu",
+            "errorType": "Kana-Schreibung/Verwechslung"
           },
           {
             "id": "ok",
@@ -6330,7 +7301,10 @@
         "correct": "ok",
         "cat": "yoon",
         "explanation": "しゅうまつ: kleines ゅ (shu) und danach う für das lange u.",
-        "tag": "kana"
+        "tag": "kana",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Zeit/Tage"
       }
     ]
   },
@@ -6505,7 +7479,10 @@
         "solutionDe": "Freut mich. Ich bin Tobias. Ich komme aus Deutschland. Ich bin 34. Ich bin CNC-Maschinenarbeiter. Ich lerne Japanisch.",
         "cat": "interview",
         "explanation": "Achte auf は = wa, を vor べんきょう, und Katakana bei Tobias / Deutschland / CNC.",
-        "tag": "interview"
+        "tag": "interview",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
       }
     ]
   }

@@ -229,6 +229,8 @@ canvas.pad {
   background: var(--bg);
 }
 .item .grow { flex: 1 1 220px; }
+.item.weak { border-color: var(--stamp); box-shadow: inset 4px 0 0 var(--stamp); }
+h3 { font-size: 1.05rem; margin: 18px 0 8px; }
 .bar { height: 10px; border-radius: 99px; background: var(--bg); border: 1px solid var(--line); overflow: hidden; min-width: 80px; flex: 1; }
 .bar > span { display: block; height: 100%; background: var(--stamp); }
 .modal-back {

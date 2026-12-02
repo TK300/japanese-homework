@@ -1,5 +1,5 @@
 /* Network first, then cache, so a later lesson file arrives and the last copy still opens offline. */
-const CACHE = "jp-hausaufgaben-v3";
+const CACHE = "jp-hausaufgaben-v4";
 const ASSETS = [
   "./",
   "./index.html",

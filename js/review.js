@@ -55,6 +55,9 @@
         lastWrongOn: today,
         lastReviewOn: (prev && prev.lastReviewOn) || "",
         dueOn: addDays(today, 1),
+        errorType: meta.errorType || (prev && prev.errorType) || "",
+        grammar: meta.grammar || (prev && prev.grammar) || "",
+        wordGroup: meta.wordGroup || (prev && prev.wordGroup) || "",
       };
     }
     return next;
@@ -196,7 +199,11 @@
       const dists = JP.seededShuffle(mutateKana(word), key).slice(0, 3);
       if (dists.length < 2) return null;
       const choices = [{ id: "ok", label: word }].concat(
-        dists.map((d, i) => ({ id: "d" + i, label: d }))
+        dists.map((d, i) => ({
+          id: "d" + i,
+          label: d,
+          errorType: "Kana-Schreibung/Verwechslung",
+        }))
       );
       return {
         id: id,
@@ -228,7 +235,11 @@
       ).slice(0, 3);
       if (dists.length < 2) return null;
       const choices = [{ id: "ok", label: gloss }].concat(
-        dists.map((d, i) => ({ id: "d" + i, label: d }))
+        dists.map((d, i) => ({
+          id: "d" + i,
+          label: d,
+          errorType: "Bedeutung/Vokabel",
+        }))
       );
       return {
         id: id,
@@ -316,7 +327,17 @@
     return { cats: cats, tags: tags };
   }
 
-  function pickReview(lessons, pool, lesson, today, limit) {
+  function matchesWeak(ex, weak) {
+    if (!weak) return 0;
+    let score = 0;
+    if ((weak.grammar || []).indexOf(ex.grammar) !== -1) score += 4;
+    if ((weak.wordGroup || []).indexOf(ex.wordGroup) !== -1) score += 2;
+    if ((weak.errorType || []).indexOf(ex.errorType) !== -1) score += 1;
+    return score;
+  }
+
+  function pickReview(lessons, pool, lesson, today, limit, extra) {
+    extra = extra || {};
     const idx = lessons.findIndex((l) => l.id === lesson.id);
     const earlier = {};
     lessons.slice(0, Math.max(idx, 0)).forEach((l) => {
@@ -355,6 +376,32 @@
       const made = makeBest(lessons, found.ex, found.lesson, today, others);
       if (!made) continue;
       chosen.push({ sourceId: found.ex.id, mode: made.mode, card: made.card });
+    }
+    const areas = extra.weak || {};
+    const mastered = extra.mastered || {};
+    const hasWeak =
+      (areas.grammar || []).length + (areas.wordGroup || []).length + (areas.errorType || []).length > 0;
+    if (hasWeak) {
+      const related = [];
+      lessons.forEach((les) => {
+        if (!earlier[les.id]) return;
+        les.exercises.forEach((ex) => {
+          if (mastered[ex.id]) return;
+          if (chosen.some((c) => c.sourceId === ex.id)) return;
+          const waiting = pool[ex.id];
+          if (waiting && waiting.dueOn && waiting.dueOn > today) return;
+          const score = matchesWeak(ex, areas);
+          if (score > 0) related.push({ ex: ex, les: les, score: score });
+        });
+      });
+      related.sort((a, b) => b.score - a.score || (rank[a.ex.type] || 9) - (rank[b.ex.type] || 9));
+      for (let i = 0; i < related.length && chosen.length < limit; i++) {
+        const item = related[i];
+        const others = blocked.concat(chosen.map((c) => c.card));
+        const made = makeBest(lessons, item.ex, item.les, today, others);
+        if (!made) continue;
+        chosen.push({ sourceId: item.ex.id, mode: made.mode, card: made.card });
+      }
     }
     return chosen;
   }

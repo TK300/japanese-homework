@@ -33,6 +33,8 @@
     reviews: emptyReviews(),
     pool: {},
     reviewQueue: {},
+    dims: emptyDims(),
+    evalSort: { errorType: "rate", grammar: "rate", wordGroup: "rate" },
     persistOk: true,
     storageWarn: "",
     copyMsg: "",
@@ -91,6 +93,7 @@
         : Object.assign({}, state.reviews, { strokes: {} }),
       pool: state.pool,
       reviewQueue: state.reviewQueue,
+      dims: state.dims,
       exportedAt: new Date().toISOString(),
     };
   }
@@ -146,6 +149,147 @@
       Object.assign(state.strokes, slice.strokes || {});
       state.evaluated[lid] = !!slice.evaluated;
     });
+    adoptDims(raw.dims);
+    enrichPool();
+    save();
+  }
+
+  function emptyDims() {
+    return { v: 1, seen: {}, errorType: {}, grammar: {}, wordGroup: {} };
+  }
+
+  const CAT_TO_ERROR = {
+    yoon: "Kana-Schreibung/Verwechslung",
+    sokuon: "Kana-Schreibung/Verwechslung",
+    long: "Kana-Schreibung/Verwechslung",
+    chishi: "Kana-Schreibung/Verwechslung",
+    script: "Kana-Schreibung/Verwechslung",
+    hand: "Kana-Schreibung/Verwechslung",
+    wo: "Partikel",
+    wa: "Partikel",
+    particle: "Partikel",
+    masu: "Verbform/Konjugation",
+    iadj: "Verbform/Konjugation",
+    desu: "Verbform/Konjugation",
+    narau: "Verbform/Konjugation",
+    vocab: "Bedeutung/Vokabel",
+    interview: "Hör-/Leseverständnis",
+  };
+
+  function sourceExercise(ex) {
+    const id = ex.sourceId || ex.id;
+    const found = RV.findExercise(LESSONS, id);
+    return found ? found.ex : ex;
+  }
+
+  function classify(ex, result) {
+    const base = sourceExercise(ex);
+    let errorType = base.errorType || "Bedeutung/Vokabel";
+    if (base.type === "mc" && result && result.state !== "richtig") {
+      const bagAnswers = ex.review ? state.reviews.answers : state.answers;
+      const cid = bagAnswers[ex.id];
+      const choice = (ex.choices || base.choices || []).find((c) => c.id === cid);
+      if (choice && choice.errorType) errorType = choice.errorType;
+    } else if (result && result.hints && result.hints.length && result.state !== "richtig") {
+      const mapped = CAT_TO_ERROR[result.hints[0].cat];
+      if (mapped) errorType = mapped;
+    }
+    return {
+      errorType: errorType,
+      grammar: base.grammar || "Wortschatz",
+      wordGroup: base.wordGroup || "Alltag",
+    };
+  }
+
+  function bumpDim(bucket, key, wrong) {
+    if (!key) return;
+    const row = bucket[key] || { wrong: 0, total: 0 };
+    row.total += 1;
+    if (wrong) row.wrong += 1;
+    bucket[key] = row;
+  }
+
+  function noteDim(ex, result) {
+    if (!result || result.state === "offen") return;
+    if (result.note === "Nicht beantwortet." || result.note === "Handschrift nicht selbst bewertet.") return;
+    const peeked = result.note && result.note.indexOf("Lösung angesehen") === 0;
+    if (!String(result.your || "").trim() && !peeked && result.state !== "richtig") return;
+    const info = classify(ex, result);
+    const id = ex.sourceId || ex.id;
+    const sig = result.state + "|" + info.errorType + "|" + info.grammar + "|" + info.wordGroup;
+    if (!state.dims || !state.dims.seen) state.dims = emptyDims();
+    if (state.dims.seen[id] === sig) return;
+    state.dims.seen[id] = sig;
+    const wrong = result.state === "falsch" || result.state === "fast";
+    bumpDim(state.dims.errorType, info.errorType, wrong);
+    bumpDim(state.dims.grammar, info.grammar, wrong);
+    bumpDim(state.dims.wordGroup, info.wordGroup, wrong);
+  }
+
+  function adoptDims(saved) {
+    if (saved && saved.v === 1 && saved.seen && saved.errorType && saved.grammar && saved.wordGroup) {
+      state.dims = saved;
+      return;
+    }
+    state.dims = emptyDims();
+    LESSONS.forEach((les) => {
+      const ctx = ctxFor(les);
+      les.exercises.forEach((ex) => {
+        if (ex.type !== "handwriting" && ctx.checked[ex.id]) noteDim(ex, JP.evalMain(ex, ctx));
+        if ((ex.type === "handwriting" || ex.type === "builder_hand") && ctx.handOk[ex.id]) {
+          noteDim(ex, JP.evalHand(ex, ctx));
+        }
+      });
+    });
+  }
+
+  function enrichPool() {
+    Object.keys(state.pool || {}).forEach((id) => {
+      const found = RV.findExercise(LESSONS, id);
+      if (!found) return;
+      const entry = state.pool[id];
+      if (!entry.errorType) entry.errorType = found.ex.errorType || "";
+      if (!entry.grammar) entry.grammar = found.ex.grammar || "";
+      if (!entry.wordGroup) entry.wordGroup = found.ex.wordGroup || "";
+    });
+  }
+
+  function weakLists() {
+    function top(bucket) {
+      return Object.keys(bucket || {})
+        .map((key) => {
+          const row = bucket[key] || { wrong: 0, total: 0 };
+          return {
+            key: key,
+            wrong: row.wrong || 0,
+            rate: row.total ? row.wrong / row.total : 0,
+          };
+        })
+        .filter((row) => row.wrong > 0)
+        .sort((a, b) => b.rate - a.rate || b.wrong - a.wrong)
+        .slice(0, 3)
+        .map((row) => row.key);
+    }
+    const dims = state.dims || emptyDims();
+    return {
+      errorType: top(dims.errorType),
+      grammar: top(dims.grammar),
+      wordGroup: top(dims.wordGroup),
+    };
+  }
+
+  function masteredMap() {
+    const out = {};
+    LESSONS.forEach((les) => {
+      const ctx = ctxFor(les);
+      les.exercises.forEach((ex) => {
+        if (ex.type === "handwriting") return;
+        if (!ctx.checked[ex.id]) return;
+        const result = JP.evalMain(ex, ctx);
+        if (result.state === "richtig") out[ex.id] = true;
+      });
+    });
+    return out;
   }
 
   function lessonById(id) {
@@ -249,22 +393,71 @@
 
   function commit(ex, result) {
     if (!result || result.state === "offen") return;
+    if (result.note === "Nicht beantwortet." || result.note === "Handschrift nicht selbst bewertet.") return;
+    const peeked = result.note && result.note.indexOf("Lösung angesehen") === 0;
+    if (!String(result.your || "").trim() && !peeked && result.state !== "richtig") return;
     const sourceId = ex.sourceId || ex.id;
+    const info = classify(ex, result);
+    const base = sourceExercise(ex);
     const meta = {
       exerciseId: sourceId,
       lessonId: hostOf(sourceId),
-      cat: ex.cat || "other",
-      tag: ex.tag || "vocab",
+      cat: base.cat || ex.cat || "other",
+      tag: base.tag || ex.tag || "vocab",
+      errorType: info.errorType,
+      grammar: info.grammar,
+      wordGroup: info.wordGroup,
     };
+    noteDim(ex, result);
     const today = RV.localDate();
-    if (result.state === "richtig") {
-      state.pool = RV.applyOutcome(state.pool, meta, "richtig", today);
-      return;
-    }
-    if (result.note === "Nicht beantwortet." || result.note === "Handschrift nicht selbst bewertet.") return;
-    const peeked = result.note && result.note.indexOf("Lösung angesehen") === 0;
-    if (!String(result.your || "").trim() && !peeked) return;
     state.pool = RV.applyOutcome(state.pool, meta, result.state, today);
+  }
+
+  function renderDimTable(kind, title) {
+    const bucket = (state.dims && state.dims[kind]) || {};
+    const rows = Object.keys(bucket)
+      .map((key) => {
+        const row = bucket[key] || { wrong: 0, total: 0 };
+        const total = row.total || 0;
+        const wrong = row.wrong || 0;
+        return {
+          key: key,
+          wrong: wrong,
+          total: total,
+          rate: total ? wrong / total : 0,
+        };
+      })
+      .filter((row) => row.total > 0);
+    const sort = (state.evalSort && state.evalSort[kind]) || "rate";
+    const weakKeys = rows
+      .filter((row) => row.wrong > 0)
+      .slice()
+      .sort((a, b) => b.rate - a.rate || b.wrong - a.wrong)
+      .slice(0, 3)
+      .map((row) => row.key);
+    rows.sort((a, b) => {
+      if (sort === "name") return a.key.localeCompare(b.key, "de");
+      if (sort === "count") return b.wrong - a.wrong || b.rate - a.rate;
+      return b.rate - a.rate || b.wrong - a.wrong;
+    });
+    if (!rows.length) {
+      return `<h3>${esc(title)}</h3><div class="note">Noch keine bewerteten Versuche.</div>`;
+    }
+    const body = rows
+      .map((row) => {
+        const pct = Math.round(row.rate * 100);
+        const weak = weakKeys.indexOf(row.key) !== -1;
+        return `<div class="item${weak ? " weak" : ""}"><div class="grow"><b>${esc(row.key)}</b><div class="muted">${
+          row.wrong
+        } falsch von ${row.total} · ${pct} %</div></div><div class="bar" aria-hidden="true"><span style="width:${pct}%"></span></div></div>`;
+      })
+      .join("");
+    const btn = (by, label) =>
+      `<button type="button" class="btn${sort === by ? " primary" : ""}" data-action="sort-dim" data-dim="${kind}" data-by="${by}">${label}</button>`;
+    return `<h3>${esc(title)}</h3><div class="row">${btn("rate", "Quote")}${btn("count", "Anzahl")}${btn(
+      "name",
+      "Name"
+    )}</div><div class="list">${body}</div>`;
   }
 
   function deDate(iso) {
@@ -329,7 +522,10 @@
     if (q && q.on === today && Array.isArray(q.items)) {
       return RV.cardsFromQueue(LESSONS, q.items, today);
     }
-    const picked = RV.pickReview(LESSONS, state.pool, lesson, today, limit);
+    const picked = RV.pickReview(LESSONS, state.pool, lesson, today, limit, {
+      weak: weakLists(),
+      mastered: masteredMap(),
+    });
     state.reviewQueue[lesson.id] = {
       on: today,
       items: picked.map((p) => ({ sourceId: p.sourceId, mode: p.mode })),
@@ -678,11 +874,10 @@
           : `<div class="note">Noch keine Fehler gespeichert. Sobald eine Aufgabe falsch oder nur fast richtig ist, landet sie hier und kommt in späteren Lektionen wieder.</div>`
       }
       <h2>Fehlerauswertung</h2>
-      ${
-        bars
-          ? `<div class="list">${bars}</div>`
-          : `<div class="note">Die Auswertung füllt sich aus dem Fehlerpool und bleibt gespeichert, auch wenn du eine Lektion zurücksetzt.</div>`
-      }
+      <p class="muted">Gezählt wird jeder bewertete Versuch. Die Quote ist der Anteil falscher und fast richtiger Versuche. Die drei schwächsten Bereiche sind markiert. Eine zurückgesetzte Lektion löscht die Antworten, nicht diese Zählung.</p>
+      ${renderDimTable("errorType", "Fehlertyp")}
+      ${renderDimTable("grammar", "Grammatikpunkt")}
+      ${renderDimTable("wordGroup", "Wortgruppe")}
       <h2>Zuletzt falsch in den Lektionen</h2>
       ${
         mistakeList
@@ -722,7 +917,7 @@
       reviewHtml = `<h2>Wiederholung deiner Fehler</h2>
         <p class="muted">Bis zu ${
           lesson.id === "drill" ? "zehn" : "fünf"
-        } fällige Aufgaben aus früheren Lektionen. ${done} von ${
+        } Aufgaben: fällige Fehler und Übungen aus den schwächsten Bereichen. ${done} von ${
           cards.length
         } gerade richtig. Sie zählen nicht in den Punktestand dieser Lektion.</p>
         ${cards.map((ex) => exerciseCard(ex, "review", revMap)).join("")}`;
@@ -738,13 +933,18 @@
     let exercises = lesson.exercises.slice();
     let drillNote = "";
     if (lesson.id === "drill") {
-      const weak = {};
-      RV.topKeys(RV.profile(state.pool).cats, 3).forEach((c) => {
-        weak[c] = true;
+      const weak = weakLists();
+      const tagged = exercises.map((ex, i) => {
+        let score = 0;
+        if (weak.grammar.indexOf(ex.grammar) !== -1) score += 4;
+        if (weak.wordGroup.indexOf(ex.wordGroup) !== -1) score += 2;
+        if (weak.errorType.indexOf(ex.errorType) !== -1) score += 1;
+        return { ex: ex, i: i, score: score };
       });
-      const tagged = exercises.map((ex, i) => ({ ex: ex, i: i, w: weak[ex.cat] ? 0 : 1 }));
-      if (tagged.some((t) => t.w === 0)) drillNote = "Übungen zu deinen Schwachstellen stehen oben.";
-      exercises = tagged.sort((a, b) => a.w - b.w || a.i - b.i).map((t) => t.ex);
+      if (tagged.some((t) => t.score > 0)) {
+        drillNote = "Übungen zu deinen schwachen Grammatikpunkten, Wortgruppen und Fehlertypen stehen oben.";
+      }
+      exercises = tagged.sort((a, b) => b.score - a.score || a.i - b.i).map((t) => t.ex);
     }
     const nxt = nextLesson();
     const finished = statusOf(lesson) === "fertig";
@@ -1064,6 +1264,11 @@
     const action = t.dataset.action;
     const bucket = t.dataset.bucket || "main";
     if (action === "overview") return go("#/fortschritt");
+    if (action === "sort-dim") {
+      state.evalSort[t.dataset.dim] = t.dataset.by;
+      render();
+      return;
+    }
     if (action === "open") return go("#/" + t.dataset.lesson);
     if (action === "mc") {
       const ex = findEx(t.dataset.ex);
@@ -1275,6 +1480,8 @@
     state.pool = data.pool || {};
     state.reviewQueue = data.reviewQueue || {};
     state.reviews = Object.assign(emptyReviews(), data.reviews || {});
+    adoptDims(data.dims);
+    enrichPool();
     if (data.theme) state.theme = data.theme;
     state.pendingImport = null;
     state.modal = null;

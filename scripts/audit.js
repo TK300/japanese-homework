@@ -58,6 +58,15 @@ for (const les of LESSONS) {
     nums.add(ex.num);
     if (!ex.tag) fail(`${where} missing tag`);
     else if (Rules.TAGS.indexOf(ex.tag) === -1) fail(`${where} unknown tag ${ex.tag}`);
+    if (!ex.errorType || Rules.ERROR_TYPES.indexOf(ex.errorType) === -1) {
+      fail(`${where} missing or unknown errorType`);
+    }
+    if (!ex.grammar || Rules.GRAMMARS.indexOf(ex.grammar) === -1) {
+      fail(`${where} missing or unknown grammar`);
+    }
+    if (!ex.wordGroup || Rules.WORD_GROUPS.indexOf(ex.wordGroup) === -1) {
+      fail(`${where} missing or unknown wordGroup`);
+    }
     if (!ex.explanation) fail(`${where} missing explanation`);
     if (ex.type === "mc") {
       if (!ex.choices || ex.choices.length < 2) fail(`${where} mc needs at least 2 choices`);
@@ -68,6 +77,11 @@ for (const les of LESSONS) {
         ids.add(c.id);
         if (c.detail && !ROMAJI.test(c.detail)) {
           fail(`${where} choice.detail is not a romaji reading: ${c.detail}`);
+        }
+        if (c.id === ex.correct) {
+          if (c.errorType) fail(`${where} correct choice must not be tagged as an error`);
+        } else if (!c.errorType || Rules.ERROR_TYPES.indexOf(c.errorType) === -1) {
+          fail(`${where} choice ${c.id} missing errorType`);
         }
       }
       if (!ids.has(ex.correct)) fail(`${where} correct id is not among the choices`);

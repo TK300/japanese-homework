@@ -9,6 +9,57 @@
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
   const KANA_CHAR = /[\u3040-\u30ffー]/;
   const TAGS = ["vocab", "grammar", "kana", "kanji", "interview"];
+  const ERROR_TYPES = [
+    "Partikel",
+    "Kana-Schreibung/Verwechslung",
+    "Kanji-Lesung",
+    "Verbform/Konjugation",
+    "Satzstellung",
+    "Bedeutung/Vokabel",
+    "Hör-/Leseverständnis",
+  ];
+  const GRAMMARS = [
+    "Kleines っ",
+    "Lange Vokale",
+    "Kleines ゃゅょ",
+    "ち/し",
+    "は vs が",
+    "を",
+    "に/で",
+    "へ/に",
+    "と (mit)",
+    "ます-Form",
+    "です",
+    "〜たい",
+    "から (weil)",
+    "でも",
+    "もう/まだ",
+    "あります/います",
+    "すき/きらい",
+    "Adjektiv-Flexion",
+    "こ/そ/あ/ど",
+    "から/まで",
+    "ならう / べんきょうする",
+    "Wortschatz",
+    "Interview",
+    "Kanji",
+  ];
+  const WORD_GROUPS = [
+    "Zahlen",
+    "Zeit/Tage",
+    "Familie",
+    "Essen",
+    "Orte",
+    "Verben",
+    "Adjektive",
+    "Interview-Phrasen",
+    "Schule/Lernen",
+    "Beruf/Arbeit",
+    "Verkehr",
+    "Wohnen",
+    "Kanji",
+    "Alltag",
+  ];
 
   function isKanaWord(s) {
     return typeof s === "string" && /^[\u3040-\u30ffー]+$/.test(s);
@@ -84,6 +135,9 @@
 
   return {
     TAGS,
+    ERROR_TYPES,
+    GRAMMARS,
+    WORD_GROUPS,
     KANA_CHAR,
     isKanaWord,
     endsGrammar,

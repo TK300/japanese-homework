@@ -1030,7 +1030,7 @@
           }×</span></div>`
       )
       .join("");
-    return `<section class="panel" id="ergebnis" style="padding:16px;margin-top:12px">
+    return `<section class="panel eval" id="ergebnis">
       <h2>Ergebnis · ${esc(lesson.label)}</h2>
       <p>Du hast ${esc(JP.fmt(score.points))} von ${score.max} Punkten, das sind ${score.pct} %.</p>
       <div class="metrics">

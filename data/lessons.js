@@ -6801,6 +6801,1484 @@
       }
     ]
   },
+{
+    "id": "l17",
+    "label": "Lektion 17",
+    "title": "Lektion 17 – Adjektive: nicht und Vergangenheit",
+    "reviewTags": [
+      "grammar",
+      "vocab",
+      "kana"
+    ],
+    "intro": "い-Adjektive verneinst du mit 〜くないです, in der Vergangenheit mit 〜かったです. な-Adjektive verneinst du mit 〜じゃないです, in der Vergangenheit mit 〜でした. Das い am Ende fällt dabei weg, ein な kommt in diesen Formen nicht dazu. Dazu Wiederholung von です und きのう.",
+    "exercises": [
+      {
+        "id": "l17-a1",
+        "num": "A1",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet あつい (atsui)?",
+        "choices": [
+          {
+            "id": "kalt",
+            "label": "kalt",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "heiss",
+            "label": "heiß"
+          },
+          {
+            "id": "schwer",
+            "label": "schwer",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "suess",
+            "label": "süß",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "heiss",
+        "cat": "vocab",
+        "explanation": "あつい (atsui) = heiß. Ein い-Adjektiv: vor です bleibt das い stehen.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-a2",
+        "num": "A2",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet さむい (samui)?",
+        "choices": [
+          {
+            "id": "warm",
+            "label": "warm",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "windig",
+            "label": "windig",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "kalt",
+            "label": "kalt"
+          },
+          {
+            "id": "heiss",
+            "label": "heiß",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "kalt",
+        "cat": "vocab",
+        "explanation": "さむい (samui) = kalt. Ebenfalls ein い-Adjektiv.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-a3",
+        "num": "A3",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet にぎやか (nigiyaka)?",
+        "choices": [
+          {
+            "id": "still",
+            "label": "still",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "dunkel",
+            "label": "dunkel",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "eng",
+            "label": "eng",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "belebt",
+            "label": "belebt, laut"
+          }
+        ],
+        "correct": "belebt",
+        "cat": "vocab",
+        "explanation": "にぎやか (nigiyaka) = belebt, laut. Ein な-Adjektiv: am Satzende にぎやかです, ohne な und ohne い.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-a4",
+        "num": "A4",
+        "type": "mc",
+        "tag": "kanji",
+        "prompt": "Was bedeutet das Kanji 安?",
+        "choices": [
+          {
+            "id": "teuer",
+            "label": "teuer",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "neu",
+            "label": "neu",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "billig",
+            "label": "billig, günstig"
+          },
+          {
+            "id": "alt",
+            "label": "alt",
+            "errorType": "Kanji-Lesung"
+          }
+        ],
+        "correct": "billig",
+        "cat": "vocab",
+        "explanation": "安 (yasu / yasu.i) = billig, günstig. In やすい steckt dieses Kanji.",
+        "errorType": "Kanji-Lesung",
+        "grammar": "Kanji",
+        "wordGroup": "Kanji"
+      },
+      {
+        "id": "l17-b1",
+        "num": "B1",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "ほんは ＿＿です。",
+        "promptExtra": "(Hon wa ____ desu. – Das Buch ist nicht teuer.) Welche Form?",
+        "choices": [
+          {
+            "id": "takainai",
+            "label": "たかいない",
+            "detail": "takainai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "takakunai",
+            "label": "たかくない",
+            "detail": "takakunai"
+          },
+          {
+            "id": "takaijanai",
+            "label": "たかいじゃない",
+            "detail": "takai janai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "takakumasen",
+            "label": "たかくません",
+            "detail": "takakumasen",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "takakunai",
+        "cat": "iadj",
+        "explanation": "い-Adjektiv verneinen: い fällt weg, dann くない. たかい → たかくないです. Nicht じゃない und nicht ません.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-b2",
+        "num": "B2",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "まちは ＿＿です。",
+        "promptExtra": "(Machi wa ____ desu. – Die Stadt ist nicht ruhig.) Welche Form?",
+        "choices": [
+          {
+            "id": "shizukakunai",
+            "label": "しずかくない",
+            "detail": "shizukakunai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "shizukainai",
+            "label": "しずかいない",
+            "detail": "shizukainai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "shizukamasen",
+            "label": "しずかません",
+            "detail": "shizukamasen",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "shizukajanai",
+            "label": "しずかじゃない",
+            "detail": "shizuka janai"
+          }
+        ],
+        "correct": "shizukajanai",
+        "cat": "iadj",
+        "explanation": "な-Adjektiv verneinen: Wort + じゃないです. しずか → しずかじゃないです. くない gehört nur zu い-Adjektiven.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-b3",
+        "num": "B3",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "きのうの えいがは ＿＿です。",
+        "promptExtra": "(Kinou no eiga wa ____ desu. – Der Film gestern war interessant.) Welche Form?",
+        "choices": [
+          {
+            "id": "omoshiroi-deshita",
+            "label": "おもしろいでした",
+            "detail": "omoshiroi deshita",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "omoshirokunai",
+            "label": "おもしろくない",
+            "detail": "omoshirokunai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "omoshirokatta",
+            "label": "おもしろかった",
+            "detail": "omoshirokatta"
+          },
+          {
+            "id": "omoshiroi-datta",
+            "label": "おもしろいだった",
+            "detail": "omoshiroi datta",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "omoshirokatta",
+        "cat": "iadj",
+        "explanation": "い-Adjektiv Vergangenheit: い fällt weg, dann かったです. おもしろい → おもしろかったです. Nicht でした direkt am い.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-c1",
+        "num": "C1",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe «warm»: atatakai",
+        "tiles": [
+          "あ",
+          "た",
+          "た",
+          "か",
+          "い",
+          "っ",
+          "だ",
+          "き"
+        ],
+        "targetKana": "あたたかい",
+        "targetRomaji": "atatakai",
+        "targetDe": "warm",
+        "cat": "sokuon",
+        "explanation": "あたたかい (atatakai) = warm. Im Unterricht ohne kleines っ. あったかい ist nur die gesprochene Kurzform.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-c2",
+        "num": "C2",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe «berühmt»: yuumei",
+        "tiles": [
+          "ゆ",
+          "う",
+          "め",
+          "い",
+          "よ",
+          "み",
+          "え",
+          "ゅ"
+        ],
+        "targetKana": "ゆうめい",
+        "targetRomaji": "yuumei",
+        "targetDe": "berühmt",
+        "cat": "long",
+        "explanation": "ゆうめい (yuumei) = berühmt. Das u ist lang: ゆ + う, nicht よ. Ein な-Adjektiv: ゆうめいです.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-d1",
+        "num": "D1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: しごとは ＿＿。",
+        "promptExtra": "(Shigoto wa ____. – Die Arbeit ist nicht leicht.) Schreib die Verneinung mit です.",
+        "placeholder": "Die Form in Hiragana …",
+        "accepted": [
+          "やさしくないです"
+        ],
+        "solution": "やさしくないです",
+        "solutionRomaji": "yasashikunai desu",
+        "solutionDe": "ist nicht leicht",
+        "cat": "iadj",
+        "explanation": "やさしい → い fällt weg → やさしくないです. じゃない wäre die Verneinung eines な-Adjektivs.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-d2",
+        "num": "D2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: せんせいは ＿＿。",
+        "promptExtra": "(Sensei wa ____. – Die Lehrkraft war munter.) Schreib die Vergangenheit mit でした.",
+        "placeholder": "Die Form in Hiragana …",
+        "accepted": [
+          "げんきでした"
+        ],
+        "solution": "げんきでした",
+        "solutionRomaji": "genki deshita",
+        "solutionDe": "war munter",
+        "cat": "iadj",
+        "explanation": "げんき ist ein な-Adjektiv. Vergangenheit: げんきでした. かった gehört zum い-Adjektiv.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-e1",
+        "num": "E1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Das Zimmer ist nicht geräumig.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "へやは ひろくないです",
+          "わたしの へやは ひろくないです"
+        ],
+        "solution": "へやは ひろくないです。",
+        "solutionRomaji": "Heya wa hirokunai desu.",
+        "solutionDe": "Das Zimmer ist nicht geräumig.",
+        "cat": "iadj",
+        "explanation": "ひろい → ひろくないです. Das い wird zu く, dann ないです.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Wohnen"
+      },
+      {
+        "id": "l17-e2",
+        "num": "E2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Das Essen gestern war lecker.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "きのうの りょうりは おいしかったです",
+          "きのう りょうりは おいしかったです"
+        ],
+        "solution": "きのうの りょうりは おいしかったです。",
+        "solutionRomaji": "Kinou no ryouri wa oishikatta desu.",
+        "solutionDe": "Das Essen gestern war lecker.",
+        "cat": "iadj",
+        "explanation": "おいしい → おいしかったです. きのうの + Nomen nennt den Zeitpunkt, Wiederholung aus der Uhrzeit-Lektion.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Essen"
+      },
+      {
+        "id": "l17-f1",
+        "num": "F",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Fehler finden: テストは むずかしいじゃないです。",
+        "promptExtra": "(Die Verneinung passt nicht zur Adjektiv-Art.) Schreib den ganzen Satz richtig.",
+        "placeholder": "Der korrigierte Satz in Hiragana …",
+        "accepted": [
+          "テストは むずかしくないです"
+        ],
+        "solution": "テストは むずかしくないです。",
+        "solutionRomaji": "Tesuto wa muzukashikunai desu.",
+        "solutionDe": "Der Test ist nicht schwer.",
+        "cat": "iadj",
+        "explanation": "むずかしい ist ein い-Adjektiv. Verneinung: むずかしくないです. じゃない steht nach な-Adjektiven.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Schule/Lernen"
+      },
+      {
+        "id": "l17-g1",
+        "num": "G",
+        "type": "freeform",
+        "tag": "grammar",
+        "prompt": "Freie Antwort (2 Sätze): Beschreibe einen Ort oder einen Tag. Ein Satz mit einem verneinten Adjektiv, ein Satz in der Vergangenheit.",
+        "placeholder": "Deine Sätze in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "Verneinung",
+            "any": [
+              "くない",
+              "じゃない"
+            ],
+            "hint": "Verneine ein い-Adjektiv mit くないです oder ein な-Adjektiv mit じゃないです.",
+            "cat": "iadj"
+          },
+          {
+            "label": "Vergangenheit",
+            "any": [
+              "かった",
+              "でした"
+            ],
+            "hint": "Vergangenheit: い-Adjektiv 〜かったです, な-Adjektiv 〜でした.",
+            "cat": "iadj"
+          }
+        ],
+        "solution": "しごとは むずかしくないです。きのうは あつかったです。",
+        "solutionRomaji": "Shigoto wa muzukashikunai desu. Kinou wa atsukatta desu.",
+        "solutionDe": "Die Arbeit ist nicht schwer. Gestern war es heiß.",
+        "cat": "iadj",
+        "explanation": "Ein Satz mit くないです oder じゃないです, ein zweiter mit かったです oder でした.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l17-h1",
+        "num": "H",
+        "type": "freeform",
+        "tag": "interview",
+        "prompt": "Interview: きのうの てんきは どうでしたか。 (Kinou no tenki wa dou deshita ka. – Wie war das Wetter gestern?) Schreib 1–2 Sätze.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "Vergangenheit eines Adjektivs",
+            "any": [
+              "かった",
+              "でした"
+            ],
+            "hint": "Antworte in der Vergangenheit: 〜かったです oder 〜でした.",
+            "cat": "interview"
+          },
+          {
+            "label": "です",
+            "any": [
+              "です"
+            ],
+            "hint": "Schließe höflich mit です.",
+            "cat": "desu"
+          }
+        ],
+        "solution": "さむかったです。でも へやは あたたかかったです。",
+        "solutionRomaji": "Samukatta desu. Demo heya wa atatakakatta desu.",
+        "solutionDe": "Es war kalt. Aber das Zimmer war warm.",
+        "cat": "interview",
+        "explanation": "Im Interview reicht ein Adjektiv in der Vergangenheit. でも verbindet einen Gegensatz, wie in Lektion 13.",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
+      }
+    ]
+  },
+  {
+    "id": "l18",
+    "label": "Lektion 18",
+    "title": "Lektion 18 – これ・それ・あれ und この・その・あの",
+    "reviewTags": [
+      "grammar",
+      "vocab",
+      "kana"
+    ],
+    "intro": "Nah bei dir, beim Gegenüber, weiter weg, und die Frage dazu. Das kurze Wort steht allein, das Wort auf の steht vor einem Nomen. Dazu Wiederholung von です und einem い-Adjektiv, und die kleinen Laute ゃ und ょ.",
+    "exercises": [
+      {
+        "id": "l18-a1",
+        "num": "A1",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet どれ (dore)?",
+        "choices": [
+          {
+            "id": "dieses",
+            "label": "dieses hier",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "wo",
+            "label": "wo",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "welches",
+            "label": "welches (von mehreren)"
+          },
+          {
+            "id": "jenes",
+            "label": "jenes dort",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "welches",
+        "cat": "vocab",
+        "explanation": "どれ (dore) = welches, wenn kein Nomen direkt folgt. Vor einem Nomen fragst du どの.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-a2",
+        "num": "A2",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet どちら (dochira)?",
+        "choices": [
+          {
+            "id": "wann",
+            "label": "wann",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "welcher",
+            "label": "welcher von beiden; wo (höflich)"
+          },
+          {
+            "id": "wer",
+            "label": "wer",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "viele",
+            "label": "welches von vielen",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "welcher",
+        "cat": "vocab",
+        "explanation": "どちら (dochira) = welcher von beiden, oder höflich für wo. どれ fragt aus einer größeren Menge.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-a3",
+        "num": "A3",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet かばん (kaban)?",
+        "choices": [
+          {
+            "id": "schirm",
+            "label": "Schirm",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "schuh",
+            "label": "Schuh",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "hut",
+            "label": "Hut",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "tasche",
+            "label": "Tasche"
+          }
+        ],
+        "correct": "tasche",
+        "cat": "vocab",
+        "explanation": "かばん (kaban) = Tasche. Oft mit この oder その: この かばん.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-a4",
+        "num": "A4",
+        "type": "mc",
+        "tag": "kanji",
+        "prompt": "Was bedeutet das Kanji 上?",
+        "choices": [
+          {
+            "id": "unten",
+            "label": "unten",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "mitte",
+            "label": "Mitte",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "oben",
+            "label": "oben, auf"
+          },
+          {
+            "id": "draussen",
+            "label": "draußen",
+            "errorType": "Kanji-Lesung"
+          }
+        ],
+        "correct": "oben",
+        "cat": "vocab",
+        "explanation": "上 (ue / a.garu) = oben, auf. うえに = oben auf etwas.",
+        "errorType": "Kanji-Lesung",
+        "grammar": "Kanji",
+        "wordGroup": "Kanji"
+      },
+      {
+        "id": "l18-b1",
+        "num": "B1",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "＿＿は わたしの かさです。",
+        "promptExtra": "(____ wa watashi no kasa desu. – Dieser Schirm hier ist meiner.) Welches Wort, ohne Nomen direkt danach?",
+        "choices": [
+          {
+            "id": "kono",
+            "label": "この",
+            "detail": "kono",
+            "errorType": "Satzstellung"
+          },
+          {
+            "id": "sore",
+            "label": "それ",
+            "detail": "sore",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "kore",
+            "label": "これ",
+            "detail": "kore"
+          },
+          {
+            "id": "ano",
+            "label": "あの",
+            "detail": "ano",
+            "errorType": "Satzstellung"
+          }
+        ],
+        "correct": "kore",
+        "cat": "vocab",
+        "explanation": "Kein Nomen direkt nach dem Zeigewort: これ. この bräuchte ein Nomen gleich dahinter. これ ist nah bei dir.",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-b2",
+        "num": "B2",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "＿＿ くるまは あたらしいです。",
+        "promptExtra": "(____ kuruma wa atarashii desu. – Jenes Auto dort ist neu.) Welches Wort vor dem Nomen?",
+        "choices": [
+          {
+            "id": "are",
+            "label": "あれ",
+            "detail": "are",
+            "errorType": "Satzstellung"
+          },
+          {
+            "id": "kono",
+            "label": "この",
+            "detail": "kono",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "dono",
+            "label": "どの",
+            "detail": "dono",
+            "errorType": "Satzstellung"
+          },
+          {
+            "id": "ano",
+            "label": "あの",
+            "detail": "ano"
+          }
+        ],
+        "correct": "ano",
+        "cat": "vocab",
+        "explanation": "Vor einem Nomen und weiter weg: あの. あれ steht allein und nimmt kein Nomen. この wäre «dieses hier».",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-b3",
+        "num": "B3",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "きのう ＿＿ えいがを みましたか。",
+        "promptExtra": "(Kinou ____ eiga o mimashita ka. – Welchen Film hast du gestern gesehen?) Welches Fragewort vor dem Nomen?",
+        "choices": [
+          {
+            "id": "dore",
+            "label": "どれ",
+            "detail": "dore",
+            "errorType": "Satzstellung"
+          },
+          {
+            "id": "nani",
+            "label": "なに",
+            "detail": "nani",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "dono",
+            "label": "どの",
+            "detail": "dono"
+          },
+          {
+            "id": "kono",
+            "label": "この",
+            "detail": "kono",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "dono",
+        "cat": "vocab",
+        "explanation": "Fragewort vor einem Nomen: どの. どれ steht ohne Nomen. みました ist die Vergangenheit von みます.",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-c1",
+        "num": "C1",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe «Klassenzimmer»: kyoushitsu",
+        "tiles": [
+          "き",
+          "ょ",
+          "う",
+          "し",
+          "つ",
+          "よ",
+          "ち",
+          "す"
+        ],
+        "targetKana": "きょうしつ",
+        "targetRomaji": "kyoushitsu",
+        "targetDe": "Klassenzimmer",
+        "cat": "yoon",
+        "explanation": "きょうしつ (kyoushitsu) = Klassenzimmer. き + kleines ょ + う. Großes よ wäre «ki-yo».",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Schule/Lernen"
+      },
+      {
+        "id": "l18-c2",
+        "num": "C2",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe «Foto»: shashin",
+        "tiles": [
+          "し",
+          "ゃ",
+          "し",
+          "ん",
+          "や",
+          "ち",
+          "じ",
+          "ひ"
+        ],
+        "targetKana": "しゃしん",
+        "targetRomaji": "shashin",
+        "targetDe": "Foto",
+        "cat": "yoon",
+        "explanation": "しゃしん (shashin) = Foto. し + kleines ゃ, dann noch einmal し + ん. Nicht ち.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-d1",
+        "num": "D1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: ＿＿は にほんの じどうしゃです。",
+        "promptExtra": "(____ wa Nihon no jidousha desu. – Das da bei dir ist ein japanisches Auto.) Schreib das Wort ohne Nomen direkt danach.",
+        "placeholder": "Das Wort in Hiragana …",
+        "accepted": [
+          "それ"
+        ],
+        "solution": "それ",
+        "solutionRomaji": "sore",
+        "solutionDe": "das da (bei dir)",
+        "cat": "vocab",
+        "explanation": "Beim Gegenüber, ohne Nomen direkt danach: それ. その bräuchte das Nomen gleich hinter dem Zeigewort.",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-d2",
+        "num": "D2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: ＿＿ ひとが トムさんですか。",
+        "promptExtra": "(____ hito ga Tomu-san desu ka. – Welche Person ist Tom?) Schreib das Fragewort vor dem Nomen.",
+        "placeholder": "Das Wort in Hiragana …",
+        "accepted": [
+          "どの"
+        ],
+        "solution": "どの",
+        "solutionRomaji": "dono",
+        "solutionDe": "welcher",
+        "cat": "vocab",
+        "explanation": "Vor ひと steht どの. どれ lässt das Nomen weg: どれが トムさんですか。",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-e1",
+        "num": "E1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Welches ist dein Wörterbuch?",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "どれが あなたの じしょですか",
+          "あなたの じしょは どれですか"
+        ],
+        "solution": "どれが あなたの じしょですか。",
+        "solutionRomaji": "Dore ga anata no jisho desu ka.",
+        "solutionDe": "Welches ist dein Wörterbuch?",
+        "cat": "vocab",
+        "explanation": "Ohne Nomen direkt nach dem Fragewort: どれ. じしょ = Wörterbuch.",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Schule/Lernen"
+      },
+      {
+        "id": "l18-e2",
+        "num": "E2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Jenes Gebäude dort ist groß.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "あの たてものは おおきいです",
+          "あの ビルは おおきいです"
+        ],
+        "solution": "あの たてものは おおきいです。",
+        "solutionRomaji": "Ano tatemono wa ookii desu.",
+        "solutionDe": "Jenes Gebäude dort ist groß.",
+        "cat": "iadj",
+        "explanation": "Weiter weg und vor dem Nomen: あの. おおきい ist ein い-Adjektiv, das い bleibt vor です.",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Orte"
+      },
+      {
+        "id": "l18-f1",
+        "num": "F",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Fehler finden: あれ ほんは おもしろいです。",
+        "promptExtra": "(Das Zeigewort passt nicht vor ein Nomen.) Schreib den ganzen Satz richtig.",
+        "placeholder": "Der korrigierte Satz in Hiragana …",
+        "accepted": [
+          "あの ほんは おもしろいです"
+        ],
+        "solution": "あの ほんは おもしろいです。",
+        "solutionRomaji": "Ano hon wa omoshiroi desu.",
+        "solutionDe": "Jenes Buch dort ist interessant.",
+        "cat": "vocab",
+        "explanation": "Vor ほん steht あの, nicht あれ. あれ benutzt du, wenn kein Nomen folgt: あれは おもしろいです。",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-g1",
+        "num": "G",
+        "type": "freeform",
+        "tag": "grammar",
+        "prompt": "Freie Antwort (2 Sätze): Zeige auf zwei Dinge. Ein Satz mit einem Zeigewort ohne Nomen direkt danach, ein Satz mit Zeigewort plus Nomen.",
+        "placeholder": "Deine Sätze in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "Zeigewort allein",
+            "any": [
+              "これ",
+              "それ",
+              "あれ"
+            ],
+            "hint": "Ein Ding ohne Nomen direkt danach: これ、それ oder あれ.",
+            "cat": "vocab"
+          },
+          {
+            "label": "Zeigewort vor Nomen",
+            "any": [
+              "この",
+              "その",
+              "あの"
+            ],
+            "hint": "Vor einem Nomen: この、その oder あの.",
+            "cat": "vocab"
+          }
+        ],
+        "solution": "これは わたしの かさです。あの くるまは あたらしいです。",
+        "solutionRomaji": "Kore wa watashi no kasa desu. Ano kuruma wa atarashii desu.",
+        "solutionDe": "Das hier ist mein Schirm. Jenes Auto dort ist neu.",
+        "cat": "vocab",
+        "explanation": "あれ/これ/それ stehen allein, あの/この/その vor dem Nomen. Beides in einem kurzen Text.",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l18-h1",
+        "num": "H",
+        "type": "freeform",
+        "tag": "interview",
+        "prompt": "Interview: それは なんですか。 (Sore wa nan desu ka. – Was ist das da?) Schreib 1–2 Sätze und zeige dabei auf etwas.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "ein Zeigewort",
+            "any": [
+              "これ",
+              "それ",
+              "あれ",
+              "この",
+              "その",
+              "あの"
+            ],
+            "hint": "Antworte mit これ、それ、あれ oder mit この、その、あの plus Nomen.",
+            "cat": "interview"
+          },
+          {
+            "label": "です",
+            "any": [
+              "です"
+            ],
+            "hint": "Schließe höflich mit です.",
+            "cat": "desu"
+          }
+        ],
+        "solution": "これは わたしの じしょです。にほんの じしょです。",
+        "solutionRomaji": "Kore wa watashi no jisho desu. Nihon no jisho desu.",
+        "solutionDe": "Das hier ist mein Wörterbuch. Ein japanisches Wörterbuch.",
+        "cat": "interview",
+        "explanation": "Im Gespräch zeigst du mit これ auf das, was bei dir ist. それは in der Frage meint das beim Gegenüber.",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
+      }
+    ]
+  },
+  {
+    "id": "l19",
+    "label": "Lektion 19",
+    "title": "Lektion 19 – Familie und Zugehörigkeit mit の",
+    "reviewTags": [
+      "vocab",
+      "grammar",
+      "interview"
+    ],
+    "intro": "Die eigene Familie nennst du ohne お und ohne さん. Die Familie anderer Menschen mit さん. Zugehörigkeit mit の, Menschen mit います. Dazu ein Kanji und die Frage nach der Familie im Interview.",
+    "exercises": [
+      {
+        "id": "l19-a1",
+        "num": "A1",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet おとうと (otouto)?",
+        "choices": [
+          {
+            "id": "aelterer",
+            "label": "älterer Bruder",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "vater",
+            "label": "Vater",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "juengerer",
+            "label": "jüngerer Bruder"
+          },
+          {
+            "id": "sohn",
+            "label": "Sohn",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "juengerer",
+        "cat": "vocab",
+        "explanation": "おとうと (otouto) = der eigene jüngere Bruder. Über den Bruder von jemand anderem: おとうとさん.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-a2",
+        "num": "A2",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet いもうと (imouto)?",
+        "choices": [
+          {
+            "id": "mutter",
+            "label": "Mutter",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "aeltere",
+            "label": "ältere Schwester",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "tochter",
+            "label": "Tochter",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "juengere",
+            "label": "jüngere Schwester"
+          }
+        ],
+        "correct": "juengere",
+        "cat": "vocab",
+        "explanation": "いもうと (imouto) = die eigene jüngere Schwester. Bei jemand anderem: いもうとさん.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-a3",
+        "num": "A3",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet りょうしん (ryoushin)?",
+        "choices": [
+          {
+            "id": "geschwister",
+            "label": "Geschwister",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "eltern",
+            "label": "Eltern"
+          },
+          {
+            "id": "grosseltern",
+            "label": "Großeltern",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "verwandte",
+            "label": "Verwandte",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "eltern",
+        "cat": "vocab",
+        "explanation": "りょうしん (ryoushin) = Eltern. Geschwister sind ein anderes Wort.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-a4",
+        "num": "A4",
+        "type": "mc",
+        "tag": "kanji",
+        "prompt": "Was bedeutet das Kanji 人?",
+        "choices": [
+          {
+            "id": "kind",
+            "label": "Kind",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "name",
+            "label": "Name",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "haus",
+            "label": "Haus",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "mensch",
+            "label": "Mensch, Person"
+          }
+        ],
+        "correct": "mensch",
+        "cat": "vocab",
+        "explanation": "人 (hito / nin) = Mensch, Person. In なんにん zählst du Menschen mit der Lesung にん.",
+        "errorType": "Kanji-Lesung",
+        "grammar": "Kanji",
+        "wordGroup": "Kanji"
+      },
+      {
+        "id": "l19-b1",
+        "num": "B1",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "＿＿ あには ドイツに います。",
+        "promptExtra": "(____ ani wa Doitsu ni imasu. – Mein älterer Bruder ist in Deutschland.) Welches Wort?",
+        "choices": [
+          {
+            "id": "wa",
+            "label": "わたしは",
+            "detail": "watashi wa",
+            "errorType": "Partikel"
+          },
+          {
+            "id": "ga",
+            "label": "わたしが",
+            "detail": "watashi ga",
+            "errorType": "Partikel"
+          },
+          {
+            "id": "no",
+            "label": "わたしの",
+            "detail": "watashi no"
+          },
+          {
+            "id": "mo",
+            "label": "わたしも",
+            "detail": "watashi mo",
+            "errorType": "Partikel"
+          }
+        ],
+        "correct": "no",
+        "cat": "particle",
+        "explanation": "Zugehörigkeit: わたしの あに = mein älterer Bruder. は wäre ein zweites Thema und passt hier nicht.",
+        "errorType": "Partikel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-b2",
+        "num": "B2",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "おかあさんは ＿＿です。",
+        "promptExtra": "(Okaasan wa ____ desu. – Die Mutter ist Ärztin.) Welches Wort?",
+        "choices": [
+          {
+            "id": "gakusei",
+            "label": "がくせい",
+            "detail": "gakusei",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "sensei",
+            "label": "せんせい",
+            "detail": "sensei",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "tenin",
+            "label": "てんいん",
+            "detail": "tenin",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "isha",
+            "label": "いしゃ",
+            "detail": "isha"
+          }
+        ],
+        "correct": "isha",
+        "cat": "desu",
+        "explanation": "いしゃ (isha) = Arzt, Ärztin. おかあさん ist die Mutter von jemand anderem, oder wenn du sie ansprichst.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "です",
+        "wordGroup": "Beruf/Arbeit"
+      },
+      {
+        "id": "l19-b3",
+        "num": "B3",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "ちちは ＿＿で はたらきます。",
+        "promptExtra": "(Chichi wa ____ de hatarakimasu. – Mein Vater arbeitet in einer Firma.) Welches Wort?",
+        "choices": [
+          {
+            "id": "gakkou",
+            "label": "がっこう",
+            "detail": "gakkou",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "uchi",
+            "label": "うち",
+            "detail": "uchi",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "kaisha",
+            "label": "かいしゃ",
+            "detail": "kaisha"
+          },
+          {
+            "id": "mise",
+            "label": "みせ",
+            "detail": "mise",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "kaisha",
+        "cat": "particle",
+        "explanation": "かいしゃ (kaisha) = Firma. Der Ort einer Handlung steht mit で: かいしゃで はたらきます. Der eigene Vater ist ちち.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "に/で",
+        "wordGroup": "Beruf/Arbeit"
+      },
+      {
+        "id": "l19-c1",
+        "num": "C1",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe «Vater (von jemand anderem)»: otousan",
+        "tiles": [
+          "お",
+          "と",
+          "う",
+          "さ",
+          "ん",
+          "っ",
+          "そ",
+          "あ"
+        ],
+        "targetKana": "おとうさん",
+        "targetRomaji": "otousan",
+        "targetDe": "Vater (von jemand anderem)",
+        "cat": "long",
+        "explanation": "おとうさん (otousan) = Vater von jemand anderem. Langes o: と + う. Mit kleinem っ wäre es おっと (Ehemann). Den eigenen Vater nennst du ちち.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Lange Vokale",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-c2",
+        "num": "C2",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe «Geschwister»: kyoudai",
+        "tiles": [
+          "き",
+          "ょ",
+          "う",
+          "だ",
+          "い",
+          "よ",
+          "ち",
+          "た"
+        ],
+        "targetKana": "きょうだい",
+        "targetRomaji": "kyoudai",
+        "targetDe": "Geschwister",
+        "cat": "yoon",
+        "explanation": "きょうだい (kyoudai) = Geschwister. き + kleines ょ + う. Großes よ liest man «ki-yo».",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-d1",
+        "num": "D1",
+        "type": "freetext",
+        "tag": "vocab",
+        "prompt": "Lücke füllen: ＿＿は ドイツに います。",
+        "promptExtra": "(____ wa Doitsu ni imasu. – Meine Mutter ist in Deutschland.) Schreib das Wort für die eigene Mutter, ohne さん.",
+        "placeholder": "Das Wort in Hiragana …",
+        "accepted": [
+          "はは",
+          "母"
+        ],
+        "solution": "はは",
+        "solutionRomaji": "haha",
+        "solutionDe": "meine Mutter",
+        "cat": "vocab",
+        "explanation": "Die eigene Mutter ist はは (haha). おかあさん benutzt du für die Mutter von jemand anderem. はは + は sieht doppelt aus und ist richtig.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-d2",
+        "num": "D2",
+        "type": "freetext",
+        "tag": "vocab",
+        "prompt": "Lücke füllen: ＿＿は なごやに います。",
+        "promptExtra": "(____ wa Nagoya ni imasu. – Meine ältere Schwester ist in Nagoya.) Schreib das Wort für die eigene ältere Schwester.",
+        "placeholder": "Das Wort in Hiragana …",
+        "accepted": [
+          "あね",
+          "姉"
+        ],
+        "solution": "あね",
+        "solutionRomaji": "ane",
+        "solutionDe": "meine ältere Schwester",
+        "cat": "vocab",
+        "explanation": "Die eigene ältere Schwester ist あね (ane). Bei jemand anderem: おねえさん. Menschen mit います.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-e1",
+        "num": "E1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Mein Vater arbeitet in einer Fabrik.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "ちちは こうじょうで はたらきます",
+          "父は こうじょうで はたらきます"
+        ],
+        "solution": "ちちは こうじょうで はたらきます。",
+        "solutionRomaji": "Chichi wa koujou de hatarakimasu.",
+        "solutionDe": "Mein Vater arbeitet in einer Fabrik.",
+        "cat": "masu",
+        "explanation": "Der eigene Vater ist ちち. Ort der Handlung: こうじょうで. Wiederholung von で und der ます-Form.",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Beruf/Arbeit"
+      },
+      {
+        "id": "l19-e2",
+        "num": "E2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Ich habe einen älteren Bruder.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "あにが います",
+          "わたしは あにが います"
+        ],
+        "solution": "あにが います。",
+        "solutionRomaji": "Ani ga imasu.",
+        "solutionDe": "Ich habe einen älteren Bruder.",
+        "cat": "vocab",
+        "explanation": "Ein Mensch, den es gibt: が + います. Der eigene ältere Bruder ist あに, nicht おにいさん.",
+        "errorType": "Partikel",
+        "grammar": "あります/います",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-f1",
+        "num": "F",
+        "type": "freetext",
+        "tag": "vocab",
+        "prompt": "Fehler finden: おとうとさんは がくせいです。",
+        "promptExtra": "(Du stellst deinen eigenen Bruder vor. Eine Höflichkeitsendung gehört hier nicht dazu.) Schreib den ganzen Satz richtig.",
+        "placeholder": "Der korrigierte Satz in Hiragana …",
+        "accepted": [
+          "おとうとは がくせいです"
+        ],
+        "solution": "おとうとは がくせいです。",
+        "solutionRomaji": "Otouto wa gakusei desu.",
+        "solutionDe": "Mein jüngerer Bruder ist Student.",
+        "cat": "vocab",
+        "explanation": "Den eigenen jüngeren Bruder nennst du おとうと, ohne さん. おとうとさん ist der Bruder von jemand anderem.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-g1",
+        "num": "G",
+        "type": "freeform",
+        "tag": "grammar",
+        "prompt": "Freie Antwort (2 Sätze): Stell zwei Menschen aus deiner eigenen Familie vor. Ein Satz nennt die Person, einer zeigt mit の, wem etwas gehört oder wer gemeint ist.",
+        "placeholder": "Deine Sätze in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "eigenes Familienmitglied",
+            "any": [
+              "ちち",
+              "はは",
+              "あに",
+              "あね",
+              "おとうと",
+              "いもうと"
+            ],
+            "hint": "Nenne jemanden aus der eigenen Familie ohne さん: ちち、はは、あに、あね、おとうと oder いもうと.",
+            "cat": "vocab"
+          },
+          {
+            "label": "の",
+            "any": [
+              "の"
+            ],
+            "hint": "Verbinde Zugehörigkeit mit の.",
+            "cat": "particle"
+          }
+        ],
+        "solution": "あねは なごやに います。あねの しごとは いしゃです。",
+        "solutionRomaji": "Ane wa Nagoya ni imasu. Ane no shigoto wa isha desu.",
+        "solutionDe": "Meine ältere Schwester ist in Nagoya. Die Arbeit meiner Schwester ist Ärztin.",
+        "cat": "particle",
+        "explanation": "Eigene Familie ohne さん, Menschen mit います, Zugehörigkeit mit の.",
+        "errorType": "Partikel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l19-h1",
+        "num": "H",
+        "type": "freeform",
+        "tag": "interview",
+        "prompt": "Interview: かぞくを しょうかいしてください。 (Kazoku o shoukai shite kudasai. – Bitte stell deine Familie vor.) Schreib 2–3 Sätze.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "ein Familienmitglied",
+            "any": [
+              "ちち",
+              "はは",
+              "あに",
+              "あね",
+              "おとうと",
+              "いもうと",
+              "りょうしん"
+            ],
+            "hint": "Nenne mindestens ein Familienmitglied, die eigenen ohne さん.",
+            "cat": "interview"
+          },
+          {
+            "label": "です oder います",
+            "any": [
+              "です",
+              "います"
+            ],
+            "hint": "Schließe mit です oder います.",
+            "cat": "interview"
+          }
+        ],
+        "solution": "かぞくは よにんです。ちちと ははが います。",
+        "solutionRomaji": "Kazoku wa yonin desu. Chichi to haha ga imasu.",
+        "solutionDe": "Wir sind vier. Es gibt meinen Vater und meine Mutter.",
+        "cat": "interview",
+        "explanation": "Vier Personen: よにん, nicht よんにん. と verbindet zwei Menschen, います gilt für beide. さん lässt du bei ちち und はは weg.",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
+      }
+    ]
+  },
   {
     "id": "drill",
     "label": "Schwachstellen",

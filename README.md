@@ -2,7 +2,7 @@
 
 Statische Übungsseite für JLPT N5 und die Selbstvorstellung im Sprachschul-Interview. Oberflächensprache ist Deutsch. Japanisch steht als Kana, Romaji und Deutsch.
 
-Alles läuft im Browser: kein Server, kein Build. Antworten, Prüfungen und die Auswertung landen sofort in `localStorage` (`jp-hw-v2`) und überstehen Neuladen und Schließen. Eine JSON-Datei unter **Fortschritt → Sicherung** ist die zusätzliche Kopie.
+Alles läuft im Browser: kein Server, kein Build. Antworten, Prüfungen und die Auswertung landen sofort in `localStorage` (`jp-hw-v2`) und überstehen Neuladen, Schließen und ein Update der Seite. Der Schlüssel bleibt `jp-hw-v2`. Eine neue Lektion bekommt keinen neuen Schlüssel und keine neue Version, die den alten Stand verwirft. Eine JSON-Datei unter **Fortschritt → Sicherung** ist die zusätzliche Kopie, daneben hält der Browser selbst die letzten Stände und bietet **Wiederherstellen**.
 
 ## Lokal öffnen
 
@@ -17,6 +17,7 @@ Prüfung der Inhalte:
 ```bash
 node scripts/audit.js
 node scripts/srs-test.js
+node scripts/storage-test.js
 ```
 
 ## GitHub Pages
@@ -28,7 +29,7 @@ node scripts/srs-test.js
 
 Es gibt keinen Build-Schritt. `.nojekyll` liegt im Root, damit GitHub die Dateien nicht durch Jekyll filtert. Alle Pfade sind relativ, die Seite funktioniert also auch als Projektseite in einem Unterordner.
 
-Nach dem ersten Laden hält der Service Worker die Seite offline vor. Ein neues Deployment kommt beim nächsten Online-Besuch an.
+Nach dem ersten Laden hält der Service Worker die Seite offline vor. Ein neues Deployment kommt beim nächsten Online-Besuch an. Dabei wird `localStorage` nicht geleert. Cookies oder Website-Daten zu löschen, damit die neue Version erscheint, löscht auch den Fortschritt; ein normales Neuladen reicht.
 
 ## Fortschritt
 
@@ -39,6 +40,14 @@ Nach dem ersten Laden hält der Service Worker die Seite offline vor. Ein neues 
 - Stehen weniger als zwei nummerierte Lektionen offen, zeigt die Übersicht **Bald neue Lektionen**.
 
 «Lektion zurücksetzen» löscht nach Rückfrage nur diese Lektion. Der Fehlerpool bleibt.
+
+Ein Update darf gespeicherten Fortschritt nicht löschen. Das prüft `node scripts/storage-test.js`: alter Stand plus der aktuelle Speichercode, nichts davon geht verloren. Konkret:
+
+- Der Schlüssel heißt weiter `jp-hw-v2`. Ihn nicht auf `v3` oder einen anderen Namen setzen, und `localStorage.clear` nicht aufrufen.
+- Ein Stand mit unbekanntem `v` wird übernommen und danach als Version 2 weitergeschrieben. Der ursprüngliche Text bleibt in der automatischen Sicherung und kann über **Wiederherstellen** zurückgeholt werden.
+- Eine Datei, die sich nicht lesen lässt, bleibt bytegenau unter `jp-hw-v2` liegen. Neue Antworten landen daneben, die unlesbare Sicherung kann heruntergeladen werden.
+- Aufgaben- und Lektions-Ids, die die aktuelle `data/lessons.js` nicht kennt, bleiben in der Sicherung. Eine neue Lektion hängt nur Objekte an. Bestehende Ids werden nicht umbenannt und nicht gelöscht.
+- Bevor ein Speichern den bisherigen Stand verkleinert (Zurücksetzen, Import, Wiederherstellen), legt die Seite eine automatische Sicherung an. Ein Speichern beim Öffnen, das weniger Antworten hätte als der gespeicherte Stand, wird verworfen.
 
 ## Fehlerpool (Wiederholung)
 
@@ -54,7 +63,7 @@ Die Übersicht zeigt die Poolgröße, wie viele Aufgaben heute fällig sind, die
 
 ## Lektion anhängen
 
-Nur `data/lessons.js` anfassen. `js/` nicht ändern. Neue Lektion als Objekt ins Array setzen, bei den nummerierten Lektionen vor `"drill"`. Danach `node scripts/audit.js` ausführen. Ids, die schon benutzt werden, nie ändern und nie wiederverwenden: der gespeicherte Fortschritt hängt daran.
+Nur `data/lessons.js` anfassen. `js/` nicht ändern. Neue Lektion als Objekt ins Array setzen, bei den nummerierten Lektionen vor `"drill"`. Danach `node scripts/audit.js` und `node scripts/storage-test.js` ausführen. Ids, die schon benutzt werden, nie ändern und nie wiederverwenden: der gespeicherte Fortschritt hängt daran. Der Speicherschlüssel bleibt `jp-hw-v2`, auch wenn Felder dazukommen. Der Speichercode übernimmt alte Stände und lässt Ids, die er nicht kennt, unangetastet.
 
 ```js
 {

@@ -7,6 +7,7 @@ const ASSETS = [
   "./js/engine.js",
   "./js/content-rules.js",
   "./js/review.js",
+  "./js/storage.js",
   "./js/app.js",
   "./data/lessons.js",
   "./manifest.webmanifest",
@@ -23,7 +24,13 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
+      .then((keys) =>
+        Promise.all(
+          keys
+            .filter((key) => key.indexOf("jp-hausaufgaben-") === 0 && key !== CACHE)
+            .map((key) => caches.delete(key))
+        )
+      )
       .then(() => self.clients.claim())
   );
 });
@@ -34,7 +41,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   event.respondWith(
-    fetch(req)
+    fetch(req, { cache: "no-cache" })
       .then((res) => {
         const copy = res.clone();
         caches.open(CACHE).then((cache) => cache.put(req, copy)).catch(() => {});

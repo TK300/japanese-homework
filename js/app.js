@@ -3,14 +3,15 @@
   const LESSONS = window.JP_LESSONS;
   const JP = window.JP;
   const RV = window.JPReview;
+  const Store = window.JPStorage;
   const app = document.getElementById("app");
-  if (!Array.isArray(LESSONS) || !JP || !RV) {
+  if (!Array.isArray(LESSONS) || !JP || !RV || !Store) {
     app.innerHTML = "<p>Die Lektionen konnten nicht geladen werden.</p>";
     return;
   }
   JP.setLessons(LESSONS);
 
-  const KEY = "jp-hw-v2";
+  const KEY = Store.KEY;
   const TAG_DE = {
     vocab: "Wortschatz",
     grammar: "Grammatik",
@@ -37,6 +38,9 @@
     evalSort: { errorType: "rate", grammar: "rate", wordGroup: "rate" },
     persistOk: true,
     storageWarn: "",
+    storageBlocked: false,
+    bootstrapped: false,
+    edited: false,
     copyMsg: "",
     copyFallback: "",
     saveMsg: "",
@@ -98,34 +102,54 @@
     };
   }
 
-  function save() {
-    const write = (root) => localStorage.setItem(KEY, JSON.stringify(root));
-    try {
-      write(buildRoot(true));
-      state.persistOk = true;
-      if (state.storageWarn && state.storageWarn.indexOf("Stift") === 0) state.storageWarn = "";
-    } catch (e) {
-      try {
-        write(buildRoot(false));
-        state.persistOk = true;
-        state.storageWarn =
-          "Die Stift-Zeichnungen wurden nicht gespeichert (Speicher voll). Antworten und Auswertungen bleiben erhalten.";
-      } catch (e2) {
-        state.persistOk = false;
-        state.storageWarn =
-          "Dieser Browser speichert nichts. Bitte exportiere eine Sicherung, bevor du die Seite schließt.";
-      }
-    }
+  function catalog() {
+    const out = {};
+    LESSONS.forEach((les) => {
+      out[les.id] = les.exercises.map((ex) => ex.id);
+    });
+    return out;
   }
 
-  function load() {
-    let raw = null;
+  function save(opts) {
+    const reason = (opts && opts.reason) || "edit";
+    if (reason === "edit") state.edited = true;
+    if (!state.bootstrapped && reason !== "startup") return;
+    let res = null;
     try {
-      raw = JSON.parse(localStorage.getItem(KEY) || "null");
+      res = Store.commit(localStorage, buildRoot(true), {
+        reason: reason,
+        blocked: !!state.storageBlocked,
+        catalog: catalog(),
+        base: state.kept || null,
+      });
     } catch (e) {
-      raw = null;
+      res = { failed: true };
     }
-    if (!raw || (raw.v !== 1 && raw.v !== 2) || !raw.lessons) return;
+    if (!res || res.failed) {
+      state.persistOk = false;
+      state.storageWarn =
+        "Dieser Browser speichert nichts. Bitte exportiere eine Sicherung, bevor du die Seite schließt.";
+      return;
+    }
+    if (res.blocked) {
+      state.storageBlocked = true;
+      if (!state.storageWarn) {
+        state.storageWarn =
+          "Die gespeicherte Sicherung ließ sich nicht lesen und wurde nicht überschrieben. Wiederherstellen steht unter Fortschritt.";
+      }
+    }
+    if (res.kept && reason === "startup") return;
+    state.persistOk = true;
+    if (res.strippedStrokes) {
+      state.storageWarn =
+        "Die Stift-Zeichnungen wurden nicht gespeichert (Speicher voll). Antworten und Auswertungen bleiben erhalten.";
+      return;
+    }
+    if (state.storageWarn && state.storageWarn.indexOf("Stift") === 0) state.storageWarn = "";
+  }
+
+  function applyStored(raw) {
+    state.kept = raw;
     state.view = raw.view === "lesson" ? "lesson" : "overview";
     state.lessonId = raw.lessonId || state.lessonId;
     state.theme = raw.theme || "system";
@@ -139,7 +163,7 @@
     state.handOk = {};
     state.strokes = {};
     state.evaluated = {};
-    Object.keys(raw.lessons).forEach((lid) => {
+    Object.keys(raw.lessons || {}).forEach((lid) => {
       const slice = raw.lessons[lid] || {};
       Object.assign(state.answers, slice.answers || {});
       Object.assign(state.checked, slice.checked || {});
@@ -151,7 +175,23 @@
     });
     adoptDims(raw.dims);
     enrichPool();
-    save();
+  }
+
+  function load() {
+    let result = null;
+    try {
+      result = Store.load(localStorage);
+      state.storageBlocked = !!result.blocked;
+      if (result.notice) state.storageWarn = result.notice;
+      if (result.ok && result.data) applyStored(result.data);
+      state.bootstrapped = true;
+      if (result.ok && result.data) save({ reason: "startup" });
+    } catch (e) {
+      state.bootstrapped = false;
+      state.storageBlocked = true;
+      state.storageWarn =
+        "Der gespeicherte Fortschritt konnte nicht übernommen werden und wurde nicht überschrieben.";
+    }
   }
 
   function emptyDims() {
@@ -888,15 +928,32 @@
   }
 
   function backupBox() {
+    const copies = Store.listBackups(localStorage);
+    const rows = copies
+      .map(
+        (copy) => `<div class="item"><div class="grow"><b>${esc(copy.label)}</b></div>${
+          copy.broken
+            ? `<button type="button" class="btn" data-action="export-backup" data-backup="${esc(
+                copy.id
+              )}">Herunterladen</button>`
+            : `<button type="button" class="btn" data-action="restore-ask" data-backup="${esc(
+                copy.id
+              )}">Wiederherstellen</button>`
+        }</div>`
+      )
+      .join("");
     return `<h2>Sicherung</h2>
-      <p class="muted">Alles liegt in diesem Browser. Eine JSON-Datei ist die zusätzliche Kopie für einen anderen Rechner. Stift-Zeichnungen sind dabei.</p>
+      <p class="muted">Alles liegt in diesem Browser und bleibt bei einem Update der Seite erhalten. Eine JSON-Datei ist die zusätzliche Kopie für einen anderen Rechner. Stift-Zeichnungen sind dabei.</p>
       <div class="row">
         <button type="button" class="btn" data-action="export">Export</button>
         <button type="button" class="btn" data-action="import-pick">Import</button>
         <input id="import-file" class="hidden" type="file" accept="application/json,.json">
       </div>
+      <h2>Automatische Sicherungen</h2>
+      <p class="muted">Der Browser behält die letzten Stände selbst. Wiederherstellen lädt einen davon zurück. Der jetzige Stand bleibt als weitere Sicherung erhalten.</p>
+      ${rows ? `<div class="list">${rows}</div>` : `<div class="note">Noch keine automatische Sicherung.</div>`}
       ${state.saveMsg ? `<div class="note">${esc(state.saveMsg)}</div>` : ""}
-      ${state.saveErr ? `<div class="banner"><strong>Import</strong>${esc(state.saveErr)}</div>` : ""}`;
+      ${state.saveErr ? `<div class="banner"><strong>Sicherung</strong>${esc(state.saveErr)}</div>` : ""}`;
   }
 
   function renderLesson() {
@@ -1072,9 +1129,19 @@
     if (state.modal.type === "import") {
       return `<div class="modal-back"><div class="modal" role="dialog" aria-modal="true">
         <h2>Sicherung laden?</h2>
-        <p>Der Stand in diesem Browser wird durch die Datei ersetzt.</p>
+        <p>Der Stand in diesem Browser wird durch die Datei ersetzt. Der jetzige Stand bleibt als automatische Sicherung erhalten.</p>
         <div class="row">
           <button type="button" class="btn primary" data-action="import-yes">Ersetzen</button>
+          <button type="button" class="btn" data-action="close">Abbrechen</button>
+        </div>
+      </div></div>`;
+    }
+    if (state.modal.type === "restore") {
+      return `<div class="modal-back"><div class="modal" role="dialog" aria-modal="true">
+        <h2>Stand wiederherstellen?</h2>
+        <p>Antworten, Auswertungen und der Fehlerpool werden auf diese automatische Sicherung gesetzt. Der jetzige Stand bleibt als weitere Sicherung erhalten.</p>
+        <div class="row">
+          <button type="button" class="btn primary" data-action="restore-yes">Wiederherstellen</button>
           <button type="button" class="btn" data-action="close">Abbrechen</button>
         </div>
       </div></div>`;
@@ -1391,6 +1458,7 @@
     if (action === "close") {
       state.modal = null;
       state.pendingImport = null;
+      state.pendingBackup = null;
       render();
       return;
     }
@@ -1406,16 +1474,42 @@
       return;
     }
     if (action === "export") {
-      const blob = new Blob([JSON.stringify(buildRoot(true), null, 2)], { type: "application/json" });
-      const a = document.createElement("a");
-      a.href = URL.createObjectURL(blob);
-      a.download = "japanisch-fortschritt-" + RV.localDate() + ".json";
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      download("japanisch-fortschritt-" + RV.localDate() + ".json", JSON.stringify(buildRoot(true), null, 2));
       state.saveMsg = "Sicherung heruntergeladen.";
       state.saveErr = "";
+      render();
+      return;
+    }
+    if (action === "export-backup") {
+      const raw = Store.backupRaw(localStorage, t.dataset.backup);
+      if (!raw) {
+        state.saveErr = "Diese Sicherung ist nicht mehr da.";
+        render();
+        return;
+      }
+      download("japanisch-sicherung-" + RV.localDate() + ".json", raw);
+      state.saveMsg = "Sicherung heruntergeladen.";
+      state.saveErr = "";
+      render();
+      return;
+    }
+    if (action === "restore-ask") {
+      state.pendingBackup = t.dataset.backup;
+      state.modal = { type: "restore" };
+      render();
+      return;
+    }
+    if (action === "restore-yes" && state.pendingBackup) {
+      const data = Store.readBackup(localStorage, state.pendingBackup);
+      if (!data) {
+        state.modal = null;
+        state.saveErr = "Diese Sicherung lässt sich nicht lesen.";
+        render();
+        return;
+      }
+      applyImport(data);
+      state.view = "overview";
+      state.saveMsg = "Sicherung wiederhergestellt.";
       render();
       return;
     }
@@ -1459,36 +1553,28 @@
     }
   }
 
+  function download(filename, text) {
+    const blob = new Blob([text], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  }
+
   function applyImport(data) {
-    state.answers = {};
-    state.checked = {};
-    state.peeked = {};
-    state.showSol = {};
-    state.handOk = {};
-    state.strokes = {};
-    state.evaluated = {};
-    Object.keys(data.lessons || {}).forEach((lid) => {
-      const slice = data.lessons[lid] || {};
-      Object.assign(state.answers, slice.answers || {});
-      Object.assign(state.checked, slice.checked || {});
-      Object.assign(state.peeked, slice.peeked || {});
-      Object.assign(state.showSol, slice.showSol || {});
-      Object.assign(state.handOk, slice.handOk || {});
-      Object.assign(state.strokes, slice.strokes || {});
-      state.evaluated[lid] = !!slice.evaluated;
-    });
-    state.pool = data.pool || {};
-    state.reviewQueue = data.reviewQueue || {};
-    state.reviews = Object.assign(emptyReviews(), data.reviews || {});
-    adoptDims(data.dims);
-    enrichPool();
-    if (data.theme) state.theme = data.theme;
+    Store.releasePreserved(localStorage);
+    state.storageBlocked = false;
+    applyStored(data);
+    if (data.lessonId && LESSONS.some((l) => l.id === data.lessonId)) state.lessonId = data.lessonId;
     state.pendingImport = null;
+    state.pendingBackup = null;
     state.modal = null;
     state.saveErr = "";
     state.saveMsg = "Sicherung geladen.";
-    if (data.lessonId && LESSONS.some((l) => l.id === data.lessonId)) state.lessonId = data.lessonId;
-    save();
+    save({ reason: "replace" });
     applyTheme();
     render();
   }
@@ -1506,7 +1592,14 @@
       reader.onload = () => {
         try {
           const data = JSON.parse(String(reader.result || ""));
-          if (!data || (data.v !== 1 && data.v !== 2) || !data.lessons || typeof data.lessons !== "object") {
+          if (
+            !data ||
+            typeof data !== "object" ||
+            Array.isArray(data) ||
+            !data.lessons ||
+            typeof data.lessons !== "object" ||
+            Array.isArray(data.lessons)
+          ) {
             throw new Error("format");
           }
           state.pendingImport = data;
@@ -1549,6 +1642,7 @@
     if (e.key === "Escape" && state.modal) {
       state.modal = null;
       state.pendingImport = null;
+      state.pendingBackup = null;
       render();
     }
   });
@@ -1580,7 +1674,11 @@
       render();
     }
   });
-  window.addEventListener("pagehide", save);
+  window.addEventListener("pagehide", () => {
+    if (!state.bootstrapped && !state.edited) return;
+    if (state.storageBlocked && !state.edited) return;
+    save({ reason: state.edited ? "edit" : "startup" });
+  });
 
   load();
   try {

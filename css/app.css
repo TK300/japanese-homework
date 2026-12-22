@@ -113,6 +113,21 @@ button { cursor: pointer; }
   flex: 0 0 auto;
 }
 .brand span, .muted { color: var(--muted); font-size: 0.84rem; }
+.account {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  min-width: 0;
+}
+.account-btn.signed-in {
+  max-width: 11rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sync-status { font-size: 0.78rem; max-width: 12rem; }
+.top .btn { padding: 6px 10px; }
 .row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
 .btn, .choice, .tile, select.lesson-pick {
   min-height: var(--tap);
@@ -333,6 +348,19 @@ h3 { font-family: var(--display); font-size: 0.98rem; margin: 12px 0 6px; font-w
   padding: 14px;
   box-shadow: var(--shadow);
   border: 1px solid var(--line);
+}
+.auth-modal { max-height: min(92vh, 640px); overflow: auto; }
+.auth-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.auth-form { display: flex; flex-direction: column; gap: 8px; }
+.auth-form label { display: flex; flex-direction: column; gap: 4px; font-size: 0.92rem; }
+.auth-form input {
+  min-height: var(--tap);
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  font-size: 1rem;
 }
 .hidden { display: none !important; }
 @media (min-width: 720px) {

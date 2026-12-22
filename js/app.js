@@ -45,6 +45,13 @@
     copyFallback: "",
     saveMsg: "",
     saveErr: "",
+    cloudMsg: "",
+    authMode: "signin",
+    authEmail: "",
+    authPassword: "",
+    authBusy: false,
+    authError: "",
+    authInfo: "",
     modal: null,
     focusEx: "",
     scroll: "keep",
@@ -99,6 +106,7 @@
       reviewQueue: state.reviewQueue,
       dims: state.dims,
       exportedAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
     };
   }
 
@@ -146,6 +154,9 @@
       return;
     }
     if (state.storageWarn && state.storageWarn.indexOf("Stift") === 0) state.storageWarn = "";
+    if (window.JPCloud && typeof JPCloud.scheduleSave === "function") {
+      JPCloud.scheduleSave({ replace: reason === "replace" || !!(opts && opts.replace) });
+    }
   }
 
   function applyStored(raw) {
@@ -927,6 +938,60 @@
       ${backupBox()}`;
   }
 
+  function cloudSnap() {
+    if (window.JPCloud && typeof JPCloud.snapshot === "function") return JPCloud.snapshot();
+    return { available: false, signedIn: false, email: "", message: "", error: "" };
+  }
+
+  function updateAccountChrome() {
+    const snap = cloudSnap();
+    const btn = document.getElementById("account-btn");
+    const out = document.getElementById("account-out");
+    const status = document.getElementById("sync-status");
+    if (btn) {
+      if (snap.signedIn) {
+        btn.textContent = snap.email || "Konto";
+        btn.title = snap.email || "Konto";
+        btn.classList.add("signed-in");
+      } else {
+        btn.textContent = "Anmelden";
+        btn.title = "Anmelden";
+        btn.classList.remove("signed-in");
+      }
+    }
+    if (out) out.hidden = !snap.signedIn;
+    if (status) {
+      const text = snap.signedIn ? snap.message || "" : "";
+      status.hidden = !text;
+      status.textContent = text;
+    }
+  }
+
+  function accountBox() {
+    const snap = cloudSnap();
+    if (!snap.available) {
+      return `<h2>Konto</h2>
+        <p class="muted">Die Anmeldung ist gerade nicht erreichbar. Der Fortschritt bleibt in diesem Browser und in der JSON-Sicherung.</p>`;
+    }
+    if (snap.signedIn) {
+      return `<h2>Konto</h2>
+        <p class="muted">Angemeldet als ${esc(snap.email)}. Der Fortschritt wird mit der Cloud abgeglichen und bleibt auf anderen Geräten erhalten.</p>
+        <div class="row">
+          <span class="pill ${snap.status === "synced" ? "fertig" : snap.status === "saving" ? "angefangen" : "warn"}">${esc(
+            snap.message || "Synchronisiert"
+          )}</span>
+          <button type="button" class="btn" data-action="sync-now">Jetzt synchronisieren</button>
+          <button type="button" class="btn" data-action="auth-out">Abmelden</button>
+        </div>
+        ${state.cloudMsg ? `<div class="note">${esc(state.cloudMsg)}</div>` : ""}`;
+    }
+    return `<h2>Konto</h2>
+      <p class="muted">Ohne Anmeldung bleibt alles in diesem Browser. Mit einem Konto bleibt der Fortschritt auch erhalten, wenn der Browser lokale Daten löscht, und auf anderen Geräten.</p>
+      <div class="row">
+        <button type="button" class="btn" data-action="auth-open">Anmelden</button>
+      </div>`;
+  }
+
   function backupBox() {
     const copies = Store.listBackups(localStorage);
     const rows = copies
@@ -942,7 +1007,8 @@
         }</div>`
       )
       .join("");
-    return `<h2>Sicherung</h2>
+    return `${accountBox()}
+      <h2>Sicherung</h2>
       <p class="muted">Alles liegt in diesem Browser und bleibt bei einem Update der Seite erhalten. Eine JSON-Datei ist die zusätzliche Kopie für einen anderen Rechner. Stift-Zeichnungen sind dabei.</p>
       <div class="row">
         <button type="button" class="btn" data-action="export">Export</button>
@@ -1117,7 +1183,7 @@
   function renderModal() {
     if (!state.modal) return "";
     if (state.modal.type === "reset") {
-      return `<div class="modal-back" data-action="close"><div class="modal" role="dialog" aria-modal="true">
+      return `<div class="modal-back"><div class="modal" role="dialog" aria-modal="true">
         <h2>Lektion zurücksetzen?</h2>
         <p>Antworten, Häkchen und die Auswertung dieser Lektion werden gelöscht. Einträge im Fehlerpool bleiben, damit du sie später wiederholst.</p>
         <div class="row">
@@ -1146,6 +1212,49 @@
         </div>
       </div></div>`;
     }
+    if (state.modal.type === "auth") {
+      const mode = state.authMode || "signin";
+      const title = mode === "signup" ? "Konto erstellen" : mode === "reset" ? "Passwort vergessen" : "Anmelden";
+      const submit =
+        mode === "signup" ? "Konto erstellen" : mode === "reset" ? "Link senden" : "Anmelden";
+      return `<div class="modal-back"><div class="modal auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+        <h2 id="auth-title">${title}</h2>
+        <p class="muted">Ohne Konto bleibt die Seite voll nutzbar. Mit Konto bleibt der Fortschritt in der Cloud.</p>
+        <div class="auth-tabs" role="tablist">
+          <button type="button" class="btn${mode === "signin" ? " primary" : ""}" data-action="auth-mode" data-mode="signin">Anmelden</button>
+          <button type="button" class="btn${mode === "signup" ? " primary" : ""}" data-action="auth-mode" data-mode="signup">Konto erstellen</button>
+        </div>
+        <form class="auth-form" id="auth-form">
+          <label>E-Mail
+            <input id="auth-email" name="email" type="email" autocomplete="username" value="${esc(
+              state.authEmail
+            )}" required>
+          </label>
+          ${
+            mode === "reset"
+              ? ""
+              : `<label>Passwort
+            <input id="auth-password" name="password" type="password" autocomplete="${
+              mode === "signup" ? "new-password" : "current-password"
+            }" value="${esc(state.authPassword)}" required>
+          </label>`
+          }
+          ${state.authError ? `<div class="banner"><strong>Anmeldung</strong>${esc(state.authError)}</div>` : ""}
+          ${state.authInfo ? `<div class="note">${esc(state.authInfo)}</div>` : ""}
+          <div class="row">
+            <button type="submit" class="btn primary"${state.authBusy ? " disabled" : ""}>${
+              state.authBusy ? "Bitte warten…" : submit
+            }</button>
+            <button type="button" class="btn" data-action="close">Abbrechen</button>
+          </div>
+        </form>
+        ${
+          mode === "reset"
+            ? `<p><button type="button" class="btn ghost" data-action="auth-mode" data-mode="signin">Zurück zur Anmeldung</button></p>`
+            : `<p><button type="button" class="btn ghost" data-action="auth-mode" data-mode="reset">Passwort vergessen</button></p>`
+        }
+      </div></div>`;
+    }
     return "";
   }
 
@@ -1159,7 +1268,12 @@
     const main = state.view === "overview" ? renderOverview() : renderLesson();
     app.innerHTML = `<div class="wrap">${warn}${main}</div>${renderModal()}`;
     state.scroll = "keep";
+    updateAccountChrome();
     initPads();
+    if (state.modal && state.modal.type === "auth") {
+      const email = document.getElementById("auth-email");
+      if (email && document.activeElement !== email) email.focus();
+    }
     if (state.focusEx) {
       const el = document.getElementById("ex-" + state.focusEx);
       state.focusEx = "";
@@ -1451,7 +1565,7 @@
       });
       state.evaluated[lesson.id] = false;
       state.modal = null;
-      save();
+      save({ replace: true });
       render();
       return;
     }
@@ -1459,7 +1573,31 @@
       state.modal = null;
       state.pendingImport = null;
       state.pendingBackup = null;
+      state.authBusy = false;
+      state.authPassword = "";
+      state.authError = "";
+      state.authInfo = "";
       render();
+      return;
+    }
+    if (action === "auth-open") {
+      openAuth();
+      return;
+    }
+    if (action === "auth-mode") {
+      readAuthFields();
+      state.authMode = t.dataset.mode || "signin";
+      state.authError = "";
+      state.authInfo = "";
+      render();
+      return;
+    }
+    if (action === "auth-out") {
+      doSignOut();
+      return;
+    }
+    if (action === "sync-now") {
+      doSyncNow();
       return;
     }
     if (action === "practice") {
@@ -1574,12 +1712,126 @@
     state.modal = null;
     state.saveErr = "";
     state.saveMsg = "Sicherung geladen.";
-    save({ reason: "replace" });
+    save({ reason: "replace", replace: true });
     applyTheme();
     render();
   }
 
+  function openAuth() {
+    state.modal = { type: "auth" };
+    state.authMode = state.authMode || "signin";
+    state.authError = "";
+    state.authInfo = "";
+    render();
+  }
+
+  function readAuthFields() {
+    const email = document.getElementById("auth-email");
+    const password = document.getElementById("auth-password");
+    if (email) state.authEmail = email.value;
+    if (password) state.authPassword = password.value;
+  }
+
+  function doAuthSubmit() {
+    if (state.authBusy) return;
+    if (!window.JPCloud || !cloudSnap().available) {
+      state.authError = "Die Anmeldung ist gerade nicht erreichbar.";
+      render();
+      return;
+    }
+    readAuthFields();
+    const email = String(state.authEmail || "").trim();
+    const password = String(state.authPassword || "");
+    if (!email) {
+      state.authError = "Bitte eine E-Mail-Adresse eingeben.";
+      render();
+      return;
+    }
+    if (state.authMode !== "reset" && !password) {
+      state.authError = "Bitte ein Passwort eingeben.";
+      render();
+      return;
+    }
+    state.authBusy = true;
+    state.authError = "";
+    state.authInfo = "";
+    render();
+    const mode = state.authMode;
+    const work =
+      mode === "signup"
+        ? JPCloud.signUp(email, password)
+        : mode === "reset"
+          ? JPCloud.resetPassword(email)
+          : JPCloud.signIn(email, password);
+    work
+      .then(() => {
+        state.authBusy = false;
+        state.authPassword = "";
+        if (mode === "reset") {
+          state.authInfo = "Wenn ein Konto zu dieser E-Mail existiert, ist eine Nachricht zum Zurücksetzen unterwegs.";
+          render();
+          return;
+        }
+        state.modal = null;
+        state.cloudMsg = "Fortschritt synchronisiert.";
+        updateAccountChrome();
+        render();
+      })
+      .catch((err) => {
+        state.authBusy = false;
+        state.authError = (JPCloud.snapshot && JPCloud.snapshot().error) || JPCloud.authError(err);
+        render();
+      });
+  }
+
+  function doSignOut() {
+    if (!window.JPCloud) return;
+    JPCloud.signOut().then(() => {
+      state.cloudMsg = "";
+      updateAccountChrome();
+      render();
+    });
+  }
+
+  function doSyncNow() {
+    if (!window.JPCloud) return;
+    state.cloudMsg = "Speichert…";
+    render();
+    JPCloud.syncNow().then((doc) => {
+      const snap = JPCloud.snapshot();
+      state.cloudMsg = doc ? "Synchronisiert." : snap.message || "Sync fehlgeschlagen – lokal gespeichert";
+      updateAccountChrome();
+      render();
+    });
+  }
+
+  function applyCloudProgress(doc) {
+    if (!doc) return;
+    const local = buildRoot(true);
+    const merged = window.JPMerge ? JPMerge.mergeProgress(local, doc) : doc;
+    const keepUi = Store.score(local) > 0;
+    const view = state.view;
+    const lessonId = state.lessonId;
+    const theme = state.theme;
+    applyStored(merged);
+    if (keepUi) {
+      state.view = view;
+      state.lessonId = lessonId;
+      state.theme = theme;
+    }
+    save({ reason: "replace" });
+    applyTheme();
+    if (themeBtn) themeBtn.textContent = document.documentElement.dataset.theme === "dark" ? "Hell" : "Dunkel";
+    render();
+  }
+
   app.addEventListener("click", onClick);
+  app.addEventListener("submit", (e) => {
+    if (e.target && e.target.id === "auth-form") {
+      e.preventDefault();
+      doAuthSubmit();
+    }
+  });
   app.addEventListener("change", (e) => {
     const t = e.target;
     if (t.dataset && t.dataset.action === "pick") {
@@ -1618,6 +1870,14 @@
   });
   app.addEventListener("input", (e) => {
     const t = e.target;
+    if (t.id === "auth-email") {
+      state.authEmail = t.value;
+      return;
+    }
+    if (t.id === "auth-password") {
+      state.authPassword = t.value;
+      return;
+    }
     if (!t.dataset || !t.dataset.answer) return;
     const b = bag(t.dataset.bucket || "main");
     b.answers[t.dataset.ex] = t.value;
@@ -1643,6 +1903,10 @@
       state.modal = null;
       state.pendingImport = null;
       state.pendingBackup = null;
+      state.authBusy = false;
+      state.authPassword = "";
+      state.authError = "";
+      state.authInfo = "";
       render();
     }
   });
@@ -1660,6 +1924,19 @@
   }
   const homeBtn = document.getElementById("home");
   if (homeBtn) homeBtn.addEventListener("click", () => go("#/fortschritt"));
+  const accountBtn = document.getElementById("account-btn");
+  if (accountBtn) {
+    accountBtn.addEventListener("click", () => {
+      const snap = cloudSnap();
+      if (snap.signedIn) {
+        go("#/fortschritt");
+        return;
+      }
+      openAuth();
+    });
+  }
+  const accountOut = document.getElementById("account-out");
+  if (accountOut) accountOut.addEventListener("click", () => doSignOut());
 
   window.addEventListener("hashchange", () => {
     readHash();
@@ -1674,10 +1951,15 @@
       render();
     }
   });
-  window.addEventListener("pagehide", () => {
+  function flushLocalAndCloud() {
     if (!state.bootstrapped && !state.edited) return;
     if (state.storageBlocked && !state.edited) return;
     save({ reason: state.edited ? "edit" : "startup" });
+    if (window.JPCloud && typeof JPCloud.flush === "function") JPCloud.flush({ force: true });
+  }
+  window.addEventListener("pagehide", flushLocalAndCloud);
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden") flushLocalAndCloud();
   });
 
   load();
@@ -1700,6 +1982,24 @@
   if (themeBtn) themeBtn.textContent = document.documentElement.dataset.theme === "dark" ? "Hell" : "Dunkel";
   state.scroll = "top";
   render();
+  if (window.JPCloud && typeof JPCloud.start === "function") {
+    JPCloud.start({
+      getLocalProgress: function () {
+        try {
+          const raw = localStorage.getItem(KEY);
+          const parsed = raw ? JSON.parse(raw) : null;
+          if (parsed && typeof parsed === "object" && parsed.lessons) return parsed;
+        } catch (e) {}
+        return buildRoot(true);
+      },
+      applyProgress: applyCloudProgress,
+      onChange: function () {
+        updateAccountChrome();
+      },
+    });
+  } else {
+    updateAccountChrome();
+  }
   if ("serviceWorker" in navigator && location.protocol.indexOf("http") === 0) {
     navigator.serviceWorker.register("sw.js").catch(() => {});
   }

@@ -25,6 +25,11 @@
       <strong><span class="seal" aria-hidden="true">あ</span>Japanisch · N5</strong>
       <span>Automatisch gespeichert</span>
     </div>
+    <div class="account" id="account">
+      <span class="sync-status muted" id="sync-status" hidden></span>
+      <button type="button" class="btn ghost account-btn" id="account-btn">Anmelden</button>
+      <button type="button" class="btn ghost" id="account-out" hidden>Abmelden</button>
+    </div>
     <button type="button" class="btn" id="home">Fortschritt</button>
     <button type="button" class="btn" id="theme">Dunkel</button>
   </header>
@@ -35,6 +40,11 @@
   <script src="js/content-rules.js"></script>
   <script src="js/review.js"></script>
   <script src="js/storage.js"></script>
+  <script src="js/sync-merge.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore-compat.js"></script>
+  <script src="js/firebase-sync.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

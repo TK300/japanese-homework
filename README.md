@@ -4,6 +4,8 @@ Statische Übungsseite für JLPT N5 und die Selbstvorstellung im Sprachschul-Int
 
 Alles läuft im Browser: kein Server, kein Build. Antworten, Prüfungen und die Auswertung landen sofort in `localStorage` (`jp-hw-v2`) und überstehen Neuladen, Schließen und ein Update der Seite. Der Schlüssel bleibt `jp-hw-v2`. Eine neue Lektion bekommt keinen neuen Schlüssel und keine neue Version, die den alten Stand verwirft. Eine JSON-Datei unter **Fortschritt → Sicherung** ist die zusätzliche Kopie, daneben hält der Browser selbst die letzten Stände und bietet **Wiederherstellen**.
 
+Die Seite bleibt ohne Konto voll nutzbar. Unter **Anmelden** bzw. **Fortschritt → Konto** kann man sich mit E-Mail und Passwort anmelden. Dann liegt derselbe Stand in Cloud Firestore unter `users/{uid}` und kommt auf einem anderen Gerät oder in einem Browser zurück, der `localStorage` beim Schließen löscht. Lokaler und Cloud-Stand werden zusammengeführt: leere Seiten überschreiben keinen reicheren Fortschritt, Antworten und der Fehlerpool bleiben erhalten.
+
 ## Lokal öffnen
 
 ```bash
@@ -18,6 +20,7 @@ Prüfung der Inhalte:
 node scripts/audit.js
 node scripts/srs-test.js
 node scripts/storage-test.js
+node scripts/merge-test.js
 ```
 
 ## GitHub Pages

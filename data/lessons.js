@@ -9799,6 +9799,1570 @@
     ]
   },
   {
+    "id": "l23",
+    "label": "Lektion 23",
+    "title": "Lektion 23 – 〜ています: gerade tun und Zustand",
+    "reviewTags": [
+      "grammar",
+      "vocab",
+      "kana",
+      "interview"
+    ],
+    "intro": "て-Form + います heißt: gerade etwas tun (いま よんでいます) oder ein Zustand (けっこんしています, しっています). Dabei wiederholst du die て-Form von Gruppe 2 und する und な-Adjektive wie すき und じょうず ohne い und ohne くない. Dazu Kanji 見, Familienwortschatz, eine Katakana-Wiederholung und die Interviewfrage nach dem Wohnort.",
+    "exercises": [
+      {
+        "id": "l23-a1",
+        "num": "A1",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet けっこんしています (kekkon shite imasu)?",
+        "choices": [
+          {
+            "id": "ledig",
+            "label": "ledig",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "verh",
+            "label": "verheiratet sein"
+          },
+          {
+            "id": "feiern",
+            "label": "feiern",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "bald",
+            "label": "bald heiraten",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "verh",
+        "cat": "masu",
+        "explanation": "けっこんしています (kekkon shite imasu) = verheiratet sein. けっこんする ist die Handlung «heiraten», 〜ています beschreibt den Zustand danach.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "ます-Form",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l23-a2",
+        "num": "A2",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet りょうしん (ryoushin)?",
+        "choices": [
+          {
+            "id": "geschwister",
+            "label": "Geschwister",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "eltern",
+            "label": "Eltern"
+          },
+          {
+            "id": "grosseltern",
+            "label": "Großeltern",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "kinder",
+            "label": "Kinder",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "eltern",
+        "cat": "vocab",
+        "explanation": "りょうしん (ryoushin) = Eltern. Geschwister heißen きょうだい (kyoudai), die Großeltern そふぼ (sofubo).",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l23-a3",
+        "num": "A3",
+        "type": "mc",
+        "tag": "kana",
+        "prompt": "«Fernseher» auf Japanisch – welche Schreibweise ist richtig?",
+        "choices": [
+          {
+            "id": "hira",
+            "label": "てれび",
+            "errorType": "Kana-Schreibung/Verwechslung"
+          },
+          {
+            "id": "terubi",
+            "label": "テルビ",
+            "errorType": "Kana-Schreibung/Verwechslung"
+          },
+          {
+            "id": "ok",
+            "label": "テレビ"
+          },
+          {
+            "id": "terebii",
+            "label": "テレビイ",
+            "errorType": "Kana-Schreibung/Verwechslung"
+          }
+        ],
+        "correct": "ok",
+        "cat": "script",
+        "explanation": "テレビ (terebi) = Fernseher. Katakana, weil es ein Lehnwort ist. Die dritte Silbe ist ビ (bi) mit zwei Strichen, nicht ヒ (hi).",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Wortschatz",
+        "wordGroup": "Wohnen"
+      },
+      {
+        "id": "l23-a4",
+        "num": "A4",
+        "type": "mc",
+        "tag": "kanji",
+        "prompt": "Was bedeutet das Kanji 見?",
+        "choices": [
+          {
+            "id": "hoeren",
+            "label": "hören",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "gehen",
+            "label": "gehen",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "sehen",
+            "label": "sehen"
+          },
+          {
+            "id": "lesen",
+            "label": "lesen",
+            "errorType": "Kanji-Lesung"
+          }
+        ],
+        "correct": "sehen",
+        "cat": "vocab",
+        "explanation": "見 (mi.ru / ken) = sehen. みます (mimasu) = sehen. て-Form: みる → みて, denn みる ist Gruppe 2.",
+        "errorType": "Kanji-Lesung",
+        "grammar": "Kanji",
+        "wordGroup": "Kanji"
+      },
+      {
+        "id": "l23-b1",
+        "num": "B1",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "いま パンを ＿＿ います。",
+        "promptExtra": "(Ima pan o ____ imasu. – Ich esse gerade Brot.) Welche て-Form von たべる (Gruppe 2) passt?",
+        "choices": [
+          {
+            "id": "tabette",
+            "label": "たべって",
+            "detail": "tabette",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "tabete",
+            "label": "たべて",
+            "detail": "tabete"
+          },
+          {
+            "id": "taberute",
+            "label": "たべるて",
+            "detail": "taberute",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "tabende",
+            "label": "たべんで",
+            "detail": "tabende",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "tabete",
+        "cat": "masu",
+        "explanation": "Gruppe 2: る fällt weg, dann て. たべる → たべて (tabete). Das kleine っ gehört nur zu Gruppe 1 (Endung う, つ, る). Mit います: たべています (tabete imasu) = gerade essen.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verben"
+      },
+      {
+        "id": "l23-b2",
+        "num": "B2",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "いま にほんごを ＿＿ います。",
+        "promptExtra": "(Ima nihongo o ____ imasu. – Ich lerne gerade Japanisch.) Welche て-Form von べんきょうする (Gruppe 3) passt?",
+        "choices": [
+          {
+            "id": "shitte",
+            "label": "べんきょうしって",
+            "detail": "benkyou shitte",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "surute",
+            "label": "べんきょうするて",
+            "detail": "benkyou surute",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "shite",
+            "label": "べんきょうして",
+            "detail": "benkyou shite"
+          },
+          {
+            "id": "sutte",
+            "label": "べんきょうすって",
+            "detail": "benkyou sutte",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "shite",
+        "cat": "masu",
+        "explanation": "Gruppe 3: する → して (shite), ohne kleines っ. べんきょうして います (benkyou shite imasu) = gerade lernen.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Schule/Lernen"
+      },
+      {
+        "id": "l23-b3",
+        "num": "B3",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "わたしは スポーツが ＿＿です。",
+        "promptExtra": "(Watashi wa supootsu ga ____ desu. – Ich mag Sport sehr.) Welche Form?",
+        "choices": [
+          {
+            "id": "daisuki",
+            "label": "だいすき"
+          },
+          {
+            "id": "daisukii",
+            "label": "だいすきい",
+            "detail": "daisukii",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "daisukina",
+            "label": "だいすきな",
+            "detail": "daisukina",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "daisukiku",
+            "label": "だいすきく",
+            "detail": "daisukiku",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "daisuki",
+        "cat": "desu",
+        "explanation": "だいすき (daisuki) = sehr mögen. Es ist ein な-Wort wie すき: だいすきです (daisuki desu), ohne い am Ende. Das い am Ende haben nur い-Adjektive wie おおきい (ookii).",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "すき/きらい",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l23-c1",
+        "num": "C1",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe die て-Form von «arbeiten»: hataraite",
+        "tiles": [
+          "は",
+          "た",
+          "ら",
+          "い",
+          "て",
+          "き",
+          "っ",
+          "り"
+        ],
+        "targetKana": "はたらいて",
+        "targetRomaji": "hataraite",
+        "targetDe": "arbeiten (て-Form)",
+        "cat": "masu",
+        "explanation": "はたらく → はたらいて (hataraite). く wird zu いて, wie bei かく → かいて (kaku → kaite). Kein kleines っ und kein き. Mit います: はたらいています (hataraite imasu) = gerade arbeiten.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Beruf/Arbeit"
+      },
+      {
+        "id": "l23-c2",
+        "num": "C2",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe die て-Form von «kaufen»: katte",
+        "tiles": [
+          "か",
+          "っ",
+          "て",
+          "つ",
+          "い",
+          "た"
+        ],
+        "targetKana": "かって",
+        "targetRomaji": "katte",
+        "targetDe": "kaufen (て-Form)",
+        "cat": "sokuon",
+        "explanation": "かう → かって (katte). う wird zu kleinem っ + て. Das っ ist klein; ein großes つ wäre «ka-tsu-te». Mit います: かっています (katte imasu) = gerade kaufen.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines っ",
+        "wordGroup": "Verben"
+      },
+      {
+        "id": "l23-d1",
+        "num": "D1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: いま あねは てがみを ＿＿。",
+        "promptExtra": "(Ima ane wa tegami o ____. – Meine ältere Schwester schreibt gerade einen Brief.) Schreib かきます in der 〜ています-Form.",
+        "placeholder": "Die 〜ています-Form in Hiragana …",
+        "accepted": [
+          "かいています",
+          "かいて います"
+        ],
+        "solution": "かいています",
+        "solutionRomaji": "kaite imasu",
+        "solutionDe": "schreibt gerade",
+        "cat": "masu",
+        "explanation": "Gerade etwas tun: て-Form + います. かく → かいて + います = かいています (kaite imasu). あね (ane) ist die eigene ältere Schwester, das Objekt てがみ steht mit を.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l23-d2",
+        "num": "D2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: わたしの おとうとは ピアノが ＿＿。",
+        "promptExtra": "(Watashi no otouto wa piano ga ____. – Mein jüngerer Bruder kann nicht gut Klavier spielen.) Schreib die Verneinung von じょうずです.",
+        "placeholder": "Die verneinte Form in Hiragana …",
+        "accepted": [
+          "じょうずじゃないです",
+          "じょうずじゃありません",
+          "じょうずではありません",
+          "じょうずではないです"
+        ],
+        "solution": "じょうずじゃないです",
+        "solutionRomaji": "jouzu ja nai desu",
+        "solutionDe": "kann nicht gut",
+        "cat": "iadj",
+        "explanation": "じょうず (jouzu) ist ein な-Wort: Verneinung mit じゃないです oder じゃありません, also じょうずじゃないです (jouzu ja nai desu). くない gehört nur zu い-Adjektiven. おとうと (otouto) ist der eigene jüngere Bruder.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l23-e1",
+        "num": "E1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Ich wohne jetzt in Steinheim.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "accepted": [
+          "いま シュタインハイムに すんでいます",
+          "いま シュタインハイムに すんで います",
+          "わたしは いま シュタインハイムに すんでいます",
+          "いま しゅたいんはいむに すんでいます"
+        ],
+        "solution": "いま シュタインハイムに すんでいます。",
+        "solutionRomaji": "Ima Shutainhaimu ni sunde imasu.",
+        "solutionDe": "Ich wohne jetzt in Steinheim.",
+        "cat": "masu",
+        "explanation": "すむ → すんで + います: すんでいます (sunde imasu) = wohnen. Der Wohnort steht mit に, nicht mit で.",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Wohnen"
+      },
+      {
+        "id": "l23-e2",
+        "num": "E2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Dieses Zimmer ist nicht ruhig.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "この へやは しずかじゃないです",
+          "この へやは しずかじゃありません",
+          "この へやは しずかではありません"
+        ],
+        "solution": "この へやは しずかじゃないです。",
+        "solutionRomaji": "Kono heya wa shizuka ja nai desu.",
+        "solutionDe": "Dieses Zimmer ist nicht ruhig.",
+        "cat": "iadj",
+        "explanation": "しずか (shizuka) ist ein な-Adjektiv: しずかじゃないです (shizuka ja nai desu) oder しずかじゃありません (shizuka ja arimasen). Nicht しずかくない. Vor dem Nomen steht この (kono).",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Wohnen"
+      },
+      {
+        "id": "l23-f1",
+        "num": "F",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Fehler finden: いま ばんごはんを たべって います。",
+        "promptExtra": "(たべる ist Gruppe 2.) Schreib den ganzen Satz richtig.",
+        "placeholder": "Der korrigierte Satz in Hiragana …",
+        "accepted": [
+          "いま ばんごはんを たべています",
+          "いま ばんごはんを たべて います"
+        ],
+        "solution": "いま ばんごはんを たべています。",
+        "solutionRomaji": "Ima bangohan o tabete imasu.",
+        "solutionDe": "Ich esse gerade Abendessen.",
+        "cat": "masu",
+        "explanation": "たべる → たべて (tabete), nicht たべって. Also たべています (tabete imasu). ばんごはん (bangohan) = Abendessen.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Essen"
+      },
+      {
+        "id": "l23-g1",
+        "num": "G",
+        "type": "freeform",
+        "tag": "grammar",
+        "prompt": "Freie Antwort (2 Sätze): Was machst du gerade, und wo wohnst du? Ein Satz mit 〜ています für eine Handlung gerade jetzt, ein Satz mit すんでいます.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "Handlung gerade jetzt mit 〜ています",
+            "any": [
+              "べんきょうしています",
+              "べんきょうして います",
+              "よんでいます",
+              "よんで います",
+              "みています",
+              "み ています",
+              "きいています",
+              "きいて います",
+              "つくっています",
+              "つくって います",
+              "かいています",
+              "かいて います",
+              "はたらいています",
+              "はたらいて います",
+              "たべています",
+              "たべて います",
+              "のんでいます",
+              "のんで います",
+              "しています",
+              "して います",
+              "あるいています",
+              "あるいて います",
+              "はしっています",
+              "およいでいます",
+              "まっています",
+              "はなしています"
+            ],
+            "hint": "て-Form + います, zum Beispiel よんでいます (yonde imasu) = gerade lesen.",
+            "cat": "masu"
+          },
+          {
+            "label": "Wohnort mit すんでいます",
+            "any": [
+              "すんでいます",
+              "すんで います"
+            ],
+            "hint": "Wohnen als Zustand: すむ → すんで + います.",
+            "cat": "masu",
+            "near": [
+              {
+                "match": [
+                  "すみます"
+                ],
+                "cat": "masu",
+                "hint": "Für den Zustand «wohnen» nimmst du すんでいます (sunde imasu), nicht すみます."
+              }
+            ]
+          }
+        ],
+        "solution": "いま にほんごを べんきょうしています。シュタインハイムに すんでいます。",
+        "solutionRomaji": "Ima nihongo o benkyou shite imasu. Shutainhaimu ni sunde imasu.",
+        "solutionDe": "Ich lerne gerade Japanisch. Ich wohne in Steinheim.",
+        "cat": "masu",
+        "explanation": "〜ています für die Handlung gerade jetzt und für den Zustand «wohnen». べんきょうする → べんきょうして. Der Wohnort steht mit に.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Wohnen"
+      },
+      {
+        "id": "l23-h1",
+        "num": "H",
+        "type": "freeform",
+        "tag": "interview",
+        "prompt": "Interview: いま どこに すんでいますか。 (Ima doko ni sunde imasu ka. – Wo wohnst du jetzt?) Schreib 1–2 Sätze und sag auch, wo du in Japan wohnen wirst.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "Wohnort mit に すんでいます",
+            "any": [
+              "にすんでいます",
+              "に すんでいます"
+            ],
+            "hint": "Wohnort + に すんでいます (ni sunde imasu).",
+            "cat": "particle",
+            "near": [
+              {
+                "match": [
+                  "ですんでいます",
+                  "で すんでいます",
+                  "にすみます",
+                  "に すみます"
+                ],
+                "cat": "particle",
+                "hint": "Der Wohnort steht mit に. Für «wohne jetzt» passt すんでいます (sunde imasu)."
+              }
+            ]
+          },
+          {
+            "label": "Zukunft in Japan mit に すみます oder に すみたいです",
+            "any": [
+              "にすみます",
+              "に すみます",
+              "にすみたいです",
+              "に すみたいです"
+            ],
+            "hint": "Für später: Stadt + に すみます (ni sumimasu) oder に すみたいです (ni sumitai desu).",
+            "cat": "interview",
+            "near": [
+              {
+                "match": [
+                  "ですみます",
+                  "で すみます"
+                ],
+                "cat": "particle",
+                "hint": "Auch bei すみます steht der Wohnort mit に, nicht mit で."
+              }
+            ]
+          }
+        ],
+        "solution": "いま シュタインハイムに すんでいます。いちがつから なごやに すみます。",
+        "solutionRomaji": "Ima Shutainhaimu ni sunde imasu. Ichigatsu kara Nagoya ni sumimasu.",
+        "solutionDe": "Ich wohne jetzt in Steinheim. Ab Januar wohne ich in Nagoya.",
+        "cat": "interview",
+        "explanation": "Jetzt: Ort + に すんでいます. Später: Ort + に すみます oder に すみたいです. In beiden Fällen steht der Ort mit に.",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
+      }
+    ]
+  },
+  {
+    "id": "l24",
+    "label": "Lektion 24",
+    "title": "Lektion 24 – ない-Form und 〜ないでください",
+    "reviewTags": [
+      "grammar",
+      "vocab",
+      "kana",
+      "interview"
+    ],
+    "intro": "Die ない-Form ist die schlichte Verneinung: Gruppe 1 Endung wird zur あ-Reihe + ない (かう → かわない), Gruppe 2 る → ない, Gruppe 3 する → しない, くる → こない. Damit bittest du höflich, etwas nicht zu tun: 〜ないでください, im Gegensatz zu 〜てください. Dazu wiederholst du die Verneinung von な-Adjektiven, あまり mit Verneinung, Familienwörter und Kanji 食.",
+    "exercises": [
+      {
+        "id": "l24-a1",
+        "num": "A1",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet たべもの (tabemono)?",
+        "choices": [
+          {
+            "id": "trinken",
+            "label": "Getränk",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "essen",
+            "label": "Essen, Lebensmittel"
+          },
+          {
+            "id": "laden",
+            "label": "Restaurant",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "frueh",
+            "label": "Frühstück",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "essen",
+        "cat": "vocab",
+        "explanation": "たべもの (tabemono) = Essen, Lebensmittel. たべる (taberu) = essen, もの (mono) = Ding. Getränk heißt のみもの (nomimono).",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Essen"
+      },
+      {
+        "id": "l24-a2",
+        "num": "A2",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet いもうと (imouto)?",
+        "choices": [
+          {
+            "id": "aeltere",
+            "label": "ältere Schwester",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "juengere",
+            "label": "jüngere Schwester"
+          },
+          {
+            "id": "bruder",
+            "label": "jüngerer Bruder",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "mutter",
+            "label": "Mutter",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "juengere",
+        "cat": "vocab",
+        "explanation": "いもうと (imouto) = die eigene jüngere Schwester. Die eigene ältere Schwester ist あね (ane).",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l24-a3",
+        "num": "A3",
+        "type": "mc",
+        "tag": "kana",
+        "prompt": "«Kamera» auf Japanisch – welche Schreibweise ist richtig?",
+        "choices": [
+          {
+            "id": "kamera",
+            "label": "カメラ"
+          },
+          {
+            "id": "gamera",
+            "label": "ガメラ",
+            "detail": "gamera",
+            "errorType": "Kana-Schreibung/Verwechslung"
+          },
+          {
+            "id": "hira",
+            "label": "かめら",
+            "detail": "kamera",
+            "errorType": "Kana-Schreibung/Verwechslung"
+          },
+          {
+            "id": "kameta",
+            "label": "カメテ",
+            "detail": "kamete",
+            "errorType": "Kana-Schreibung/Verwechslung"
+          }
+        ],
+        "correct": "kamera",
+        "cat": "script",
+        "explanation": "カメラ (kamera) = Kamera. Lehnwort in Katakana. カ ohne Striche, nicht ガ.",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Wortschatz",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l24-a4",
+        "num": "A4",
+        "type": "mc",
+        "tag": "kanji",
+        "prompt": "Was bedeutet das Kanji 食?",
+        "choices": [
+          {
+            "id": "trinken",
+            "label": "trinken",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "sehen",
+            "label": "sehen",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "kaufen",
+            "label": "kaufen",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "essen",
+            "label": "essen"
+          }
+        ],
+        "correct": "essen",
+        "cat": "vocab",
+        "explanation": "食 (ta.beru / shoku) = essen. たべます (tabemasu) = essen. ない-Form: たべる → たべない (tabenai).",
+        "errorType": "Kanji-Lesung",
+        "grammar": "Kanji",
+        "wordGroup": "Kanji"
+      },
+      {
+        "id": "l24-b1",
+        "num": "B1",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "のむ → ＿＿",
+        "promptExtra": "Welche ない-Form? のむ (nomu) ist Gruppe 1.",
+        "choices": [
+          {
+            "id": "nomanai",
+            "label": "のまない",
+            "detail": "nomanai"
+          },
+          {
+            "id": "nomunai",
+            "label": "のむない",
+            "detail": "nomunai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "nominai",
+            "label": "のみない",
+            "detail": "nominai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "nomenai",
+            "label": "のめない",
+            "detail": "nomenai",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "nomanai",
+        "cat": "masu",
+        "explanation": "Gruppe 1: Die Endung geht in die あ-Reihe, dann ない. む → ま: のむ → のまない (nomanai). Nicht die ます-Form のみ….",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verben"
+      },
+      {
+        "id": "l24-b2",
+        "num": "B2",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "くる → ＿＿",
+        "promptExtra": "Welche ない-Form? くる (kuru) ist Gruppe 3.",
+        "choices": [
+          {
+            "id": "kurunai",
+            "label": "くるない",
+            "detail": "kurunai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "kinai",
+            "label": "きない",
+            "detail": "kinai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "konai",
+            "label": "こない",
+            "detail": "konai"
+          },
+          {
+            "id": "kunai",
+            "label": "くない",
+            "detail": "kunai",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "konai",
+        "cat": "masu",
+        "explanation": "くる ist unregelmäßig: こない (konai). Achtung: Die て-Form ist きて (kite), die ない-Form aber こない.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verben"
+      },
+      {
+        "id": "l24-b3",
+        "num": "B3",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "この みせは ＿＿です。",
+        "promptExtra": "(Kono mise wa ____ desu. – Dieser Laden ist nicht berühmt.) Welche Form? ゆうめい (yuumei) ist ein な-Adjektiv.",
+        "choices": [
+          {
+            "id": "yuumeikunai",
+            "label": "ゆうめいくない",
+            "detail": "yuumei kunai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "yuumeijanai",
+            "label": "ゆうめいじゃない",
+            "detail": "yuumei ja nai"
+          },
+          {
+            "id": "yuumeinai",
+            "label": "ゆうめいない",
+            "detail": "yuumei nai",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "yuumeijanaii",
+            "label": "ゆうめいじゃないい",
+            "detail": "yuumei ja nai i",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "yuumeijanai",
+        "cat": "iadj",
+        "explanation": "な-Adjektiv verneinen: ゆうめいじゃないです (yuumei ja nai desu). くない gehört nur zu い-Adjektiven wie やすい → やすくない (yasui → yasukunai).",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Adjektive"
+      },
+      {
+        "id": "l24-c1",
+        "num": "C1",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe die ない-Form von «gehen»: ikanai",
+        "tiles": [
+          "い",
+          "か",
+          "な",
+          "い",
+          "き",
+          "く",
+          "の"
+        ],
+        "targetKana": "いかない",
+        "targetRomaji": "ikanai",
+        "targetDe": "gehen (ない-Form)",
+        "cat": "masu",
+        "explanation": "いく → いかない (ikanai). く wird zu か + ない. いきます ist die ます-Form und passt hier nicht.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Verben"
+      },
+      {
+        "id": "l24-c2",
+        "num": "C2",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe die ない-Form von «lernen (する)»: shinai",
+        "tiles": [
+          "し",
+          "な",
+          "い",
+          "す",
+          "っ",
+          "ち"
+        ],
+        "targetKana": "しない",
+        "targetRomaji": "shinai",
+        "targetDe": "tun, lernen (ない-Form)",
+        "cat": "masu",
+        "explanation": "する → しない (shinai). Gruppe 3. Daraus wird べんきょうしない (benkyou shinai) = nicht lernen.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Schule/Lernen"
+      },
+      {
+        "id": "l24-d1",
+        "num": "D1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: ここで しゃしんを ＿＿でください。",
+        "promptExtra": "(Koko de shashin o ____ de kudasai. – Bitte mach hier keine Fotos.) Schreib die ない-Form von とる.",
+        "placeholder": "Die ない-Form in Hiragana …",
+        "accepted": [
+          "とらない"
+        ],
+        "solution": "とらない",
+        "solutionRomaji": "toranai",
+        "solutionDe": "nehmen, machen (ない-Form)",
+        "cat": "masu",
+        "explanation": "Verbot höflich: ない-Form + でください. とる → とらない (toranai), Gruppe 1: る → ら + ない. しゃしんを とる = fotografieren.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l24-d2",
+        "num": "D2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: この パソコンは ＿＿。",
+        "promptExtra": "(Kono pasokon wa ____. – Dieser Computer ist nicht praktisch.) Schreib die Verneinung von べんり mit です. べんり (benri) ist ein な-Adjektiv.",
+        "placeholder": "Die verneinte Form in Hiragana …",
+        "accepted": [
+          "べんりじゃないです",
+          "べんりじゃありません",
+          "べんりではありません",
+          "べんりではないです"
+        ],
+        "solution": "べんりじゃないです",
+        "solutionRomaji": "benri ja nai desu",
+        "solutionDe": "ist nicht praktisch",
+        "cat": "iadj",
+        "explanation": "べんり (benri) = praktisch, ein な-Adjektiv: べんりじゃないです (benri ja nai desu) oder べんりじゃありません (benri ja arimasen). Nicht べんりくない.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "Adjektiv-Flexion",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l24-e1",
+        "num": "E1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Bitte vergiss das nicht.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "それを わすれないでください",
+          "それを わすれないで ください"
+        ],
+        "solution": "それを わすれないでください。",
+        "solutionRomaji": "Sore o wasurenaide kudasai.",
+        "solutionDe": "Bitte vergiss das nicht.",
+        "cat": "masu",
+        "explanation": "わすれる (wasureru) ist Gruppe 2: る → ない, also わすれないでください (wasurenaide kudasai). それ (sore) = das da, Objekt mit を.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l24-e2",
+        "num": "E2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Ich esse nicht oft Fisch.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "わたしは あまり さかなを たべません",
+          "あまり さかなを たべません",
+          "わたしは さかなを あまり たべません",
+          "さかなを あまり たべません"
+        ],
+        "solution": "わたしは あまり さかなを たべません。",
+        "solutionRomaji": "Watashi wa amari sakana o tabemasen.",
+        "solutionDe": "Ich esse nicht oft Fisch.",
+        "cat": "masu",
+        "explanation": "あまり (amari) heißt «nicht oft / nicht sehr» und braucht die Verneinung: たべません (tabemasen). あまり kann vor dem Objekt stehen oder direkt vor dem Verb: さかなを あまり たべません ist auch richtig. さかな (sakana) = Fisch.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Essen"
+      },
+      {
+        "id": "l24-f1",
+        "num": "F",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Fehler finden: あした がっこうに こないでください。ねてください。",
+        "promptExtra": "(Der Lehrer sagt: Bitte komm morgen zur Schule. Ruh dich aus. Nur der erste Satz ist falsch.) Schreib beide Sätze richtig.",
+        "placeholder": "Die korrigierten Sätze in Hiragana …",
+        "accepted": [
+          "あした がっこうに きてください。ねてください",
+          "あした がっこうに きてください ねてください"
+        ],
+        "solution": "あした がっこうに きてください。ねてください。",
+        "solutionRomaji": "Ashita gakkou ni kite kudasai. Nete kudasai.",
+        "solutionDe": "Bitte komm morgen zur Schule. Ruh dich aus.",
+        "cat": "masu",
+        "explanation": "Bitte tun: て-Form + ください, also きてください (kite kudasai). こないでください (konaide kudasai) wäre «bitte komm nicht». ねる → ねて (neru → nete), Gruppe 2.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Schule/Lernen"
+      },
+      {
+        "id": "l24-g1",
+        "num": "G",
+        "type": "freeform",
+        "tag": "grammar",
+        "prompt": "Freie Antwort (2 Sätze): Gib jemandem eine höfliche Bitte und ein höfliches Verbot. Ein Satz mit 〜てください, ein Satz mit 〜ないでください.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "Verbot mit ないでください",
+            "any": [
+              "ないでください",
+              "ないで ください"
+            ],
+            "hint": "Bitte nicht tun: ない-Form + でください.",
+            "cat": "masu"
+          },
+          {
+            "label": "Bitte mit てください",
+            "any": [
+              "てください",
+              "んでください"
+            ],
+            "hint": "Bitte tun: て-Form + ください, zum Beispiel みてください (mite kudasai) よんでください (yonde kudasai) oder かいてください (kaite kudasai).",
+            "cat": "masu"
+          }
+        ],
+        "solution": "ゆっくり はなしてください。ここで たばこを すわないでください。",
+        "solutionRomaji": "Yukkuri hanashite kudasai. Koko de tabako o suwanaide kudasai.",
+        "solutionDe": "Bitte sprich langsam. Bitte rauch hier nicht.",
+        "cat": "masu",
+        "explanation": "てください = bitte tu …, ないでください = bitte tu … nicht. はなす → はなして, すう → すわない (Gruppe 1: う → わ + ない).",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l24-h1",
+        "num": "H",
+        "type": "freeform",
+        "tag": "interview",
+        "prompt": "Interview: すきな りょうりは なんですか。 (Suki na ryouri wa nan desu ka. – Welches Essen magst du gern?) Schreib 1–2 Sätze. Sag auch, was du nicht gern isst.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "Was du gern isst, mit が すきです",
+            "any": [
+              "がすきです",
+              "が すきです",
+              "がだいすきです",
+              "が だいすきです"
+            ],
+            "hint": "Essen + が すきです (ga suki desu).",
+            "cat": "particle",
+            "near": [
+              {
+                "match": [
+                  "をすきです",
+                  "を すきです"
+                ],
+                "cat": "particle",
+                "hint": "Bei すき steht die Sache mit が, nicht mit を."
+              }
+            ]
+          },
+          {
+            "label": "Was du nicht gern isst: きらい oder あまり + Verneinung",
+            "any": [
+              "きらい",
+              "あまり"
+            ],
+            "hint": "Sag, was du nicht magst: が きらいです (ga kirai desu), oder あまり + Verneinung.",
+            "cat": "desu"
+          }
+        ],
+        "solution": "カレーが すきです。なっとうは あまり すきじゃありません。",
+        "solutionRomaji": "Karee ga suki desu. Nattou wa amari suki ja arimasen.",
+        "solutionDe": "Ich mag Curry. Natto mag ich nicht besonders.",
+        "cat": "interview",
+        "explanation": "Gern essen: が すきです. Nicht gern: が きらいです oder あまり + すきじゃないです / すきじゃありません. すき ist ein な-Wort, also ohne くない.",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
+      }
+    ]
+  },
+  {
+    "id": "l25",
+    "label": "Lektion 25",
+    "title": "Lektion 25 – Einladungen: 〜ましょう und 〜ませんか",
+    "reviewTags": [
+      "grammar",
+      "vocab",
+      "interview",
+      "kanji"
+    ],
+    "intro": "Jemanden einladen: 〜ませんか (möchtest du …?) und 〜ましょう (lass uns …). Beide kommen an den ます-Stamm. Dazu wiederholst du じょうず und へた mit einem Verb (のが), Lagewörter mit の (つくえの した), みぎ und ちかく, die Zeigewörter この・その・あの und Kanji 飲.",
+    "exercises": [
+      {
+        "id": "l25-a1",
+        "num": "A1",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet みぎ (migi)?",
+        "choices": [
+          {
+            "id": "links",
+            "label": "links",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "rechts",
+            "label": "rechts"
+          },
+          {
+            "id": "vorne",
+            "label": "vorne",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "hinten",
+            "label": "hinten",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "rechts",
+        "cat": "vocab",
+        "explanation": "みぎ (migi) = rechts. Links ist ひだり (hidari). Rechts von der Bank: ぎんこうの みぎ (ginkou no migi).",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "Wortschatz",
+        "wordGroup": "Orte"
+      },
+      {
+        "id": "l25-a2",
+        "num": "A2",
+        "type": "mc",
+        "tag": "vocab",
+        "prompt": "Was bedeutet ちかく (chikaku)?",
+        "choices": [
+          {
+            "id": "naehe",
+            "label": "in der Nähe"
+          },
+          {
+            "id": "mitte",
+            "label": "in der Mitte",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "draussen",
+            "label": "draußen",
+            "errorType": "Bedeutung/Vokabel"
+          },
+          {
+            "id": "oben",
+            "label": "oben",
+            "errorType": "Bedeutung/Vokabel"
+          }
+        ],
+        "correct": "naehe",
+        "cat": "vocab",
+        "explanation": "ちかく (chikaku) = in der Nähe. In der Nähe vom Bahnhof: えきの ちかく (eki no chikaku).",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "あります/います",
+        "wordGroup": "Orte"
+      },
+      {
+        "id": "l25-a3",
+        "num": "A3",
+        "type": "mc",
+        "tag": "kana",
+        "prompt": "«Radio» auf Japanisch – welche Schreibweise ist richtig?",
+        "choices": [
+          {
+            "id": "rajio-hira",
+            "label": "らじお",
+            "detail": "rajio",
+            "errorType": "Kana-Schreibung/Verwechslung"
+          },
+          {
+            "id": "razio",
+            "label": "ラジヲ",
+            "detail": "rajiwo",
+            "errorType": "Kana-Schreibung/Verwechslung"
+          },
+          {
+            "id": "ok",
+            "label": "ラジオ"
+          },
+          {
+            "id": "rashiio",
+            "label": "ラシオ",
+            "detail": "rashio",
+            "errorType": "Kana-Schreibung/Verwechslung"
+          }
+        ],
+        "correct": "ok",
+        "cat": "script",
+        "explanation": "ラジオ (rajio) = Radio. Lehnwort in Katakana, mit ジ (ji).",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Wortschatz",
+        "wordGroup": "Wohnen"
+      },
+      {
+        "id": "l25-a4",
+        "num": "A4",
+        "type": "mc",
+        "tag": "kanji",
+        "prompt": "Was bedeutet das Kanji 飲?",
+        "choices": [
+          {
+            "id": "essen",
+            "label": "essen",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "trinken",
+            "label": "trinken"
+          },
+          {
+            "id": "kaufen",
+            "label": "kaufen",
+            "errorType": "Kanji-Lesung"
+          },
+          {
+            "id": "sehen",
+            "label": "sehen",
+            "errorType": "Kanji-Lesung"
+          }
+        ],
+        "correct": "trinken",
+        "cat": "vocab",
+        "explanation": "飲 (no.mu / in) = trinken. のみます (nomimasu) = trinken. 食 aus Lektion 24 war «essen».",
+        "errorType": "Kanji-Lesung",
+        "grammar": "Kanji",
+        "wordGroup": "Kanji"
+      },
+      {
+        "id": "l25-b1",
+        "num": "B1",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "いっしょに ひるごはんを ＿＿。",
+        "promptExtra": "(Issho ni hirugohan o ____. – Lass uns zusammen zu Mittag essen.) Welche Form?",
+        "choices": [
+          {
+            "id": "tabemashou",
+            "label": "たべましょう",
+            "detail": "tabemashou"
+          },
+          {
+            "id": "tabemashita",
+            "label": "たべました",
+            "detail": "tabemashita",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "tabetai",
+            "label": "たべたいです",
+            "detail": "tabetai desu",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "tabemasen",
+            "label": "たべません",
+            "detail": "tabemasen",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "tabemashou",
+        "cat": "masu",
+        "explanation": "Lass uns …: ます-Stamm + ましょう. たべます → たべましょう (tabemashou). ました ist Vergangenheit, たいです ein eigener Wunsch.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Essen"
+      },
+      {
+        "id": "l25-b2",
+        "num": "B2",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "あした いっしょに えいがを ＿＿。",
+        "promptExtra": "(Ashita issho ni eiga o ____. – Möchtest du morgen zusammen einen Film sehen?) Welche Form lädt ein?",
+        "choices": [
+          {
+            "id": "mimasenka",
+            "label": "みませんか",
+            "detail": "mimasen ka"
+          },
+          {
+            "id": "mimashita",
+            "label": "みましたか",
+            "detail": "mimashita ka",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "mimasen",
+            "label": "みません",
+            "detail": "mimasen",
+            "errorType": "Verbform/Konjugation"
+          },
+          {
+            "id": "mite",
+            "label": "みてください",
+            "detail": "mite kudasai",
+            "errorType": "Verbform/Konjugation"
+          }
+        ],
+        "correct": "mimasenka",
+        "cat": "masu",
+        "explanation": "Einladung als Frage: ます-Stamm + ませんか. みます → みませんか (mimasen ka) = möchtest du sehen? Ohne か ist みません nur «ich sehe nicht».",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l25-b3",
+        "num": "B3",
+        "type": "mc",
+        "tag": "grammar",
+        "prompt": "わたしの へや＿ テレビが あります。",
+        "promptExtra": "(Watashi no heya ____ terebi ga arimasu. – In meinem Zimmer gibt es einen Fernseher.) Welche Partikel?",
+        "choices": [
+          {
+            "id": "de",
+            "label": "で",
+            "detail": "de",
+            "errorType": "Partikel"
+          },
+          {
+            "id": "ni",
+            "label": "に",
+            "detail": "ni"
+          },
+          {
+            "id": "wo",
+            "label": "を",
+            "detail": "o",
+            "errorType": "Partikel"
+          },
+          {
+            "id": "e",
+            "label": "へ",
+            "detail": "e",
+            "errorType": "Partikel"
+          }
+        ],
+        "correct": "ni",
+        "cat": "particle",
+        "explanation": "Wo etwas ist oder existiert, steht der Ort mit に: へやに テレビが あります (heya ni terebi ga arimasu). で steht beim Ort einer Handlung: へやで テレビを みます (heya de terebi o mimasu) = im Zimmer fernsehen.",
+        "errorType": "Partikel",
+        "grammar": "に/で",
+        "wordGroup": "Wohnen"
+      },
+      {
+        "id": "l25-c1",
+        "num": "C1",
+        "type": "builder_hand",
+        "tag": "grammar",
+        "prompt": "Baue den Satz: «Unter dem Tisch ist eine Katze.»",
+        "tiles": [
+          "つ",
+          "く",
+          "え",
+          "の",
+          "し",
+          "た",
+          "に",
+          "ね",
+          "こ",
+          "が",
+          "い",
+          "ま",
+          "す",
+          "で"
+        ],
+        "targetKana": "つくえのしたにねこがいます",
+        "targetRomaji": "Tsukue no shita ni neko ga imasu.",
+        "targetDe": "Unter dem Tisch ist eine Katze.",
+        "cat": "particle",
+        "explanation": "Zwischen dem Bezugsort und dem Lagewort steht の: つくえの したに (tsukue no shita ni) = unter dem Tisch. Ohne の geht es nicht. Eine Katze lebt, also います (imasu).",
+        "errorType": "Partikel",
+        "grammar": "あります/います",
+        "wordGroup": "Wohnen"
+      },
+      {
+        "id": "l25-c2",
+        "num": "C2",
+        "type": "builder_hand",
+        "tag": "kana",
+        "prompt": "Baue und schreibe «Reise»: ryokou",
+        "tiles": [
+          "り",
+          "ょ",
+          "こ",
+          "う",
+          "よ",
+          "ゆ",
+          "き"
+        ],
+        "targetKana": "りょこう",
+        "targetRomaji": "ryokou",
+        "targetDe": "Reise",
+        "cat": "yoon",
+        "explanation": "りょこう (ryokou) = Reise. り + kleines ょ, dann langes こう. Mein Hobby ist Reisen: わたしの しゅみは りょこうです (watashi no shumi wa ryokou desu).",
+        "errorType": "Kana-Schreibung/Verwechslung",
+        "grammar": "Kleines ゃゅょ",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l25-d1",
+        "num": "D1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: わたしは にほんごを はなす＿ へたです。",
+        "promptExtra": "(Watashi wa nihongo o hanasu ____ heta desu. – Ich kann nicht gut Japanisch sprechen.) Schreib die fehlenden zwei Zeichen.",
+        "placeholder": "Die fehlenden Zeichen in Hiragana …",
+        "accepted": [
+          "のが"
+        ],
+        "solution": "のが",
+        "solutionRomaji": "no ga",
+        "solutionDe": "(Nominalisierung + が)",
+        "cat": "particle",
+        "explanation": "Ein Verb wird mit の zum Nomen: はなすの = das Sprechen. Danach steht が, weil へた und じょうず mit が stehen: はなすのが へたです (hanasu no ga heta desu).",
+        "errorType": "Partikel",
+        "grammar": "すき/きらい",
+        "wordGroup": "Schule/Lernen"
+      },
+      {
+        "id": "l25-d2",
+        "num": "D2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Lücke füllen: ＿＿ とけいは たかいです。",
+        "promptExtra": "(____ tokei wa takai desu. – Die Uhr dort drüben (bei dir) ist teuer.) Welches Zeigewort passt vor das Nomen? Es geht um etwas bei deinem Gegenüber.",
+        "placeholder": "Das Zeigewort in Hiragana …",
+        "accepted": [
+          "その"
+        ],
+        "solution": "その",
+        "solutionRomaji": "sono",
+        "solutionDe": "diese(r/s) da (bei dir)",
+        "cat": "chishi",
+        "explanation": "Vor einem Nomen steht この・その・あの, nicht これ・それ・あれ. Bei deinem Gegenüber: その とけい (sono tokei). Allein hieße es それは (sore wa).",
+        "errorType": "Satzstellung",
+        "grammar": "こ/そ/あ/ど",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l25-e1",
+        "num": "E1",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Lass uns am Sonntag zusammen in den Park gehen.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "にちようびに いっしょに こうえんに いきましょう",
+          "にちようびに いっしょに こうえんへ いきましょう"
+        ],
+        "solution": "にちようびに いっしょに こうえんに いきましょう。",
+        "solutionRomaji": "Nichiyoubi ni issho ni kouen ni ikimashou.",
+        "solutionDe": "Lass uns am Sonntag zusammen in den Park gehen.",
+        "cat": "masu",
+        "explanation": "いきましょう (ikimashou) = lass uns gehen. Wochentag mit に, Ziel mit に oder へ, いっしょに (issho ni) = zusammen.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Zeit/Tage"
+      },
+      {
+        "id": "l25-e2",
+        "num": "E2",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Übersetze: Meine ältere Schwester kann gut schwimmen.",
+        "placeholder": "Deine Antwort in Hiragana …",
+        "accepted": [
+          "あねは およぐのが じょうずです",
+          "わたしの あねは およぐのが じょうずです"
+        ],
+        "solution": "あねは およぐのが じょうずです。",
+        "solutionRomaji": "Ane wa oyogu no ga jouzu desu.",
+        "solutionDe": "Meine ältere Schwester kann gut schwimmen.",
+        "cat": "particle",
+        "explanation": "およぐ (oyogu) = schwimmen. Verb + のが + じょうずです: およぐのが じょうずです (oyogu no ga jouzu desu). あね (ane) ist die eigene ältere Schwester.",
+        "errorType": "Partikel",
+        "grammar": "すき/きらい",
+        "wordGroup": "Familie"
+      },
+      {
+        "id": "l25-f1",
+        "num": "F",
+        "type": "freetext",
+        "tag": "grammar",
+        "prompt": "Fehler finden: ゆうびんきょくは ぎんこうの ひだりに あります。",
+        "promptExtra": "(Yuubinkyoku wa ginkou no hidari ni arimasu. – Die Post ist links von der Bank.) Auf dem Foto ist die Post aber rechts von der Bank. Schreib den ganzen Satz richtig.",
+        "placeholder": "Der korrigierte Satz in Hiragana …",
+        "accepted": [
+          "ゆうびんきょくは ぎんこうの みぎに あります"
+        ],
+        "solution": "ゆうびんきょくは ぎんこうの みぎに あります。",
+        "solutionRomaji": "Yuubinkyoku wa ginkou no migi ni arimasu.",
+        "solutionDe": "Die Post ist rechts von der Bank.",
+        "cat": "vocab",
+        "explanation": "Rechts ist みぎ (migi), links ist ひだり (hidari). ぎんこうの みぎに (ginkou no migi ni) = rechts von der Bank. Die Post ist ein Gebäude: あります.",
+        "errorType": "Bedeutung/Vokabel",
+        "grammar": "あります/います",
+        "wordGroup": "Orte"
+      },
+      {
+        "id": "l25-g1",
+        "num": "G",
+        "type": "freeform",
+        "tag": "grammar",
+        "prompt": "Freie Antwort (2 Sätze): Lade einen Freund oder eine Freundin für das Wochenende ein. Ein Satz mit 〜ませんか, ein Satz mit 〜ましょう.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "Einladung mit ませんか",
+            "any": [
+              "ませんか"
+            ],
+            "hint": "Einladen als Frage: ます-Stamm + ませんか.",
+            "cat": "masu"
+          },
+          {
+            "label": "Vorschlag mit ましょう",
+            "any": [
+              "ましょう"
+            ],
+            "hint": "Lass uns …: ます-Stamm + ましょう.",
+            "cat": "masu"
+          }
+        ],
+        "solution": "しゅうまつ いっしょに こうえんへ いきませんか。そこで おべんとうを たべましょう。",
+        "solutionRomaji": "Shuumatsu issho ni kouen e ikimasen ka. Soko de obentou o tabemashou.",
+        "solutionDe": "Möchtest du am Wochenende zusammen in den Park gehen? Lass uns dort ein Bentou essen.",
+        "cat": "masu",
+        "explanation": "ませんか fragt höflich, ましょう schlägt gemeinsam vor. Beide an den ます-Stamm: いきませんか, たべましょう.",
+        "errorType": "Verbform/Konjugation",
+        "grammar": "ます-Form",
+        "wordGroup": "Alltag"
+      },
+      {
+        "id": "l25-h1",
+        "num": "H",
+        "type": "freeform",
+        "tag": "interview",
+        "prompt": "Interview: しゅみは なんですか。 (Shumi wa nan desu ka. – Was ist dein Hobby?) Schreib 1–2 Sätze mit deinem Hobby. Benutze dabei das Wort für «Reise» richtig.",
+        "placeholder": "Deine Antwort in Hiragana/Katakana …",
+        "required": [
+          {
+            "label": "Hobby genannt",
+            "any": [
+              "しゅみ",
+              "すき"
+            ],
+            "hint": "Nenne dein Hobby, zum Beispiel mit しゅみは … です oder … が すきです.",
+            "cat": "interview"
+          },
+          {
+            "label": "«Reise» richtig geschrieben",
+            "any": [
+              "りょこう"
+            ],
+            "hint": "Reise schreibt man mit kleinem ょ und langem こう.",
+            "cat": "yoon",
+            "near": [
+              {
+                "match": [
+                  "りょうこ",
+                  "りようこう",
+                  "りょこ",
+                  "りよこう"
+                ],
+                "cat": "yoon",
+                "hint": "Achte auf die Schreibung von «Reise»: kleines ょ, am Ende う."
+              }
+            ]
+          }
+        ],
+        "solution": "わたしの しゅみは りょこうです。にほんで いろいろな ところへ いきたいです。",
+        "solutionRomaji": "Watashi no shumi wa ryokou desu. Nihon de iroiro na tokoro e ikitai desu.",
+        "solutionDe": "Mein Hobby ist Reisen. Ich möchte in Japan an verschiedene Orte fahren.",
+        "cat": "interview",
+        "explanation": "Hobby: しゅみは … です. りょこう (ryokou) = Reise, mit kleinem ょ und langem こう.",
+        "errorType": "Hör-/Leseverständnis",
+        "grammar": "Interview",
+        "wordGroup": "Interview-Phrasen"
+      }
+    ]
+  },
+  {
     "id": "drill",
     "label": "Schwachstellen",
     "title": "Schwachstellen-Drill",
